@@ -1,0 +1,5001 @@
+customer_id,age_group,customer_segment,account_type
+C00001,46-60,Mass Market,Current
+C00002,26-35,Affluent,Salary
+C00003,46-60,Premium,Savings
+C00004,36-45,Mass Market,Savings
+C00005,18-25,Mass Market,Savings
+C00006,60+,Mass Market,Savings
+C00007,46-60,Premium,Current
+C00008,46-60,Affluent,Savings
+C00009,18-25,Premium,Salary
+C00010,26-35,Mass Market,Savings
+C00011,26-35,Mass Market,Savings
+C00012,46-60,Affluent,Salary
+C00013,36-45,Mass Market,Savings
+C00014,46-60,Premium,Savings
+C00015,26-35,Mass Market,Savings
+C00016,26-35,Mass Market,Savings
+C00017,36-45,Affluent,Savings
+C00018,18-25,Affluent,Savings
+C00019,46-60,Affluent,Current
+C00020,36-45,Mass Market,Current
+C00021,46-60,Small Business,Salary
+C00022,26-35,Student,Salary
+C00023,60+,Student,Savings
+C00024,46-60,Affluent,Savings
+C00025,46-60,Affluent,Salary
+C00026,26-35,Affluent,Savings
+C00027,26-35,Mass Market,Savings
+C00028,18-25,Mass Market,Savings
+C00029,26-35,Affluent,Current
+C00030,36-45,Mass Market,Savings
+C00031,46-60,Mass Market,Savings
+C00032,60+,Student,Savings
+C00033,26-35,Mass Market,Salary
+C00034,26-35,Affluent,Savings
+C00035,26-35,Affluent,Current
+C00036,26-35,Mass Market,Savings
+C00037,18-25,Student,Savings
+C00038,36-45,Mass Market,Savings
+C00039,26-35,Student,Savings
+C00040,36-45,Premium,Savings
+C00041,26-35,Mass Market,Salary
+C00042,46-60,Mass Market,Savings
+C00043,36-45,Mass Market,Salary
+C00044,26-35,Mass Market,Savings
+C00045,46-60,Mass Market,Savings
+C00046,46-60,Small Business,Current
+C00047,26-35,Mass Market,Salary
+C00048,26-35,Student,Savings
+C00049,36-45,Mass Market,Savings
+C00050,18-25,Small Business,Current
+C00051,26-35,Mass Market,Savings
+C00052,18-25,Mass Market,Current
+C00053,46-60,Affluent,Salary
+C00054,36-45,Mass Market,Savings
+C00055,36-45,Student,Salary
+C00056,46-60,Mass Market,Savings
+C00057,26-35,Affluent,Salary
+C00058,36-45,Affluent,Salary
+C00059,18-25,Affluent,Current
+C00060,18-25,Mass Market,Salary
+C00061,36-45,Mass Market,Salary
+C00062,36-45,Mass Market,Savings
+C00063,36-45,Mass Market,Savings
+C00064,46-60,Mass Market,Savings
+C00065,36-45,Small Business,Savings
+C00066,36-45,Affluent,Current
+C00067,36-45,Affluent,Savings
+C00068,26-35,Mass Market,Current
+C00069,18-25,Mass Market,Savings
+C00070,26-35,Affluent,Savings
+C00071,26-35,Mass Market,Savings
+C00072,26-35,Mass Market,Salary
+C00073,46-60,Affluent,Savings
+C00074,26-35,Affluent,Savings
+C00075,18-25,Small Business,Savings
+C00076,26-35,Mass Market,Salary
+C00077,26-35,Affluent,Savings
+C00078,36-45,Mass Market,Current
+C00079,36-45,Mass Market,Savings
+C00080,46-60,Premium,Savings
+C00081,36-45,Mass Market,Current
+C00082,26-35,Affluent,Current
+C00083,46-60,Mass Market,Current
+C00084,26-35,Mass Market,Savings
+C00085,18-25,Small Business,Salary
+C00086,18-25,Mass Market,Savings
+C00087,36-45,Student,Salary
+C00088,26-35,Mass Market,Savings
+C00089,26-35,Small Business,Savings
+C00090,36-45,Mass Market,Savings
+C00091,26-35,Mass Market,Salary
+C00092,36-45,Premium,Current
+C00093,26-35,Mass Market,Savings
+C00094,26-35,Mass Market,Savings
+C00095,26-35,Small Business,Savings
+C00096,36-45,Affluent,Savings
+C00097,26-35,Affluent,Salary
+C00098,18-25,Affluent,Savings
+C00099,18-25,Student,Savings
+C00100,60+,Student,Savings
+C00101,46-60,Affluent,Savings
+C00102,36-45,Mass Market,Salary
+C00103,26-35,Mass Market,Savings
+C00104,60+,Affluent,Salary
+C00105,46-60,Student,Current
+C00106,36-45,Affluent,Savings
+C00107,26-35,Mass Market,Savings
+C00108,26-35,Mass Market,Current
+C00109,18-25,Affluent,Current
+C00110,46-60,Student,Savings
+C00111,26-35,Mass Market,Salary
+C00112,26-35,Affluent,Savings
+C00113,26-35,Premium,Savings
+C00114,36-45,Small Business,Savings
+C00115,26-35,Mass Market,Current
+C00116,46-60,Small Business,Savings
+C00117,46-60,Affluent,Savings
+C00118,36-45,Premium,Savings
+C00119,26-35,Mass Market,Savings
+C00120,36-45,Affluent,Savings
+C00121,36-45,Affluent,Salary
+C00122,36-45,Mass Market,Savings
+C00123,18-25,Mass Market,Salary
+C00124,26-35,Affluent,Current
+C00125,18-25,Affluent,Salary
+C00126,36-45,Mass Market,Salary
+C00127,26-35,Mass Market,Savings
+C00128,18-25,Mass Market,Savings
+C00129,18-25,Small Business,Savings
+C00130,36-45,Small Business,Savings
+C00131,26-35,Mass Market,Savings
+C00132,46-60,Mass Market,Current
+C00133,36-45,Mass Market,Salary
+C00134,26-35,Affluent,Savings
+C00135,36-45,Student,Current
+C00136,18-25,Affluent,Savings
+C00137,60+,Mass Market,Savings
+C00138,36-45,Mass Market,Savings
+C00139,46-60,Mass Market,Savings
+C00140,18-25,Student,Savings
+C00141,36-45,Affluent,Savings
+C00142,36-45,Affluent,Savings
+C00143,60+,Mass Market,Savings
+C00144,36-45,Small Business,Salary
+C00145,36-45,Mass Market,Savings
+C00146,26-35,Student,Current
+C00147,26-35,Student,Current
+C00148,36-45,Affluent,Savings
+C00149,26-35,Student,Savings
+C00150,18-25,Mass Market,Salary
+C00151,46-60,Affluent,Savings
+C00152,46-60,Mass Market,Savings
+C00153,18-25,Affluent,Salary
+C00154,36-45,Mass Market,Salary
+C00155,18-25,Mass Market,Current
+C00156,36-45,Mass Market,Salary
+C00157,26-35,Mass Market,Savings
+C00158,36-45,Affluent,Salary
+C00159,36-45,Affluent,Savings
+C00160,46-60,Mass Market,Salary
+C00161,18-25,Small Business,Savings
+C00162,46-60,Small Business,Savings
+C00163,26-35,Mass Market,Savings
+C00164,18-25,Mass Market,Salary
+C00165,36-45,Affluent,Savings
+C00166,26-35,Premium,Salary
+C00167,46-60,Mass Market,Savings
+C00168,46-60,Premium,Savings
+C00169,26-35,Mass Market,Savings
+C00170,60+,Mass Market,Savings
+C00171,26-35,Premium,Current
+C00172,36-45,Affluent,Salary
+C00173,26-35,Student,Current
+C00174,60+,Mass Market,Savings
+C00175,26-35,Mass Market,Savings
+C00176,18-25,Mass Market,Salary
+C00177,26-35,Mass Market,Current
+C00178,60+,Mass Market,Salary
+C00179,46-60,Affluent,Savings
+C00180,46-60,Affluent,Current
+C00181,46-60,Affluent,Savings
+C00182,46-60,Mass Market,Current
+C00183,36-45,Mass Market,Salary
+C00184,26-35,Affluent,Salary
+C00185,46-60,Mass Market,Savings
+C00186,36-45,Student,Salary
+C00187,26-35,Mass Market,Savings
+C00188,18-25,Affluent,Savings
+C00189,46-60,Student,Current
+C00190,26-35,Affluent,Savings
+C00191,60+,Affluent,Savings
+C00192,26-35,Affluent,Current
+C00193,18-25,Mass Market,Current
+C00194,46-60,Affluent,Savings
+C00195,26-35,Student,Savings
+C00196,26-35,Small Business,Current
+C00197,36-45,Mass Market,Savings
+C00198,46-60,Mass Market,Savings
+C00199,26-35,Premium,Savings
+C00200,26-35,Affluent,Current
+C00201,46-60,Mass Market,Savings
+C00202,60+,Mass Market,Savings
+C00203,36-45,Mass Market,Salary
+C00204,18-25,Affluent,Salary
+C00205,18-25,Mass Market,Current
+C00206,26-35,Mass Market,Salary
+C00207,18-25,Mass Market,Salary
+C00208,36-45,Small Business,Savings
+C00209,18-25,Mass Market,Savings
+C00210,36-45,Mass Market,Current
+C00211,36-45,Affluent,Salary
+C00212,36-45,Mass Market,Current
+C00213,26-35,Small Business,Savings
+C00214,46-60,Small Business,Salary
+C00215,36-45,Mass Market,Salary
+C00216,46-60,Mass Market,Savings
+C00217,18-25,Mass Market,Salary
+C00218,18-25,Mass Market,Current
+C00219,46-60,Mass Market,Salary
+C00220,26-35,Mass Market,Salary
+C00221,26-35,Mass Market,Savings
+C00222,36-45,Affluent,Salary
+C00223,36-45,Mass Market,Savings
+C00224,60+,Mass Market,Salary
+C00225,26-35,Affluent,Salary
+C00226,46-60,Mass Market,Salary
+C00227,18-25,Mass Market,Salary
+C00228,36-45,Mass Market,Salary
+C00229,36-45,Mass Market,Savings
+C00230,18-25,Mass Market,Savings
+C00231,18-25,Student,Savings
+C00232,26-35,Small Business,Salary
+C00233,60+,Mass Market,Current
+C00234,36-45,Mass Market,Current
+C00235,60+,Premium,Savings
+C00236,46-60,Affluent,Current
+C00237,26-35,Mass Market,Savings
+C00238,46-60,Mass Market,Salary
+C00239,18-25,Mass Market,Salary
+C00240,18-25,Affluent,Savings
+C00241,46-60,Mass Market,Salary
+C00242,46-60,Mass Market,Savings
+C00243,26-35,Mass Market,Savings
+C00244,36-45,Mass Market,Current
+C00245,36-45,Affluent,Current
+C00246,46-60,Affluent,Savings
+C00247,36-45,Affluent,Savings
+C00248,26-35,Mass Market,Savings
+C00249,26-35,Mass Market,Savings
+C00250,26-35,Student,Savings
+C00251,36-45,Affluent,Savings
+C00252,46-60,Mass Market,Salary
+C00253,26-35,Mass Market,Savings
+C00254,26-35,Student,Savings
+C00255,26-35,Premium,Savings
+C00256,46-60,Student,Savings
+C00257,46-60,Affluent,Salary
+C00258,18-25,Mass Market,Savings
+C00259,18-25,Mass Market,Savings
+C00260,36-45,Mass Market,Salary
+C00261,18-25,Affluent,Salary
+C00262,46-60,Affluent,Savings
+C00263,26-35,Mass Market,Savings
+C00264,18-25,Student,Salary
+C00265,46-60,Mass Market,Current
+C00266,26-35,Mass Market,Salary
+C00267,26-35,Mass Market,Savings
+C00268,26-35,Student,Salary
+C00269,18-25,Small Business,Savings
+C00270,18-25,Affluent,Savings
+C00271,18-25,Small Business,Salary
+C00272,26-35,Student,Current
+C00273,18-25,Student,Savings
+C00274,36-45,Student,Savings
+C00275,36-45,Mass Market,Salary
+C00276,26-35,Premium,Savings
+C00277,26-35,Affluent,Savings
+C00278,36-45,Premium,Savings
+C00279,46-60,Mass Market,Savings
+C00280,46-60,Premium,Salary
+C00281,18-25,Small Business,Savings
+C00282,26-35,Mass Market,Savings
+C00283,26-35,Small Business,Current
+C00284,26-35,Mass Market,Savings
+C00285,36-45,Mass Market,Current
+C00286,26-35,Mass Market,Savings
+C00287,18-25,Student,Salary
+C00288,26-35,Affluent,Salary
+C00289,36-45,Mass Market,Salary
+C00290,18-25,Affluent,Savings
+C00291,46-60,Mass Market,Salary
+C00292,18-25,Mass Market,Current
+C00293,46-60,Student,Savings
+C00294,18-25,Affluent,Savings
+C00295,46-60,Premium,Savings
+C00296,46-60,Affluent,Savings
+C00297,60+,Small Business,Savings
+C00298,46-60,Mass Market,Salary
+C00299,46-60,Mass Market,Salary
+C00300,36-45,Mass Market,Savings
+C00301,46-60,Affluent,Salary
+C00302,18-25,Affluent,Current
+C00303,36-45,Premium,Savings
+C00304,36-45,Mass Market,Salary
+C00305,46-60,Mass Market,Current
+C00306,26-35,Affluent,Savings
+C00307,26-35,Small Business,Savings
+C00308,36-45,Mass Market,Savings
+C00309,26-35,Mass Market,Salary
+C00310,18-25,Mass Market,Savings
+C00311,36-45,Mass Market,Savings
+C00312,26-35,Mass Market,Savings
+C00313,26-35,Mass Market,Savings
+C00314,26-35,Affluent,Savings
+C00315,26-35,Mass Market,Salary
+C00316,26-35,Mass Market,Savings
+C00317,26-35,Mass Market,Salary
+C00318,36-45,Small Business,Savings
+C00319,26-35,Mass Market,Savings
+C00320,60+,Mass Market,Savings
+C00321,46-60,Mass Market,Savings
+C00322,36-45,Affluent,Salary
+C00323,26-35,Student,Salary
+C00324,36-45,Mass Market,Savings
+C00325,46-60,Mass Market,Salary
+C00326,36-45,Mass Market,Salary
+C00327,46-60,Affluent,Savings
+C00328,36-45,Small Business,Current
+C00329,36-45,Mass Market,Salary
+C00330,26-35,Mass Market,Salary
+C00331,46-60,Premium,Savings
+C00332,26-35,Premium,Savings
+C00333,36-45,Mass Market,Savings
+C00334,46-60,Mass Market,Savings
+C00335,18-25,Mass Market,Savings
+C00336,36-45,Premium,Current
+C00337,18-25,Affluent,Savings
+C00338,36-45,Affluent,Savings
+C00339,18-25,Student,Savings
+C00340,60+,Mass Market,Savings
+C00341,18-25,Mass Market,Savings
+C00342,60+,Mass Market,Salary
+C00343,46-60,Student,Salary
+C00344,36-45,Affluent,Savings
+C00345,46-60,Mass Market,Salary
+C00346,46-60,Mass Market,Salary
+C00347,60+,Premium,Current
+C00348,26-35,Premium,Salary
+C00349,36-45,Affluent,Savings
+C00350,18-25,Mass Market,Savings
+C00351,36-45,Small Business,Salary
+C00352,26-35,Premium,Savings
+C00353,36-45,Affluent,Savings
+C00354,36-45,Affluent,Savings
+C00355,26-35,Small Business,Savings
+C00356,36-45,Small Business,Savings
+C00357,46-60,Affluent,Savings
+C00358,46-60,Mass Market,Salary
+C00359,36-45,Mass Market,Savings
+C00360,36-45,Student,Salary
+C00361,60+,Affluent,Savings
+C00362,18-25,Mass Market,Savings
+C00363,18-25,Mass Market,Salary
+C00364,18-25,Small Business,Savings
+C00365,36-45,Student,Savings
+C00366,26-35,Small Business,Salary
+C00367,46-60,Mass Market,Savings
+C00368,36-45,Student,Savings
+C00369,26-35,Student,Salary
+C00370,46-60,Mass Market,Savings
+C00371,46-60,Mass Market,Current
+C00372,26-35,Small Business,Savings
+C00373,26-35,Mass Market,Savings
+C00374,26-35,Affluent,Savings
+C00375,26-35,Affluent,Current
+C00376,18-25,Affluent,Savings
+C00377,60+,Mass Market,Salary
+C00378,26-35,Premium,Salary
+C00379,26-35,Mass Market,Savings
+C00380,36-45,Student,Savings
+C00381,36-45,Mass Market,Current
+C00382,60+,Affluent,Current
+C00383,46-60,Student,Savings
+C00384,36-45,Mass Market,Salary
+C00385,26-35,Mass Market,Savings
+C00386,60+,Premium,Salary
+C00387,36-45,Mass Market,Salary
+C00388,60+,Mass Market,Savings
+C00389,18-25,Affluent,Savings
+C00390,46-60,Small Business,Savings
+C00391,36-45,Affluent,Savings
+C00392,18-25,Mass Market,Salary
+C00393,36-45,Small Business,Savings
+C00394,36-45,Affluent,Current
+C00395,18-25,Mass Market,Salary
+C00396,26-35,Mass Market,Salary
+C00397,46-60,Mass Market,Savings
+C00398,26-35,Mass Market,Salary
+C00399,26-35,Affluent,Savings
+C00400,26-35,Mass Market,Savings
+C00401,26-35,Affluent,Savings
+C00402,46-60,Mass Market,Current
+C00403,46-60,Mass Market,Savings
+C00404,18-25,Mass Market,Savings
+C00405,60+,Affluent,Savings
+C00406,46-60,Premium,Salary
+C00407,26-35,Mass Market,Savings
+C00408,46-60,Mass Market,Current
+C00409,18-25,Mass Market,Current
+C00410,60+,Student,Savings
+C00411,36-45,Mass Market,Savings
+C00412,36-45,Premium,Savings
+C00413,18-25,Mass Market,Savings
+C00414,46-60,Mass Market,Salary
+C00415,18-25,Premium,Savings
+C00416,26-35,Affluent,Current
+C00417,18-25,Mass Market,Salary
+C00418,46-60,Small Business,Salary
+C00419,26-35,Mass Market,Savings
+C00420,46-60,Mass Market,Salary
+C00421,36-45,Mass Market,Current
+C00422,18-25,Affluent,Savings
+C00423,18-25,Student,Salary
+C00424,18-25,Mass Market,Savings
+C00425,36-45,Small Business,Salary
+C00426,46-60,Affluent,Current
+C00427,26-35,Small Business,Salary
+C00428,46-60,Student,Salary
+C00429,18-25,Small Business,Current
+C00430,46-60,Affluent,Savings
+C00431,46-60,Mass Market,Savings
+C00432,46-60,Mass Market,Salary
+C00433,36-45,Affluent,Current
+C00434,46-60,Mass Market,Salary
+C00435,18-25,Premium,Savings
+C00436,26-35,Mass Market,Savings
+C00437,18-25,Student,Salary
+C00438,36-45,Mass Market,Salary
+C00439,46-60,Small Business,Savings
+C00440,36-45,Mass Market,Savings
+C00441,46-60,Mass Market,Salary
+C00442,26-35,Student,Salary
+C00443,46-60,Student,Savings
+C00444,26-35,Premium,Savings
+C00445,26-35,Small Business,Savings
+C00446,36-45,Mass Market,Savings
+C00447,60+,Student,Savings
+C00448,36-45,Mass Market,Savings
+C00449,18-25,Affluent,Salary
+C00450,36-45,Mass Market,Savings
+C00451,18-25,Mass Market,Salary
+C00452,46-60,Affluent,Savings
+C00453,36-45,Premium,Savings
+C00454,26-35,Mass Market,Savings
+C00455,18-25,Small Business,Savings
+C00456,26-35,Affluent,Current
+C00457,60+,Mass Market,Salary
+C00458,26-35,Affluent,Salary
+C00459,46-60,Mass Market,Salary
+C00460,36-45,Mass Market,Salary
+C00461,36-45,Affluent,Salary
+C00462,18-25,Mass Market,Savings
+C00463,60+,Mass Market,Current
+C00464,26-35,Premium,Savings
+C00465,36-45,Mass Market,Savings
+C00466,36-45,Student,Current
+C00467,36-45,Student,Current
+C00468,60+,Mass Market,Savings
+C00469,18-25,Affluent,Salary
+C00470,36-45,Mass Market,Savings
+C00471,26-35,Affluent,Current
+C00472,36-45,Mass Market,Salary
+C00473,18-25,Small Business,Savings
+C00474,18-25,Mass Market,Salary
+C00475,26-35,Affluent,Salary
+C00476,26-35,Mass Market,Current
+C00477,26-35,Mass Market,Salary
+C00478,36-45,Affluent,Current
+C00479,36-45,Affluent,Savings
+C00480,26-35,Small Business,Current
+C00481,26-35,Mass Market,Savings
+C00482,26-35,Mass Market,Savings
+C00483,36-45,Mass Market,Savings
+C00484,26-35,Mass Market,Savings
+C00485,18-25,Student,Salary
+C00486,26-35,Small Business,Salary
+C00487,36-45,Student,Salary
+C00488,26-35,Mass Market,Savings
+C00489,36-45,Mass Market,Savings
+C00490,36-45,Premium,Savings
+C00491,36-45,Mass Market,Savings
+C00492,36-45,Affluent,Savings
+C00493,36-45,Mass Market,Savings
+C00494,26-35,Mass Market,Salary
+C00495,46-60,Student,Savings
+C00496,36-45,Mass Market,Salary
+C00497,26-35,Small Business,Salary
+C00498,36-45,Mass Market,Current
+C00499,26-35,Mass Market,Savings
+C00500,36-45,Mass Market,Savings
+C00501,46-60,Mass Market,Salary
+C00502,46-60,Affluent,Savings
+C00503,46-60,Mass Market,Savings
+C00504,36-45,Affluent,Salary
+C00505,36-45,Student,Salary
+C00506,46-60,Mass Market,Current
+C00507,26-35,Mass Market,Savings
+C00508,46-60,Mass Market,Savings
+C00509,36-45,Student,Salary
+C00510,18-25,Affluent,Savings
+C00511,18-25,Mass Market,Savings
+C00512,46-60,Affluent,Savings
+C00513,18-25,Affluent,Current
+C00514,26-35,Mass Market,Savings
+C00515,26-35,Mass Market,Salary
+C00516,26-35,Small Business,Savings
+C00517,26-35,Mass Market,Savings
+C00518,46-60,Mass Market,Salary
+C00519,18-25,Mass Market,Salary
+C00520,46-60,Affluent,Current
+C00521,46-60,Mass Market,Salary
+C00522,26-35,Mass Market,Savings
+C00523,26-35,Mass Market,Savings
+C00524,36-45,Affluent,Savings
+C00525,18-25,Mass Market,Savings
+C00526,26-35,Small Business,Salary
+C00527,60+,Mass Market,Salary
+C00528,60+,Mass Market,Savings
+C00529,46-60,Small Business,Savings
+C00530,26-35,Student,Salary
+C00531,36-45,Mass Market,Savings
+C00532,36-45,Student,Savings
+C00533,26-35,Affluent,Savings
+C00534,36-45,Mass Market,Savings
+C00535,18-25,Student,Savings
+C00536,26-35,Premium,Savings
+C00537,36-45,Mass Market,Savings
+C00538,26-35,Affluent,Savings
+C00539,26-35,Mass Market,Savings
+C00540,46-60,Mass Market,Savings
+C00541,60+,Small Business,Savings
+C00542,36-45,Affluent,Savings
+C00543,46-60,Affluent,Salary
+C00544,60+,Affluent,Salary
+C00545,18-25,Affluent,Savings
+C00546,26-35,Mass Market,Savings
+C00547,26-35,Small Business,Current
+C00548,18-25,Affluent,Savings
+C00549,46-60,Affluent,Current
+C00550,26-35,Affluent,Salary
+C00551,26-35,Mass Market,Savings
+C00552,26-35,Mass Market,Savings
+C00553,26-35,Mass Market,Savings
+C00554,46-60,Mass Market,Savings
+C00555,18-25,Affluent,Savings
+C00556,26-35,Student,Current
+C00557,26-35,Mass Market,Savings
+C00558,36-45,Mass Market,Current
+C00559,36-45,Affluent,Current
+C00560,36-45,Mass Market,Savings
+C00561,18-25,Small Business,Salary
+C00562,26-35,Mass Market,Salary
+C00563,46-60,Mass Market,Savings
+C00564,36-45,Mass Market,Salary
+C00565,36-45,Small Business,Salary
+C00566,36-45,Mass Market,Savings
+C00567,46-60,Affluent,Savings
+C00568,18-25,Mass Market,Savings
+C00569,26-35,Mass Market,Current
+C00570,36-45,Student,Salary
+C00571,26-35,Mass Market,Savings
+C00572,46-60,Mass Market,Savings
+C00573,36-45,Affluent,Savings
+C00574,46-60,Student,Salary
+C00575,46-60,Mass Market,Savings
+C00576,36-45,Mass Market,Savings
+C00577,46-60,Small Business,Savings
+C00578,36-45,Affluent,Current
+C00579,46-60,Student,Savings
+C00580,26-35,Premium,Savings
+C00581,36-45,Affluent,Savings
+C00582,36-45,Mass Market,Savings
+C00583,18-25,Mass Market,Savings
+C00584,26-35,Premium,Savings
+C00585,46-60,Premium,Current
+C00586,36-45,Small Business,Savings
+C00587,26-35,Affluent,Savings
+C00588,26-35,Mass Market,Savings
+C00589,26-35,Affluent,Savings
+C00590,18-25,Affluent,Savings
+C00591,46-60,Mass Market,Savings
+C00592,26-35,Student,Savings
+C00593,26-35,Affluent,Savings
+C00594,36-45,Mass Market,Salary
+C00595,18-25,Affluent,Savings
+C00596,26-35,Affluent,Savings
+C00597,36-45,Small Business,Salary
+C00598,36-45,Mass Market,Savings
+C00599,60+,Affluent,Salary
+C00600,36-45,Affluent,Savings
+C00601,36-45,Affluent,Current
+C00602,46-60,Mass Market,Salary
+C00603,46-60,Student,Savings
+C00604,36-45,Small Business,Salary
+C00605,60+,Affluent,Savings
+C00606,46-60,Affluent,Current
+C00607,46-60,Mass Market,Savings
+C00608,18-25,Affluent,Savings
+C00609,46-60,Mass Market,Savings
+C00610,26-35,Premium,Salary
+C00611,36-45,Mass Market,Current
+C00612,36-45,Premium,Salary
+C00613,60+,Mass Market,Savings
+C00614,60+,Affluent,Savings
+C00615,26-35,Affluent,Savings
+C00616,46-60,Mass Market,Savings
+C00617,46-60,Mass Market,Savings
+C00618,26-35,Student,Salary
+C00619,18-25,Affluent,Salary
+C00620,18-25,Mass Market,Savings
+C00621,46-60,Mass Market,Savings
+C00622,36-45,Mass Market,Current
+C00623,60+,Affluent,Current
+C00624,26-35,Affluent,Current
+C00625,60+,Mass Market,Savings
+C00626,26-35,Affluent,Savings
+C00627,46-60,Premium,Savings
+C00628,18-25,Premium,Salary
+C00629,36-45,Mass Market,Current
+C00630,46-60,Mass Market,Salary
+C00631,46-60,Mass Market,Savings
+C00632,46-60,Mass Market,Savings
+C00633,18-25,Mass Market,Savings
+C00634,26-35,Mass Market,Salary
+C00635,18-25,Mass Market,Savings
+C00636,18-25,Affluent,Current
+C00637,36-45,Mass Market,Savings
+C00638,36-45,Premium,Savings
+C00639,46-60,Mass Market,Savings
+C00640,46-60,Affluent,Savings
+C00641,46-60,Mass Market,Salary
+C00642,46-60,Student,Salary
+C00643,18-25,Student,Current
+C00644,26-35,Mass Market,Savings
+C00645,36-45,Affluent,Salary
+C00646,46-60,Mass Market,Savings
+C00647,18-25,Affluent,Salary
+C00648,36-45,Mass Market,Salary
+C00649,36-45,Mass Market,Savings
+C00650,18-25,Mass Market,Savings
+C00651,26-35,Student,Savings
+C00652,46-60,Mass Market,Savings
+C00653,36-45,Affluent,Salary
+C00654,26-35,Mass Market,Current
+C00655,46-60,Mass Market,Savings
+C00656,26-35,Mass Market,Savings
+C00657,46-60,Small Business,Salary
+C00658,26-35,Student,Savings
+C00659,36-45,Mass Market,Savings
+C00660,26-35,Premium,Current
+C00661,26-35,Mass Market,Savings
+C00662,46-60,Mass Market,Savings
+C00663,26-35,Affluent,Savings
+C00664,18-25,Mass Market,Savings
+C00665,26-35,Mass Market,Salary
+C00666,36-45,Affluent,Salary
+C00667,46-60,Mass Market,Salary
+C00668,60+,Student,Salary
+C00669,26-35,Affluent,Savings
+C00670,26-35,Student,Savings
+C00671,18-25,Affluent,Current
+C00672,36-45,Student,Savings
+C00673,60+,Mass Market,Salary
+C00674,36-45,Affluent,Savings
+C00675,36-45,Affluent,Savings
+C00676,26-35,Small Business,Current
+C00677,46-60,Mass Market,Salary
+C00678,36-45,Affluent,Current
+C00679,18-25,Premium,Savings
+C00680,26-35,Mass Market,Savings
+C00681,18-25,Student,Savings
+C00682,26-35,Mass Market,Current
+C00683,18-25,Mass Market,Savings
+C00684,26-35,Affluent,Salary
+C00685,36-45,Mass Market,Savings
+C00686,26-35,Mass Market,Savings
+C00687,26-35,Mass Market,Salary
+C00688,60+,Mass Market,Savings
+C00689,46-60,Premium,Current
+C00690,36-45,Student,Savings
+C00691,26-35,Affluent,Salary
+C00692,46-60,Mass Market,Savings
+C00693,26-35,Affluent,Savings
+C00694,26-35,Student,Salary
+C00695,46-60,Premium,Current
+C00696,36-45,Mass Market,Savings
+C00697,46-60,Mass Market,Savings
+C00698,36-45,Small Business,Savings
+C00699,36-45,Student,Salary
+C00700,26-35,Mass Market,Current
+C00701,26-35,Student,Salary
+C00702,26-35,Mass Market,Salary
+C00703,26-35,Mass Market,Savings
+C00704,46-60,Premium,Current
+C00705,26-35,Affluent,Current
+C00706,36-45,Mass Market,Salary
+C00707,46-60,Small Business,Current
+C00708,46-60,Student,Savings
+C00709,26-35,Mass Market,Salary
+C00710,36-45,Affluent,Current
+C00711,60+,Premium,Salary
+C00712,36-45,Affluent,Savings
+C00713,46-60,Small Business,Savings
+C00714,46-60,Affluent,Current
+C00715,46-60,Mass Market,Salary
+C00716,26-35,Mass Market,Savings
+C00717,36-45,Student,Savings
+C00718,18-25,Small Business,Salary
+C00719,36-45,Mass Market,Salary
+C00720,60+,Mass Market,Savings
+C00721,36-45,Premium,Savings
+C00722,26-35,Mass Market,Savings
+C00723,18-25,Mass Market,Savings
+C00724,60+,Student,Savings
+C00725,18-25,Student,Savings
+C00726,18-25,Student,Current
+C00727,26-35,Affluent,Savings
+C00728,18-25,Mass Market,Savings
+C00729,26-35,Small Business,Salary
+C00730,36-45,Mass Market,Savings
+C00731,26-35,Mass Market,Salary
+C00732,18-25,Student,Savings
+C00733,18-25,Affluent,Salary
+C00734,26-35,Student,Salary
+C00735,18-25,Mass Market,Savings
+C00736,36-45,Small Business,Current
+C00737,26-35,Affluent,Current
+C00738,26-35,Affluent,Savings
+C00739,26-35,Small Business,Salary
+C00740,26-35,Mass Market,Savings
+C00741,18-25,Premium,Savings
+C00742,18-25,Affluent,Salary
+C00743,46-60,Student,Savings
+C00744,18-25,Student,Savings
+C00745,36-45,Affluent,Savings
+C00746,36-45,Mass Market,Salary
+C00747,26-35,Mass Market,Savings
+C00748,26-35,Small Business,Savings
+C00749,46-60,Small Business,Current
+C00750,46-60,Small Business,Salary
+C00751,26-35,Mass Market,Savings
+C00752,26-35,Mass Market,Salary
+C00753,26-35,Premium,Savings
+C00754,36-45,Premium,Current
+C00755,36-45,Mass Market,Current
+C00756,26-35,Affluent,Savings
+C00757,26-35,Mass Market,Salary
+C00758,60+,Affluent,Savings
+C00759,18-25,Mass Market,Savings
+C00760,26-35,Mass Market,Savings
+C00761,36-45,Mass Market,Savings
+C00762,26-35,Small Business,Salary
+C00763,18-25,Premium,Savings
+C00764,18-25,Small Business,Salary
+C00765,46-60,Affluent,Savings
+C00766,18-25,Mass Market,Salary
+C00767,26-35,Mass Market,Salary
+C00768,18-25,Affluent,Savings
+C00769,18-25,Mass Market,Savings
+C00770,36-45,Premium,Salary
+C00771,26-35,Student,Savings
+C00772,36-45,Student,Savings
+C00773,36-45,Mass Market,Salary
+C00774,46-60,Affluent,Salary
+C00775,18-25,Mass Market,Salary
+C00776,46-60,Mass Market,Salary
+C00777,36-45,Premium,Savings
+C00778,26-35,Affluent,Salary
+C00779,46-60,Premium,Savings
+C00780,46-60,Mass Market,Salary
+C00781,26-35,Small Business,Current
+C00782,46-60,Small Business,Savings
+C00783,26-35,Affluent,Salary
+C00784,36-45,Student,Savings
+C00785,60+,Mass Market,Current
+C00786,26-35,Premium,Savings
+C00787,46-60,Student,Savings
+C00788,26-35,Student,Savings
+C00789,46-60,Student,Salary
+C00790,36-45,Affluent,Savings
+C00791,26-35,Student,Current
+C00792,26-35,Affluent,Savings
+C00793,26-35,Mass Market,Salary
+C00794,18-25,Mass Market,Salary
+C00795,18-25,Premium,Savings
+C00796,26-35,Affluent,Savings
+C00797,18-25,Affluent,Current
+C00798,26-35,Small Business,Savings
+C00799,36-45,Affluent,Savings
+C00800,36-45,Mass Market,Savings
+C00801,46-60,Mass Market,Savings
+C00802,26-35,Affluent,Salary
+C00803,46-60,Premium,Salary
+C00804,36-45,Affluent,Current
+C00805,18-25,Affluent,Savings
+C00806,18-25,Premium,Salary
+C00807,36-45,Premium,Current
+C00808,26-35,Student,Salary
+C00809,36-45,Mass Market,Savings
+C00810,60+,Premium,Savings
+C00811,18-25,Affluent,Current
+C00812,18-25,Mass Market,Salary
+C00813,60+,Affluent,Savings
+C00814,36-45,Premium,Savings
+C00815,18-25,Affluent,Savings
+C00816,46-60,Student,Salary
+C00817,46-60,Mass Market,Salary
+C00818,36-45,Mass Market,Salary
+C00819,36-45,Mass Market,Current
+C00820,26-35,Mass Market,Salary
+C00821,18-25,Affluent,Savings
+C00822,36-45,Student,Savings
+C00823,26-35,Premium,Current
+C00824,36-45,Mass Market,Current
+C00825,46-60,Mass Market,Savings
+C00826,18-25,Mass Market,Savings
+C00827,36-45,Affluent,Salary
+C00828,26-35,Mass Market,Salary
+C00829,46-60,Affluent,Savings
+C00830,26-35,Student,Salary
+C00831,36-45,Affluent,Savings
+C00832,36-45,Mass Market,Savings
+C00833,26-35,Mass Market,Savings
+C00834,36-45,Affluent,Savings
+C00835,36-45,Affluent,Savings
+C00836,36-45,Mass Market,Current
+C00837,46-60,Student,Salary
+C00838,60+,Affluent,Savings
+C00839,26-35,Affluent,Salary
+C00840,36-45,Mass Market,Salary
+C00841,18-25,Mass Market,Savings
+C00842,46-60,Mass Market,Savings
+C00843,36-45,Mass Market,Savings
+C00844,26-35,Affluent,Current
+C00845,18-25,Affluent,Savings
+C00846,46-60,Student,Current
+C00847,26-35,Small Business,Current
+C00848,36-45,Mass Market,Current
+C00849,18-25,Mass Market,Savings
+C00850,60+,Student,Savings
+C00851,26-35,Small Business,Savings
+C00852,26-35,Student,Salary
+C00853,46-60,Mass Market,Current
+C00854,46-60,Mass Market,Current
+C00855,26-35,Mass Market,Current
+C00856,26-35,Student,Savings
+C00857,46-60,Affluent,Savings
+C00858,46-60,Affluent,Savings
+C00859,26-35,Affluent,Savings
+C00860,36-45,Mass Market,Savings
+C00861,46-60,Affluent,Savings
+C00862,46-60,Mass Market,Salary
+C00863,46-60,Affluent,Savings
+C00864,36-45,Premium,Savings
+C00865,18-25,Affluent,Savings
+C00866,46-60,Mass Market,Savings
+C00867,46-60,Student,Savings
+C00868,46-60,Premium,Savings
+C00869,18-25,Mass Market,Savings
+C00870,26-35,Mass Market,Salary
+C00871,46-60,Affluent,Savings
+C00872,18-25,Mass Market,Savings
+C00873,60+,Mass Market,Savings
+C00874,26-35,Mass Market,Savings
+C00875,36-45,Mass Market,Savings
+C00876,46-60,Affluent,Savings
+C00877,26-35,Affluent,Salary
+C00878,26-35,Mass Market,Salary
+C00879,36-45,Premium,Current
+C00880,36-45,Mass Market,Savings
+C00881,26-35,Mass Market,Savings
+C00882,36-45,Mass Market,Savings
+C00883,60+,Student,Salary
+C00884,26-35,Small Business,Savings
+C00885,26-35,Affluent,Current
+C00886,26-35,Mass Market,Savings
+C00887,26-35,Mass Market,Savings
+C00888,18-25,Mass Market,Savings
+C00889,26-35,Student,Savings
+C00890,36-45,Mass Market,Current
+C00891,26-35,Small Business,Savings
+C00892,60+,Affluent,Savings
+C00893,26-35,Affluent,Savings
+C00894,18-25,Student,Salary
+C00895,46-60,Mass Market,Savings
+C00896,46-60,Premium,Current
+C00897,26-35,Mass Market,Savings
+C00898,26-35,Student,Current
+C00899,26-35,Affluent,Current
+C00900,36-45,Mass Market,Savings
+C00901,26-35,Student,Savings
+C00902,26-35,Mass Market,Savings
+C00903,18-25,Mass Market,Savings
+C00904,36-45,Student,Current
+C00905,60+,Affluent,Savings
+C00906,36-45,Student,Savings
+C00907,36-45,Affluent,Salary
+C00908,18-25,Affluent,Salary
+C00909,26-35,Mass Market,Savings
+C00910,26-35,Mass Market,Current
+C00911,46-60,Small Business,Savings
+C00912,46-60,Mass Market,Current
+C00913,46-60,Affluent,Savings
+C00914,60+,Mass Market,Salary
+C00915,60+,Mass Market,Savings
+C00916,60+,Affluent,Savings
+C00917,18-25,Student,Salary
+C00918,18-25,Premium,Savings
+C00919,26-35,Student,Savings
+C00920,36-45,Mass Market,Savings
+C00921,18-25,Affluent,Savings
+C00922,46-60,Mass Market,Savings
+C00923,36-45,Premium,Savings
+C00924,36-45,Mass Market,Savings
+C00925,26-35,Affluent,Current
+C00926,26-35,Mass Market,Salary
+C00927,26-35,Student,Savings
+C00928,46-60,Student,Savings
+C00929,36-45,Student,Savings
+C00930,46-60,Mass Market,Savings
+C00931,26-35,Small Business,Salary
+C00932,26-35,Mass Market,Salary
+C00933,26-35,Mass Market,Salary
+C00934,46-60,Mass Market,Salary
+C00935,46-60,Mass Market,Savings
+C00936,26-35,Affluent,Current
+C00937,60+,Mass Market,Savings
+C00938,18-25,Mass Market,Salary
+C00939,46-60,Affluent,Savings
+C00940,18-25,Student,Savings
+C00941,26-35,Affluent,Salary
+C00942,46-60,Affluent,Savings
+C00943,26-35,Mass Market,Salary
+C00944,26-35,Student,Salary
+C00945,26-35,Mass Market,Salary
+C00946,26-35,Mass Market,Savings
+C00947,36-45,Mass Market,Savings
+C00948,46-60,Affluent,Salary
+C00949,46-60,Mass Market,Savings
+C00950,26-35,Affluent,Savings
+C00951,36-45,Mass Market,Salary
+C00952,26-35,Affluent,Salary
+C00953,26-35,Affluent,Salary
+C00954,26-35,Mass Market,Savings
+C00955,60+,Mass Market,Savings
+C00956,46-60,Affluent,Salary
+C00957,46-60,Affluent,Savings
+C00958,36-45,Mass Market,Savings
+C00959,36-45,Affluent,Savings
+C00960,36-45,Mass Market,Salary
+C00961,36-45,Mass Market,Savings
+C00962,26-35,Mass Market,Savings
+C00963,18-25,Affluent,Savings
+C00964,18-25,Mass Market,Savings
+C00965,60+,Affluent,Current
+C00966,36-45,Mass Market,Current
+C00967,60+,Premium,Current
+C00968,26-35,Mass Market,Savings
+C00969,36-45,Affluent,Savings
+C00970,26-35,Student,Savings
+C00971,26-35,Mass Market,Salary
+C00972,18-25,Mass Market,Savings
+C00973,18-25,Affluent,Savings
+C00974,46-60,Small Business,Savings
+C00975,26-35,Small Business,Salary
+C00976,36-45,Mass Market,Salary
+C00977,26-35,Premium,Savings
+C00978,26-35,Mass Market,Current
+C00979,36-45,Mass Market,Savings
+C00980,26-35,Affluent,Salary
+C00981,60+,Affluent,Salary
+C00982,46-60,Affluent,Current
+C00983,46-60,Student,Salary
+C00984,26-35,Mass Market,Savings
+C00985,26-35,Affluent,Savings
+C00986,46-60,Mass Market,Current
+C00987,26-35,Mass Market,Current
+C00988,18-25,Mass Market,Savings
+C00989,26-35,Small Business,Savings
+C00990,46-60,Affluent,Savings
+C00991,36-45,Mass Market,Savings
+C00992,46-60,Affluent,Salary
+C00993,46-60,Small Business,Savings
+C00994,26-35,Small Business,Salary
+C00995,46-60,Affluent,Savings
+C00996,26-35,Mass Market,Current
+C00997,36-45,Affluent,Salary
+C00998,18-25,Student,Salary
+C00999,60+,Student,Salary
+C01000,26-35,Student,Savings
+C01001,18-25,Affluent,Savings
+C01002,26-35,Mass Market,Current
+C01003,18-25,Affluent,Salary
+C01004,26-35,Mass Market,Salary
+C01005,36-45,Mass Market,Current
+C01006,26-35,Affluent,Savings
+C01007,46-60,Affluent,Savings
+C01008,26-35,Student,Salary
+C01009,36-45,Student,Savings
+C01010,26-35,Student,Salary
+C01011,36-45,Premium,Savings
+C01012,36-45,Premium,Salary
+C01013,36-45,Mass Market,Salary
+C01014,60+,Affluent,Savings
+C01015,26-35,Mass Market,Salary
+C01016,26-35,Mass Market,Savings
+C01017,36-45,Mass Market,Savings
+C01018,46-60,Student,Salary
+C01019,18-25,Premium,Savings
+C01020,26-35,Small Business,Savings
+C01021,46-60,Small Business,Current
+C01022,46-60,Student,Salary
+C01023,60+,Mass Market,Savings
+C01024,36-45,Student,Current
+C01025,36-45,Student,Savings
+C01026,26-35,Student,Savings
+C01027,60+,Mass Market,Current
+C01028,26-35,Mass Market,Savings
+C01029,46-60,Small Business,Salary
+C01030,26-35,Mass Market,Current
+C01031,36-45,Mass Market,Salary
+C01032,36-45,Affluent,Salary
+C01033,36-45,Mass Market,Savings
+C01034,46-60,Mass Market,Salary
+C01035,26-35,Small Business,Current
+C01036,36-45,Student,Savings
+C01037,26-35,Small Business,Current
+C01038,26-35,Mass Market,Salary
+C01039,26-35,Mass Market,Savings
+C01040,18-25,Mass Market,Savings
+C01041,18-25,Affluent,Savings
+C01042,36-45,Mass Market,Savings
+C01043,36-45,Premium,Salary
+C01044,36-45,Small Business,Savings
+C01045,18-25,Affluent,Salary
+C01046,26-35,Mass Market,Salary
+C01047,26-35,Mass Market,Savings
+C01048,46-60,Mass Market,Savings
+C01049,46-60,Mass Market,Savings
+C01050,26-35,Affluent,Savings
+C01051,36-45,Mass Market,Savings
+C01052,18-25,Affluent,Savings
+C01053,26-35,Student,Salary
+C01054,18-25,Mass Market,Current
+C01055,26-35,Mass Market,Savings
+C01056,36-45,Mass Market,Savings
+C01057,46-60,Mass Market,Salary
+C01058,26-35,Affluent,Savings
+C01059,36-45,Student,Current
+C01060,36-45,Student,Savings
+C01061,60+,Affluent,Salary
+C01062,36-45,Mass Market,Savings
+C01063,26-35,Mass Market,Savings
+C01064,36-45,Mass Market,Savings
+C01065,26-35,Mass Market,Savings
+C01066,60+,Student,Current
+C01067,26-35,Affluent,Savings
+C01068,36-45,Mass Market,Savings
+C01069,18-25,Mass Market,Savings
+C01070,26-35,Mass Market,Current
+C01071,46-60,Small Business,Salary
+C01072,36-45,Mass Market,Savings
+C01073,26-35,Mass Market,Salary
+C01074,60+,Mass Market,Salary
+C01075,46-60,Student,Savings
+C01076,26-35,Affluent,Savings
+C01077,36-45,Affluent,Savings
+C01078,36-45,Mass Market,Savings
+C01079,36-45,Mass Market,Salary
+C01080,26-35,Student,Savings
+C01081,26-35,Mass Market,Savings
+C01082,46-60,Mass Market,Current
+C01083,46-60,Affluent,Savings
+C01084,46-60,Mass Market,Salary
+C01085,60+,Mass Market,Current
+C01086,46-60,Student,Savings
+C01087,46-60,Affluent,Savings
+C01088,46-60,Mass Market,Savings
+C01089,36-45,Mass Market,Salary
+C01090,26-35,Premium,Savings
+C01091,26-35,Mass Market,Salary
+C01092,36-45,Mass Market,Salary
+C01093,26-35,Affluent,Savings
+C01094,26-35,Affluent,Current
+C01095,36-45,Small Business,Savings
+C01096,26-35,Mass Market,Savings
+C01097,26-35,Mass Market,Salary
+C01098,46-60,Affluent,Savings
+C01099,46-60,Affluent,Salary
+C01100,26-35,Mass Market,Current
+C01101,18-25,Affluent,Savings
+C01102,26-35,Mass Market,Savings
+C01103,46-60,Student,Savings
+C01104,46-60,Student,Savings
+C01105,18-25,Mass Market,Current
+C01106,46-60,Small Business,Savings
+C01107,18-25,Small Business,Salary
+C01108,26-35,Mass Market,Savings
+C01109,60+,Mass Market,Savings
+C01110,26-35,Affluent,Savings
+C01111,26-35,Mass Market,Savings
+C01112,26-35,Mass Market,Savings
+C01113,36-45,Mass Market,Savings
+C01114,60+,Small Business,Current
+C01115,60+,Mass Market,Savings
+C01116,18-25,Premium,Savings
+C01117,18-25,Mass Market,Savings
+C01118,46-60,Mass Market,Savings
+C01119,26-35,Student,Savings
+C01120,46-60,Mass Market,Salary
+C01121,36-45,Mass Market,Savings
+C01122,18-25,Mass Market,Savings
+C01123,46-60,Affluent,Savings
+C01124,26-35,Mass Market,Savings
+C01125,26-35,Mass Market,Salary
+C01126,36-45,Mass Market,Salary
+C01127,36-45,Mass Market,Salary
+C01128,36-45,Mass Market,Savings
+C01129,36-45,Affluent,Savings
+C01130,60+,Mass Market,Savings
+C01131,60+,Mass Market,Salary
+C01132,36-45,Affluent,Savings
+C01133,18-25,Premium,Savings
+C01134,36-45,Mass Market,Current
+C01135,60+,Mass Market,Salary
+C01136,26-35,Mass Market,Savings
+C01137,26-35,Small Business,Savings
+C01138,26-35,Mass Market,Salary
+C01139,18-25,Mass Market,Savings
+C01140,36-45,Mass Market,Salary
+C01141,26-35,Mass Market,Savings
+C01142,46-60,Mass Market,Salary
+C01143,46-60,Mass Market,Salary
+C01144,46-60,Affluent,Savings
+C01145,26-35,Affluent,Salary
+C01146,26-35,Affluent,Savings
+C01147,46-60,Premium,Savings
+C01148,46-60,Mass Market,Savings
+C01149,36-45,Small Business,Current
+C01150,46-60,Premium,Savings
+C01151,18-25,Student,Savings
+C01152,46-60,Premium,Salary
+C01153,18-25,Mass Market,Salary
+C01154,26-35,Mass Market,Savings
+C01155,36-45,Mass Market,Savings
+C01156,18-25,Mass Market,Savings
+C01157,18-25,Affluent,Savings
+C01158,18-25,Mass Market,Salary
+C01159,26-35,Mass Market,Salary
+C01160,46-60,Small Business,Savings
+C01161,18-25,Affluent,Savings
+C01162,36-45,Affluent,Savings
+C01163,46-60,Mass Market,Savings
+C01164,26-35,Affluent,Savings
+C01165,18-25,Student,Savings
+C01166,46-60,Affluent,Savings
+C01167,46-60,Affluent,Savings
+C01168,36-45,Affluent,Salary
+C01169,46-60,Mass Market,Salary
+C01170,18-25,Affluent,Savings
+C01171,26-35,Small Business,Savings
+C01172,46-60,Mass Market,Salary
+C01173,26-35,Mass Market,Savings
+C01174,46-60,Mass Market,Salary
+C01175,36-45,Mass Market,Savings
+C01176,46-60,Small Business,Salary
+C01177,26-35,Premium,Savings
+C01178,26-35,Mass Market,Salary
+C01179,26-35,Mass Market,Savings
+C01180,26-35,Mass Market,Salary
+C01181,46-60,Mass Market,Savings
+C01182,18-25,Affluent,Savings
+C01183,18-25,Student,Salary
+C01184,26-35,Affluent,Savings
+C01185,26-35,Mass Market,Savings
+C01186,46-60,Premium,Savings
+C01187,26-35,Premium,Salary
+C01188,60+,Mass Market,Salary
+C01189,18-25,Affluent,Savings
+C01190,36-45,Affluent,Salary
+C01191,26-35,Student,Salary
+C01192,26-35,Mass Market,Current
+C01193,46-60,Mass Market,Savings
+C01194,60+,Affluent,Savings
+C01195,46-60,Mass Market,Savings
+C01196,26-35,Mass Market,Savings
+C01197,26-35,Student,Savings
+C01198,36-45,Mass Market,Salary
+C01199,26-35,Affluent,Current
+C01200,46-60,Small Business,Current
+C01201,36-45,Affluent,Savings
+C01202,36-45,Affluent,Savings
+C01203,46-60,Affluent,Salary
+C01204,36-45,Mass Market,Savings
+C01205,18-25,Mass Market,Salary
+C01206,18-25,Affluent,Savings
+C01207,36-45,Mass Market,Savings
+C01208,36-45,Mass Market,Current
+C01209,26-35,Mass Market,Current
+C01210,26-35,Student,Savings
+C01211,46-60,Mass Market,Current
+C01212,46-60,Premium,Savings
+C01213,36-45,Mass Market,Savings
+C01214,26-35,Affluent,Savings
+C01215,26-35,Mass Market,Current
+C01216,36-45,Mass Market,Current
+C01217,26-35,Affluent,Savings
+C01218,36-45,Affluent,Salary
+C01219,36-45,Mass Market,Salary
+C01220,18-25,Mass Market,Savings
+C01221,18-25,Mass Market,Savings
+C01222,26-35,Mass Market,Savings
+C01223,46-60,Affluent,Savings
+C01224,36-45,Mass Market,Salary
+C01225,26-35,Affluent,Salary
+C01226,46-60,Mass Market,Savings
+C01227,26-35,Affluent,Savings
+C01228,36-45,Mass Market,Savings
+C01229,60+,Affluent,Savings
+C01230,18-25,Mass Market,Savings
+C01231,26-35,Small Business,Savings
+C01232,36-45,Affluent,Savings
+C01233,26-35,Student,Savings
+C01234,36-45,Mass Market,Savings
+C01235,26-35,Mass Market,Savings
+C01236,18-25,Mass Market,Savings
+C01237,26-35,Mass Market,Savings
+C01238,26-35,Affluent,Savings
+C01239,26-35,Student,Savings
+C01240,18-25,Affluent,Salary
+C01241,46-60,Affluent,Savings
+C01242,26-35,Mass Market,Savings
+C01243,26-35,Mass Market,Savings
+C01244,18-25,Student,Savings
+C01245,26-35,Mass Market,Savings
+C01246,26-35,Mass Market,Salary
+C01247,36-45,Small Business,Salary
+C01248,26-35,Small Business,Savings
+C01249,46-60,Affluent,Savings
+C01250,46-60,Mass Market,Salary
+C01251,18-25,Student,Savings
+C01252,18-25,Mass Market,Savings
+C01253,18-25,Mass Market,Salary
+C01254,36-45,Mass Market,Savings
+C01255,18-25,Small Business,Savings
+C01256,46-60,Small Business,Savings
+C01257,46-60,Affluent,Savings
+C01258,46-60,Mass Market,Salary
+C01259,36-45,Affluent,Savings
+C01260,60+,Mass Market,Savings
+C01261,18-25,Student,Savings
+C01262,26-35,Mass Market,Savings
+C01263,26-35,Mass Market,Savings
+C01264,60+,Premium,Savings
+C01265,36-45,Affluent,Savings
+C01266,46-60,Student,Savings
+C01267,26-35,Mass Market,Salary
+C01268,60+,Student,Savings
+C01269,36-45,Mass Market,Salary
+C01270,36-45,Mass Market,Savings
+C01271,60+,Affluent,Savings
+C01272,26-35,Mass Market,Salary
+C01273,26-35,Affluent,Salary
+C01274,36-45,Mass Market,Savings
+C01275,18-25,Mass Market,Savings
+C01276,26-35,Premium,Salary
+C01277,26-35,Mass Market,Savings
+C01278,18-25,Affluent,Savings
+C01279,46-60,Premium,Savings
+C01280,36-45,Mass Market,Salary
+C01281,26-35,Premium,Savings
+C01282,26-35,Mass Market,Savings
+C01283,26-35,Mass Market,Salary
+C01284,36-45,Mass Market,Savings
+C01285,46-60,Student,Salary
+C01286,60+,Affluent,Savings
+C01287,26-35,Affluent,Current
+C01288,26-35,Small Business,Savings
+C01289,26-35,Mass Market,Savings
+C01290,36-45,Student,Savings
+C01291,26-35,Premium,Salary
+C01292,36-45,Small Business,Savings
+C01293,36-45,Small Business,Savings
+C01294,26-35,Small Business,Savings
+C01295,26-35,Mass Market,Current
+C01296,26-35,Student,Current
+C01297,18-25,Student,Savings
+C01298,26-35,Affluent,Savings
+C01299,36-45,Mass Market,Current
+C01300,26-35,Small Business,Savings
+C01301,26-35,Mass Market,Savings
+C01302,36-45,Affluent,Savings
+C01303,46-60,Affluent,Savings
+C01304,26-35,Mass Market,Salary
+C01305,46-60,Premium,Savings
+C01306,46-60,Mass Market,Savings
+C01307,36-45,Affluent,Salary
+C01308,36-45,Student,Savings
+C01309,18-25,Mass Market,Salary
+C01310,60+,Premium,Savings
+C01311,26-35,Mass Market,Salary
+C01312,46-60,Student,Salary
+C01313,36-45,Small Business,Salary
+C01314,18-25,Mass Market,Savings
+C01315,18-25,Affluent,Salary
+C01316,36-45,Affluent,Current
+C01317,36-45,Affluent,Savings
+C01318,18-25,Premium,Savings
+C01319,46-60,Affluent,Current
+C01320,46-60,Affluent,Salary
+C01321,36-45,Mass Market,Salary
+C01322,26-35,Mass Market,Savings
+C01323,18-25,Student,Current
+C01324,46-60,Mass Market,Savings
+C01325,26-35,Affluent,Savings
+C01326,46-60,Mass Market,Salary
+C01327,26-35,Student,Current
+C01328,36-45,Affluent,Salary
+C01329,26-35,Mass Market,Savings
+C01330,26-35,Mass Market,Savings
+C01331,46-60,Mass Market,Current
+C01332,36-45,Small Business,Savings
+C01333,36-45,Affluent,Salary
+C01334,60+,Affluent,Salary
+C01335,60+,Premium,Salary
+C01336,46-60,Mass Market,Salary
+C01337,26-35,Mass Market,Savings
+C01338,36-45,Mass Market,Savings
+C01339,46-60,Mass Market,Salary
+C01340,26-35,Premium,Savings
+C01341,18-25,Student,Salary
+C01342,46-60,Small Business,Savings
+C01343,36-45,Student,Salary
+C01344,36-45,Affluent,Savings
+C01345,60+,Mass Market,Salary
+C01346,36-45,Affluent,Savings
+C01347,26-35,Small Business,Current
+C01348,26-35,Premium,Salary
+C01349,26-35,Affluent,Savings
+C01350,18-25,Affluent,Savings
+C01351,46-60,Premium,Savings
+C01352,46-60,Small Business,Savings
+C01353,26-35,Premium,Current
+C01354,26-35,Mass Market,Current
+C01355,46-60,Mass Market,Savings
+C01356,18-25,Affluent,Savings
+C01357,36-45,Mass Market,Salary
+C01358,26-35,Small Business,Current
+C01359,36-45,Affluent,Savings
+C01360,26-35,Affluent,Savings
+C01361,36-45,Mass Market,Savings
+C01362,26-35,Affluent,Salary
+C01363,36-45,Affluent,Current
+C01364,18-25,Mass Market,Current
+C01365,26-35,Student,Current
+C01366,36-45,Mass Market,Salary
+C01367,26-35,Mass Market,Savings
+C01368,18-25,Mass Market,Savings
+C01369,26-35,Affluent,Savings
+C01370,26-35,Premium,Salary
+C01371,18-25,Student,Savings
+C01372,60+,Mass Market,Savings
+C01373,26-35,Small Business,Salary
+C01374,46-60,Premium,Savings
+C01375,60+,Mass Market,Savings
+C01376,18-25,Mass Market,Current
+C01377,36-45,Mass Market,Salary
+C01378,46-60,Student,Savings
+C01379,36-45,Mass Market,Savings
+C01380,26-35,Affluent,Salary
+C01381,26-35,Premium,Current
+C01382,18-25,Student,Current
+C01383,36-45,Affluent,Savings
+C01384,60+,Premium,Savings
+C01385,60+,Mass Market,Savings
+C01386,18-25,Student,Savings
+C01387,36-45,Mass Market,Salary
+C01388,26-35,Mass Market,Current
+C01389,46-60,Small Business,Salary
+C01390,18-25,Mass Market,Savings
+C01391,60+,Mass Market,Savings
+C01392,46-60,Affluent,Salary
+C01393,18-25,Mass Market,Savings
+C01394,18-25,Mass Market,Savings
+C01395,46-60,Affluent,Savings
+C01396,26-35,Premium,Savings
+C01397,36-45,Student,Savings
+C01398,46-60,Mass Market,Savings
+C01399,36-45,Affluent,Salary
+C01400,26-35,Student,Savings
+C01401,26-35,Mass Market,Savings
+C01402,18-25,Mass Market,Savings
+C01403,60+,Mass Market,Savings
+C01404,26-35,Affluent,Savings
+C01405,26-35,Mass Market,Savings
+C01406,26-35,Premium,Savings
+C01407,60+,Small Business,Savings
+C01408,18-25,Mass Market,Salary
+C01409,46-60,Affluent,Savings
+C01410,36-45,Mass Market,Savings
+C01411,46-60,Mass Market,Salary
+C01412,60+,Premium,Salary
+C01413,46-60,Mass Market,Salary
+C01414,60+,Small Business,Savings
+C01415,18-25,Affluent,Salary
+C01416,46-60,Mass Market,Savings
+C01417,36-45,Mass Market,Current
+C01418,36-45,Mass Market,Salary
+C01419,46-60,Student,Savings
+C01420,60+,Affluent,Salary
+C01421,36-45,Mass Market,Salary
+C01422,36-45,Affluent,Savings
+C01423,26-35,Affluent,Savings
+C01424,26-35,Student,Salary
+C01425,26-35,Mass Market,Savings
+C01426,26-35,Mass Market,Savings
+C01427,18-25,Mass Market,Savings
+C01428,18-25,Mass Market,Salary
+C01429,46-60,Affluent,Salary
+C01430,26-35,Mass Market,Savings
+C01431,60+,Mass Market,Current
+C01432,36-45,Mass Market,Salary
+C01433,18-25,Mass Market,Savings
+C01434,26-35,Small Business,Savings
+C01435,26-35,Affluent,Savings
+C01436,60+,Mass Market,Salary
+C01437,26-35,Affluent,Savings
+C01438,36-45,Mass Market,Savings
+C01439,60+,Student,Savings
+C01440,60+,Affluent,Savings
+C01441,26-35,Affluent,Savings
+C01442,18-25,Small Business,Current
+C01443,26-35,Student,Savings
+C01444,18-25,Student,Salary
+C01445,26-35,Mass Market,Current
+C01446,36-45,Mass Market,Salary
+C01447,46-60,Affluent,Savings
+C01448,36-45,Affluent,Current
+C01449,36-45,Affluent,Salary
+C01450,26-35,Premium,Savings
+C01451,46-60,Mass Market,Savings
+C01452,36-45,Mass Market,Savings
+C01453,46-60,Affluent,Current
+C01454,60+,Mass Market,Savings
+C01455,26-35,Affluent,Salary
+C01456,18-25,Premium,Salary
+C01457,26-35,Affluent,Current
+C01458,26-35,Premium,Salary
+C01459,60+,Affluent,Current
+C01460,26-35,Premium,Savings
+C01461,46-60,Mass Market,Savings
+C01462,36-45,Premium,Salary
+C01463,26-35,Premium,Savings
+C01464,26-35,Mass Market,Salary
+C01465,36-45,Affluent,Savings
+C01466,36-45,Student,Savings
+C01467,26-35,Mass Market,Salary
+C01468,26-35,Premium,Salary
+C01469,36-45,Small Business,Salary
+C01470,26-35,Student,Savings
+C01471,60+,Mass Market,Savings
+C01472,26-35,Affluent,Current
+C01473,18-25,Small Business,Salary
+C01474,36-45,Affluent,Savings
+C01475,36-45,Mass Market,Current
+C01476,36-45,Mass Market,Savings
+C01477,26-35,Student,Current
+C01478,60+,Mass Market,Savings
+C01479,36-45,Mass Market,Salary
+C01480,36-45,Mass Market,Savings
+C01481,26-35,Premium,Current
+C01482,18-25,Affluent,Salary
+C01483,36-45,Student,Savings
+C01484,26-35,Premium,Savings
+C01485,36-45,Small Business,Savings
+C01486,18-25,Student,Current
+C01487,60+,Mass Market,Current
+C01488,26-35,Affluent,Savings
+C01489,46-60,Mass Market,Savings
+C01490,36-45,Small Business,Salary
+C01491,18-25,Mass Market,Savings
+C01492,46-60,Affluent,Savings
+C01493,36-45,Student,Salary
+C01494,46-60,Mass Market,Salary
+C01495,26-35,Student,Savings
+C01496,36-45,Mass Market,Savings
+C01497,46-60,Mass Market,Current
+C01498,36-45,Affluent,Savings
+C01499,26-35,Mass Market,Current
+C01500,36-45,Affluent,Savings
+C01501,36-45,Small Business,Savings
+C01502,60+,Mass Market,Savings
+C01503,26-35,Affluent,Current
+C01504,26-35,Student,Salary
+C01505,46-60,Premium,Savings
+C01506,36-45,Mass Market,Savings
+C01507,46-60,Small Business,Savings
+C01508,26-35,Mass Market,Current
+C01509,26-35,Affluent,Salary
+C01510,46-60,Affluent,Salary
+C01511,18-25,Student,Salary
+C01512,26-35,Mass Market,Savings
+C01513,36-45,Mass Market,Salary
+C01514,46-60,Premium,Savings
+C01515,46-60,Mass Market,Savings
+C01516,26-35,Affluent,Savings
+C01517,18-25,Premium,Salary
+C01518,60+,Affluent,Salary
+C01519,26-35,Mass Market,Savings
+C01520,26-35,Mass Market,Salary
+C01521,26-35,Small Business,Salary
+C01522,36-45,Mass Market,Salary
+C01523,46-60,Mass Market,Savings
+C01524,46-60,Mass Market,Salary
+C01525,36-45,Mass Market,Salary
+C01526,26-35,Small Business,Current
+C01527,26-35,Mass Market,Savings
+C01528,36-45,Mass Market,Salary
+C01529,18-25,Affluent,Salary
+C01530,26-35,Mass Market,Savings
+C01531,26-35,Mass Market,Salary
+C01532,18-25,Small Business,Savings
+C01533,36-45,Premium,Current
+C01534,36-45,Mass Market,Savings
+C01535,18-25,Mass Market,Savings
+C01536,36-45,Mass Market,Savings
+C01537,46-60,Mass Market,Savings
+C01538,46-60,Affluent,Savings
+C01539,46-60,Affluent,Savings
+C01540,26-35,Premium,Savings
+C01541,46-60,Student,Current
+C01542,26-35,Mass Market,Savings
+C01543,26-35,Small Business,Savings
+C01544,26-35,Affluent,Savings
+C01545,26-35,Mass Market,Savings
+C01546,26-35,Student,Savings
+C01547,26-35,Mass Market,Salary
+C01548,46-60,Affluent,Savings
+C01549,26-35,Premium,Savings
+C01550,26-35,Mass Market,Savings
+C01551,18-25,Student,Savings
+C01552,26-35,Mass Market,Current
+C01553,26-35,Student,Salary
+C01554,26-35,Mass Market,Savings
+C01555,26-35,Mass Market,Savings
+C01556,46-60,Mass Market,Current
+C01557,60+,Student,Savings
+C01558,36-45,Mass Market,Savings
+C01559,36-45,Student,Current
+C01560,46-60,Mass Market,Current
+C01561,60+,Affluent,Savings
+C01562,36-45,Mass Market,Salary
+C01563,46-60,Mass Market,Savings
+C01564,46-60,Small Business,Savings
+C01565,46-60,Mass Market,Current
+C01566,26-35,Affluent,Current
+C01567,18-25,Affluent,Current
+C01568,18-25,Affluent,Current
+C01569,36-45,Affluent,Current
+C01570,36-45,Student,Salary
+C01571,26-35,Affluent,Savings
+C01572,36-45,Affluent,Savings
+C01573,36-45,Affluent,Salary
+C01574,46-60,Affluent,Savings
+C01575,18-25,Mass Market,Salary
+C01576,26-35,Affluent,Savings
+C01577,46-60,Mass Market,Savings
+C01578,46-60,Premium,Current
+C01579,60+,Small Business,Current
+C01580,46-60,Small Business,Savings
+C01581,46-60,Student,Savings
+C01582,26-35,Affluent,Salary
+C01583,26-35,Premium,Salary
+C01584,26-35,Mass Market,Savings
+C01585,36-45,Affluent,Savings
+C01586,60+,Mass Market,Savings
+C01587,26-35,Mass Market,Savings
+C01588,36-45,Small Business,Savings
+C01589,26-35,Student,Salary
+C01590,26-35,Affluent,Savings
+C01591,26-35,Mass Market,Savings
+C01592,18-25,Affluent,Savings
+C01593,60+,Mass Market,Savings
+C01594,26-35,Student,Savings
+C01595,46-60,Small Business,Savings
+C01596,36-45,Mass Market,Savings
+C01597,26-35,Mass Market,Current
+C01598,26-35,Mass Market,Savings
+C01599,46-60,Mass Market,Savings
+C01600,26-35,Mass Market,Salary
+C01601,46-60,Mass Market,Savings
+C01602,18-25,Mass Market,Savings
+C01603,36-45,Mass Market,Salary
+C01604,46-60,Mass Market,Savings
+C01605,26-35,Premium,Savings
+C01606,26-35,Mass Market,Salary
+C01607,60+,Student,Savings
+C01608,26-35,Mass Market,Salary
+C01609,26-35,Mass Market,Savings
+C01610,26-35,Mass Market,Savings
+C01611,26-35,Premium,Savings
+C01612,46-60,Mass Market,Savings
+C01613,46-60,Affluent,Savings
+C01614,26-35,Mass Market,Savings
+C01615,46-60,Small Business,Savings
+C01616,26-35,Mass Market,Savings
+C01617,18-25,Mass Market,Savings
+C01618,36-45,Student,Savings
+C01619,60+,Mass Market,Current
+C01620,18-25,Mass Market,Savings
+C01621,26-35,Student,Salary
+C01622,36-45,Mass Market,Savings
+C01623,46-60,Mass Market,Savings
+C01624,18-25,Mass Market,Salary
+C01625,26-35,Mass Market,Salary
+C01626,46-60,Small Business,Savings
+C01627,26-35,Affluent,Savings
+C01628,26-35,Affluent,Salary
+C01629,26-35,Mass Market,Savings
+C01630,26-35,Affluent,Savings
+C01631,36-45,Affluent,Savings
+C01632,46-60,Mass Market,Savings
+C01633,36-45,Student,Salary
+C01634,36-45,Affluent,Current
+C01635,60+,Student,Savings
+C01636,26-35,Mass Market,Savings
+C01637,26-35,Mass Market,Savings
+C01638,46-60,Premium,Current
+C01639,26-35,Student,Salary
+C01640,36-45,Mass Market,Savings
+C01641,46-60,Mass Market,Salary
+C01642,18-25,Student,Savings
+C01643,26-35,Mass Market,Savings
+C01644,26-35,Mass Market,Savings
+C01645,26-35,Affluent,Savings
+C01646,26-35,Mass Market,Savings
+C01647,26-35,Mass Market,Salary
+C01648,46-60,Mass Market,Savings
+C01649,46-60,Small Business,Savings
+C01650,46-60,Mass Market,Salary
+C01651,26-35,Affluent,Salary
+C01652,26-35,Small Business,Savings
+C01653,26-35,Affluent,Savings
+C01654,18-25,Affluent,Salary
+C01655,60+,Affluent,Savings
+C01656,26-35,Mass Market,Savings
+C01657,26-35,Affluent,Savings
+C01658,46-60,Small Business,Savings
+C01659,26-35,Student,Current
+C01660,18-25,Mass Market,Salary
+C01661,26-35,Mass Market,Savings
+C01662,36-45,Student,Salary
+C01663,46-60,Mass Market,Savings
+C01664,26-35,Student,Current
+C01665,46-60,Mass Market,Savings
+C01666,46-60,Premium,Savings
+C01667,46-60,Student,Savings
+C01668,26-35,Affluent,Current
+C01669,18-25,Mass Market,Savings
+C01670,46-60,Student,Savings
+C01671,26-35,Mass Market,Savings
+C01672,36-45,Mass Market,Savings
+C01673,46-60,Affluent,Savings
+C01674,18-25,Mass Market,Savings
+C01675,46-60,Affluent,Savings
+C01676,60+,Mass Market,Salary
+C01677,36-45,Mass Market,Salary
+C01678,26-35,Student,Savings
+C01679,46-60,Mass Market,Savings
+C01680,36-45,Affluent,Savings
+C01681,46-60,Affluent,Savings
+C01682,46-60,Student,Salary
+C01683,46-60,Affluent,Savings
+C01684,26-35,Student,Salary
+C01685,18-25,Mass Market,Savings
+C01686,26-35,Mass Market,Salary
+C01687,36-45,Small Business,Salary
+C01688,36-45,Student,Current
+C01689,36-45,Affluent,Salary
+C01690,26-35,Affluent,Savings
+C01691,46-60,Affluent,Savings
+C01692,46-60,Mass Market,Savings
+C01693,26-35,Student,Salary
+C01694,46-60,Student,Salary
+C01695,36-45,Affluent,Savings
+C01696,36-45,Mass Market,Current
+C01697,26-35,Mass Market,Savings
+C01698,46-60,Mass Market,Savings
+C01699,60+,Premium,Savings
+C01700,36-45,Affluent,Savings
+C01701,46-60,Mass Market,Savings
+C01702,60+,Affluent,Salary
+C01703,26-35,Small Business,Savings
+C01704,36-45,Mass Market,Savings
+C01705,36-45,Affluent,Savings
+C01706,60+,Affluent,Savings
+C01707,18-25,Mass Market,Current
+C01708,26-35,Affluent,Salary
+C01709,46-60,Affluent,Savings
+C01710,26-35,Mass Market,Salary
+C01711,46-60,Mass Market,Salary
+C01712,26-35,Student,Salary
+C01713,60+,Mass Market,Savings
+C01714,46-60,Affluent,Savings
+C01715,26-35,Affluent,Salary
+C01716,46-60,Student,Savings
+C01717,26-35,Premium,Savings
+C01718,36-45,Student,Savings
+C01719,36-45,Affluent,Savings
+C01720,46-60,Mass Market,Savings
+C01721,18-25,Mass Market,Salary
+C01722,26-35,Mass Market,Savings
+C01723,36-45,Mass Market,Savings
+C01724,36-45,Mass Market,Salary
+C01725,36-45,Mass Market,Savings
+C01726,18-25,Mass Market,Savings
+C01727,26-35,Mass Market,Salary
+C01728,46-60,Mass Market,Salary
+C01729,18-25,Premium,Current
+C01730,26-35,Affluent,Savings
+C01731,60+,Student,Savings
+C01732,18-25,Affluent,Salary
+C01733,46-60,Student,Salary
+C01734,26-35,Student,Savings
+C01735,46-60,Mass Market,Salary
+C01736,46-60,Small Business,Current
+C01737,46-60,Mass Market,Savings
+C01738,26-35,Affluent,Savings
+C01739,36-45,Student,Savings
+C01740,46-60,Mass Market,Salary
+C01741,26-35,Affluent,Savings
+C01742,26-35,Mass Market,Current
+C01743,18-25,Mass Market,Savings
+C01744,60+,Mass Market,Salary
+C01745,36-45,Mass Market,Savings
+C01746,36-45,Mass Market,Salary
+C01747,46-60,Affluent,Savings
+C01748,36-45,Affluent,Salary
+C01749,36-45,Affluent,Current
+C01750,26-35,Affluent,Savings
+C01751,36-45,Mass Market,Salary
+C01752,26-35,Mass Market,Savings
+C01753,46-60,Premium,Salary
+C01754,46-60,Small Business,Savings
+C01755,26-35,Mass Market,Current
+C01756,36-45,Mass Market,Salary
+C01757,18-25,Student,Salary
+C01758,60+,Student,Savings
+C01759,46-60,Mass Market,Savings
+C01760,46-60,Mass Market,Salary
+C01761,26-35,Mass Market,Savings
+C01762,26-35,Affluent,Salary
+C01763,26-35,Small Business,Savings
+C01764,18-25,Affluent,Savings
+C01765,18-25,Mass Market,Salary
+C01766,18-25,Affluent,Savings
+C01767,60+,Student,Savings
+C01768,18-25,Affluent,Savings
+C01769,18-25,Student,Salary
+C01770,46-60,Mass Market,Savings
+C01771,36-45,Mass Market,Salary
+C01772,46-60,Affluent,Savings
+C01773,36-45,Affluent,Savings
+C01774,46-60,Small Business,Savings
+C01775,36-45,Affluent,Savings
+C01776,36-45,Mass Market,Savings
+C01777,36-45,Mass Market,Savings
+C01778,26-35,Affluent,Savings
+C01779,26-35,Mass Market,Current
+C01780,26-35,Premium,Savings
+C01781,26-35,Mass Market,Savings
+C01782,46-60,Mass Market,Savings
+C01783,26-35,Affluent,Savings
+C01784,26-35,Mass Market,Salary
+C01785,26-35,Affluent,Salary
+C01786,46-60,Affluent,Salary
+C01787,26-35,Affluent,Savings
+C01788,36-45,Premium,Savings
+C01789,46-60,Premium,Salary
+C01790,18-25,Student,Salary
+C01791,46-60,Mass Market,Savings
+C01792,26-35,Mass Market,Savings
+C01793,26-35,Premium,Salary
+C01794,36-45,Affluent,Salary
+C01795,46-60,Affluent,Savings
+C01796,26-35,Affluent,Savings
+C01797,36-45,Premium,Salary
+C01798,26-35,Mass Market,Current
+C01799,36-45,Affluent,Savings
+C01800,36-45,Mass Market,Savings
+C01801,36-45,Mass Market,Savings
+C01802,36-45,Affluent,Current
+C01803,18-25,Affluent,Salary
+C01804,36-45,Mass Market,Savings
+C01805,36-45,Student,Savings
+C01806,36-45,Premium,Current
+C01807,18-25,Affluent,Savings
+C01808,26-35,Small Business,Savings
+C01809,26-35,Mass Market,Savings
+C01810,18-25,Student,Savings
+C01811,26-35,Mass Market,Salary
+C01812,26-35,Mass Market,Savings
+C01813,46-60,Mass Market,Salary
+C01814,26-35,Mass Market,Current
+C01815,46-60,Affluent,Savings
+C01816,36-45,Mass Market,Salary
+C01817,46-60,Affluent,Savings
+C01818,36-45,Mass Market,Salary
+C01819,36-45,Mass Market,Savings
+C01820,36-45,Small Business,Salary
+C01821,46-60,Affluent,Savings
+C01822,36-45,Small Business,Savings
+C01823,36-45,Affluent,Savings
+C01824,36-45,Mass Market,Savings
+C01825,46-60,Affluent,Savings
+C01826,18-25,Affluent,Savings
+C01827,36-45,Mass Market,Savings
+C01828,36-45,Student,Savings
+C01829,46-60,Affluent,Current
+C01830,36-45,Premium,Savings
+C01831,26-35,Affluent,Savings
+C01832,60+,Affluent,Salary
+C01833,26-35,Mass Market,Current
+C01834,26-35,Small Business,Savings
+C01835,26-35,Mass Market,Savings
+C01836,18-25,Mass Market,Savings
+C01837,18-25,Mass Market,Savings
+C01838,26-35,Affluent,Salary
+C01839,46-60,Small Business,Savings
+C01840,46-60,Student,Salary
+C01841,18-25,Premium,Current
+C01842,36-45,Small Business,Salary
+C01843,26-35,Premium,Savings
+C01844,60+,Mass Market,Current
+C01845,26-35,Affluent,Current
+C01846,36-45,Mass Market,Salary
+C01847,26-35,Mass Market,Savings
+C01848,36-45,Mass Market,Savings
+C01849,26-35,Mass Market,Savings
+C01850,46-60,Small Business,Savings
+C01851,26-35,Small Business,Salary
+C01852,46-60,Mass Market,Current
+C01853,36-45,Premium,Savings
+C01854,46-60,Mass Market,Savings
+C01855,46-60,Mass Market,Savings
+C01856,60+,Mass Market,Salary
+C01857,26-35,Mass Market,Salary
+C01858,26-35,Mass Market,Savings
+C01859,26-35,Mass Market,Savings
+C01860,26-35,Mass Market,Salary
+C01861,36-45,Mass Market,Current
+C01862,60+,Small Business,Salary
+C01863,60+,Mass Market,Savings
+C01864,36-45,Mass Market,Savings
+C01865,36-45,Affluent,Current
+C01866,46-60,Mass Market,Savings
+C01867,60+,Affluent,Salary
+C01868,26-35,Mass Market,Salary
+C01869,36-45,Affluent,Savings
+C01870,46-60,Affluent,Savings
+C01871,26-35,Affluent,Salary
+C01872,26-35,Affluent,Salary
+C01873,60+,Mass Market,Savings
+C01874,60+,Mass Market,Salary
+C01875,46-60,Mass Market,Savings
+C01876,46-60,Affluent,Salary
+C01877,26-35,Mass Market,Current
+C01878,26-35,Mass Market,Savings
+C01879,36-45,Affluent,Current
+C01880,36-45,Mass Market,Current
+C01881,36-45,Mass Market,Current
+C01882,36-45,Affluent,Savings
+C01883,26-35,Mass Market,Current
+C01884,46-60,Student,Salary
+C01885,26-35,Small Business,Savings
+C01886,26-35,Small Business,Savings
+C01887,18-25,Mass Market,Salary
+C01888,26-35,Mass Market,Current
+C01889,46-60,Affluent,Savings
+C01890,26-35,Affluent,Salary
+C01891,26-35,Affluent,Savings
+C01892,46-60,Mass Market,Salary
+C01893,36-45,Mass Market,Savings
+C01894,18-25,Mass Market,Savings
+C01895,26-35,Mass Market,Salary
+C01896,26-35,Mass Market,Salary
+C01897,36-45,Small Business,Savings
+C01898,26-35,Mass Market,Salary
+C01899,18-25,Affluent,Salary
+C01900,18-25,Small Business,Salary
+C01901,36-45,Mass Market,Savings
+C01902,18-25,Affluent,Savings
+C01903,46-60,Affluent,Salary
+C01904,26-35,Mass Market,Salary
+C01905,36-45,Affluent,Savings
+C01906,26-35,Student,Savings
+C01907,26-35,Premium,Savings
+C01908,18-25,Student,Savings
+C01909,46-60,Small Business,Current
+C01910,46-60,Mass Market,Savings
+C01911,18-25,Premium,Current
+C01912,26-35,Affluent,Current
+C01913,46-60,Affluent,Savings
+C01914,36-45,Premium,Salary
+C01915,26-35,Premium,Savings
+C01916,26-35,Student,Savings
+C01917,36-45,Mass Market,Savings
+C01918,36-45,Affluent,Savings
+C01919,36-45,Mass Market,Savings
+C01920,60+,Affluent,Salary
+C01921,36-45,Premium,Savings
+C01922,26-35,Student,Savings
+C01923,36-45,Mass Market,Salary
+C01924,26-35,Affluent,Salary
+C01925,26-35,Mass Market,Savings
+C01926,18-25,Mass Market,Savings
+C01927,26-35,Mass Market,Savings
+C01928,36-45,Small Business,Savings
+C01929,18-25,Mass Market,Savings
+C01930,26-35,Small Business,Current
+C01931,36-45,Mass Market,Savings
+C01932,36-45,Premium,Savings
+C01933,46-60,Affluent,Salary
+C01934,46-60,Affluent,Savings
+C01935,36-45,Affluent,Savings
+C01936,18-25,Premium,Salary
+C01937,36-45,Small Business,Savings
+C01938,36-45,Affluent,Savings
+C01939,26-35,Mass Market,Savings
+C01940,18-25,Mass Market,Savings
+C01941,26-35,Premium,Current
+C01942,26-35,Affluent,Savings
+C01943,26-35,Affluent,Savings
+C01944,26-35,Affluent,Savings
+C01945,46-60,Mass Market,Savings
+C01946,46-60,Premium,Salary
+C01947,26-35,Premium,Salary
+C01948,46-60,Premium,Savings
+C01949,18-25,Premium,Savings
+C01950,46-60,Student,Salary
+C01951,60+,Affluent,Savings
+C01952,18-25,Small Business,Savings
+C01953,46-60,Mass Market,Salary
+C01954,60+,Affluent,Savings
+C01955,46-60,Premium,Savings
+C01956,60+,Affluent,Savings
+C01957,36-45,Mass Market,Savings
+C01958,18-25,Affluent,Savings
+C01959,46-60,Mass Market,Savings
+C01960,36-45,Small Business,Current
+C01961,36-45,Mass Market,Savings
+C01962,26-35,Mass Market,Salary
+C01963,36-45,Affluent,Savings
+C01964,26-35,Mass Market,Savings
+C01965,46-60,Mass Market,Savings
+C01966,18-25,Affluent,Savings
+C01967,36-45,Affluent,Current
+C01968,46-60,Mass Market,Savings
+C01969,36-45,Affluent,Savings
+C01970,36-45,Affluent,Savings
+C01971,26-35,Premium,Savings
+C01972,60+,Mass Market,Savings
+C01973,46-60,Mass Market,Savings
+C01974,26-35,Small Business,Savings
+C01975,26-35,Affluent,Salary
+C01976,26-35,Mass Market,Current
+C01977,26-35,Student,Savings
+C01978,60+,Mass Market,Savings
+C01979,46-60,Student,Savings
+C01980,26-35,Premium,Savings
+C01981,46-60,Small Business,Savings
+C01982,26-35,Small Business,Savings
+C01983,46-60,Mass Market,Salary
+C01984,26-35,Premium,Salary
+C01985,36-45,Mass Market,Savings
+C01986,46-60,Affluent,Savings
+C01987,26-35,Affluent,Savings
+C01988,36-45,Mass Market,Savings
+C01989,60+,Mass Market,Savings
+C01990,26-35,Mass Market,Savings
+C01991,18-25,Mass Market,Savings
+C01992,36-45,Mass Market,Savings
+C01993,26-35,Small Business,Current
+C01994,18-25,Affluent,Savings
+C01995,36-45,Student,Salary
+C01996,46-60,Student,Savings
+C01997,26-35,Premium,Savings
+C01998,26-35,Mass Market,Savings
+C01999,46-60,Student,Savings
+C02000,36-45,Premium,Savings
+C02001,46-60,Premium,Savings
+C02002,26-35,Small Business,Savings
+C02003,60+,Affluent,Savings
+C02004,36-45,Affluent,Savings
+C02005,18-25,Student,Current
+C02006,46-60,Affluent,Current
+C02007,36-45,Student,Current
+C02008,18-25,Mass Market,Salary
+C02009,26-35,Mass Market,Savings
+C02010,36-45,Affluent,Salary
+C02011,18-25,Mass Market,Savings
+C02012,26-35,Small Business,Savings
+C02013,18-25,Mass Market,Current
+C02014,26-35,Premium,Savings
+C02015,26-35,Mass Market,Savings
+C02016,36-45,Small Business,Savings
+C02017,26-35,Mass Market,Savings
+C02018,18-25,Mass Market,Savings
+C02019,36-45,Mass Market,Salary
+C02020,26-35,Affluent,Savings
+C02021,36-45,Small Business,Savings
+C02022,18-25,Small Business,Savings
+C02023,18-25,Mass Market,Salary
+C02024,26-35,Affluent,Salary
+C02025,26-35,Mass Market,Current
+C02026,26-35,Affluent,Savings
+C02027,46-60,Affluent,Savings
+C02028,26-35,Mass Market,Savings
+C02029,36-45,Affluent,Salary
+C02030,36-45,Student,Savings
+C02031,18-25,Mass Market,Salary
+C02032,36-45,Mass Market,Savings
+C02033,26-35,Mass Market,Salary
+C02034,26-35,Mass Market,Savings
+C02035,18-25,Mass Market,Savings
+C02036,46-60,Affluent,Savings
+C02037,60+,Mass Market,Savings
+C02038,18-25,Premium,Salary
+C02039,36-45,Student,Savings
+C02040,46-60,Small Business,Salary
+C02041,26-35,Affluent,Savings
+C02042,46-60,Mass Market,Savings
+C02043,36-45,Mass Market,Savings
+C02044,46-60,Mass Market,Savings
+C02045,60+,Small Business,Salary
+C02046,18-25,Small Business,Savings
+C02047,26-35,Mass Market,Savings
+C02048,36-45,Mass Market,Savings
+C02049,18-25,Affluent,Current
+C02050,26-35,Mass Market,Salary
+C02051,60+,Small Business,Salary
+C02052,18-25,Mass Market,Savings
+C02053,26-35,Mass Market,Savings
+C02054,46-60,Mass Market,Savings
+C02055,26-35,Mass Market,Salary
+C02056,36-45,Mass Market,Savings
+C02057,60+,Student,Salary
+C02058,36-45,Mass Market,Salary
+C02059,18-25,Affluent,Current
+C02060,18-25,Mass Market,Salary
+C02061,60+,Mass Market,Savings
+C02062,26-35,Mass Market,Savings
+C02063,36-45,Mass Market,Savings
+C02064,18-25,Mass Market,Savings
+C02065,26-35,Mass Market,Current
+C02066,60+,Student,Savings
+C02067,36-45,Premium,Salary
+C02068,60+,Small Business,Salary
+C02069,26-35,Mass Market,Savings
+C02070,36-45,Premium,Savings
+C02071,46-60,Affluent,Savings
+C02072,26-35,Mass Market,Savings
+C02073,26-35,Mass Market,Current
+C02074,46-60,Affluent,Current
+C02075,26-35,Student,Current
+C02076,36-45,Affluent,Savings
+C02077,60+,Mass Market,Salary
+C02078,26-35,Small Business,Current
+C02079,26-35,Mass Market,Salary
+C02080,18-25,Small Business,Salary
+C02081,26-35,Student,Current
+C02082,26-35,Student,Savings
+C02083,36-45,Student,Salary
+C02084,26-35,Mass Market,Savings
+C02085,36-45,Affluent,Savings
+C02086,26-35,Premium,Savings
+C02087,26-35,Premium,Savings
+C02088,26-35,Mass Market,Savings
+C02089,36-45,Mass Market,Savings
+C02090,26-35,Mass Market,Salary
+C02091,26-35,Affluent,Current
+C02092,46-60,Affluent,Salary
+C02093,36-45,Student,Salary
+C02094,26-35,Premium,Savings
+C02095,46-60,Affluent,Salary
+C02096,26-35,Mass Market,Savings
+C02097,18-25,Affluent,Savings
+C02098,36-45,Mass Market,Salary
+C02099,18-25,Mass Market,Salary
+C02100,26-35,Mass Market,Savings
+C02101,46-60,Mass Market,Salary
+C02102,18-25,Mass Market,Savings
+C02103,46-60,Affluent,Salary
+C02104,60+,Mass Market,Current
+C02105,36-45,Mass Market,Savings
+C02106,36-45,Mass Market,Salary
+C02107,36-45,Affluent,Savings
+C02108,60+,Affluent,Savings
+C02109,26-35,Mass Market,Salary
+C02110,26-35,Mass Market,Salary
+C02111,36-45,Small Business,Savings
+C02112,36-45,Affluent,Current
+C02113,26-35,Affluent,Savings
+C02114,36-45,Affluent,Savings
+C02115,18-25,Student,Current
+C02116,46-60,Student,Savings
+C02117,26-35,Mass Market,Savings
+C02118,18-25,Affluent,Salary
+C02119,18-25,Mass Market,Salary
+C02120,26-35,Affluent,Savings
+C02121,26-35,Mass Market,Savings
+C02122,18-25,Mass Market,Salary
+C02123,26-35,Small Business,Salary
+C02124,26-35,Student,Savings
+C02125,26-35,Mass Market,Savings
+C02126,26-35,Small Business,Savings
+C02127,26-35,Mass Market,Savings
+C02128,26-35,Affluent,Savings
+C02129,18-25,Student,Current
+C02130,18-25,Mass Market,Salary
+C02131,26-35,Affluent,Salary
+C02132,46-60,Affluent,Savings
+C02133,60+,Mass Market,Savings
+C02134,46-60,Mass Market,Savings
+C02135,36-45,Mass Market,Savings
+C02136,36-45,Affluent,Savings
+C02137,26-35,Mass Market,Salary
+C02138,46-60,Mass Market,Savings
+C02139,46-60,Premium,Salary
+C02140,46-60,Mass Market,Savings
+C02141,46-60,Mass Market,Savings
+C02142,26-35,Premium,Salary
+C02143,46-60,Premium,Salary
+C02144,46-60,Mass Market,Savings
+C02145,26-35,Student,Salary
+C02146,46-60,Premium,Savings
+C02147,18-25,Mass Market,Salary
+C02148,60+,Premium,Savings
+C02149,46-60,Premium,Savings
+C02150,18-25,Affluent,Current
+C02151,36-45,Affluent,Salary
+C02152,18-25,Premium,Salary
+C02153,46-60,Small Business,Savings
+C02154,46-60,Affluent,Salary
+C02155,36-45,Student,Savings
+C02156,46-60,Premium,Savings
+C02157,18-25,Student,Savings
+C02158,26-35,Small Business,Savings
+C02159,26-35,Mass Market,Savings
+C02160,18-25,Mass Market,Current
+C02161,26-35,Affluent,Savings
+C02162,26-35,Mass Market,Savings
+C02163,26-35,Affluent,Savings
+C02164,26-35,Student,Current
+C02165,46-60,Small Business,Savings
+C02166,26-35,Mass Market,Savings
+C02167,46-60,Premium,Current
+C02168,26-35,Mass Market,Salary
+C02169,26-35,Affluent,Salary
+C02170,36-45,Mass Market,Savings
+C02171,26-35,Affluent,Salary
+C02172,26-35,Affluent,Current
+C02173,36-45,Premium,Salary
+C02174,26-35,Affluent,Savings
+C02175,26-35,Mass Market,Savings
+C02176,36-45,Mass Market,Savings
+C02177,26-35,Mass Market,Salary
+C02178,46-60,Small Business,Savings
+C02179,26-35,Small Business,Savings
+C02180,60+,Mass Market,Savings
+C02181,46-60,Mass Market,Salary
+C02182,60+,Mass Market,Savings
+C02183,46-60,Affluent,Current
+C02184,18-25,Mass Market,Savings
+C02185,36-45,Mass Market,Salary
+C02186,26-35,Mass Market,Savings
+C02187,46-60,Mass Market,Savings
+C02188,36-45,Mass Market,Savings
+C02189,26-35,Mass Market,Savings
+C02190,46-60,Affluent,Current
+C02191,18-25,Affluent,Current
+C02192,36-45,Mass Market,Savings
+C02193,36-45,Affluent,Savings
+C02194,18-25,Affluent,Savings
+C02195,36-45,Student,Savings
+C02196,46-60,Small Business,Salary
+C02197,18-25,Mass Market,Current
+C02198,36-45,Student,Savings
+C02199,26-35,Premium,Savings
+C02200,36-45,Affluent,Salary
+C02201,18-25,Mass Market,Salary
+C02202,60+,Mass Market,Salary
+C02203,46-60,Mass Market,Savings
+C02204,26-35,Small Business,Savings
+C02205,26-35,Affluent,Savings
+C02206,36-45,Mass Market,Salary
+C02207,36-45,Affluent,Savings
+C02208,26-35,Mass Market,Current
+C02209,26-35,Mass Market,Savings
+C02210,18-25,Affluent,Salary
+C02211,60+,Affluent,Savings
+C02212,26-35,Student,Salary
+C02213,46-60,Affluent,Savings
+C02214,36-45,Affluent,Salary
+C02215,46-60,Student,Savings
+C02216,18-25,Mass Market,Current
+C02217,18-25,Affluent,Salary
+C02218,46-60,Premium,Savings
+C02219,60+,Mass Market,Savings
+C02220,26-35,Mass Market,Savings
+C02221,26-35,Mass Market,Savings
+C02222,26-35,Mass Market,Current
+C02223,26-35,Affluent,Savings
+C02224,26-35,Mass Market,Savings
+C02225,46-60,Affluent,Savings
+C02226,26-35,Mass Market,Savings
+C02227,36-45,Mass Market,Savings
+C02228,18-25,Mass Market,Current
+C02229,18-25,Mass Market,Savings
+C02230,36-45,Small Business,Salary
+C02231,26-35,Mass Market,Salary
+C02232,36-45,Mass Market,Savings
+C02233,18-25,Mass Market,Salary
+C02234,60+,Mass Market,Current
+C02235,46-60,Affluent,Savings
+C02236,46-60,Student,Savings
+C02237,18-25,Mass Market,Current
+C02238,26-35,Affluent,Savings
+C02239,26-35,Affluent,Savings
+C02240,36-45,Student,Savings
+C02241,26-35,Affluent,Savings
+C02242,18-25,Mass Market,Current
+C02243,26-35,Premium,Savings
+C02244,26-35,Student,Savings
+C02245,26-35,Affluent,Salary
+C02246,26-35,Small Business,Savings
+C02247,26-35,Student,Savings
+C02248,36-45,Mass Market,Savings
+C02249,26-35,Student,Salary
+C02250,26-35,Affluent,Current
+C02251,36-45,Affluent,Savings
+C02252,46-60,Affluent,Salary
+C02253,26-35,Student,Current
+C02254,36-45,Affluent,Salary
+C02255,60+,Affluent,Current
+C02256,36-45,Mass Market,Salary
+C02257,46-60,Mass Market,Current
+C02258,46-60,Small Business,Savings
+C02259,18-25,Premium,Savings
+C02260,26-35,Mass Market,Savings
+C02261,36-45,Student,Savings
+C02262,60+,Student,Salary
+C02263,26-35,Affluent,Salary
+C02264,18-25,Mass Market,Salary
+C02265,36-45,Affluent,Current
+C02266,18-25,Mass Market,Salary
+C02267,46-60,Mass Market,Current
+C02268,36-45,Affluent,Savings
+C02269,36-45,Small Business,Savings
+C02270,46-60,Mass Market,Savings
+C02271,36-45,Student,Savings
+C02272,36-45,Small Business,Savings
+C02273,46-60,Mass Market,Savings
+C02274,46-60,Mass Market,Savings
+C02275,46-60,Premium,Savings
+C02276,18-25,Premium,Salary
+C02277,36-45,Mass Market,Savings
+C02278,26-35,Affluent,Salary
+C02279,46-60,Affluent,Savings
+C02280,36-45,Premium,Salary
+C02281,26-35,Premium,Salary
+C02282,26-35,Mass Market,Salary
+C02283,26-35,Mass Market,Savings
+C02284,36-45,Mass Market,Current
+C02285,26-35,Small Business,Savings
+C02286,18-25,Small Business,Savings
+C02287,46-60,Student,Salary
+C02288,46-60,Mass Market,Savings
+C02289,26-35,Affluent,Savings
+C02290,26-35,Mass Market,Salary
+C02291,60+,Mass Market,Savings
+C02292,36-45,Mass Market,Current
+C02293,36-45,Student,Savings
+C02294,26-35,Mass Market,Savings
+C02295,26-35,Affluent,Savings
+C02296,18-25,Small Business,Savings
+C02297,36-45,Affluent,Salary
+C02298,18-25,Mass Market,Salary
+C02299,18-25,Small Business,Savings
+C02300,36-45,Affluent,Savings
+C02301,60+,Affluent,Salary
+C02302,46-60,Affluent,Savings
+C02303,36-45,Student,Savings
+C02304,36-45,Affluent,Savings
+C02305,26-35,Affluent,Salary
+C02306,26-35,Affluent,Savings
+C02307,36-45,Mass Market,Savings
+C02308,26-35,Student,Salary
+C02309,36-45,Mass Market,Salary
+C02310,46-60,Mass Market,Current
+C02311,60+,Mass Market,Current
+C02312,18-25,Mass Market,Salary
+C02313,26-35,Mass Market,Current
+C02314,26-35,Affluent,Salary
+C02315,26-35,Mass Market,Savings
+C02316,26-35,Mass Market,Savings
+C02317,26-35,Student,Salary
+C02318,46-60,Small Business,Current
+C02319,36-45,Affluent,Savings
+C02320,46-60,Mass Market,Current
+C02321,18-25,Mass Market,Salary
+C02322,18-25,Mass Market,Savings
+C02323,26-35,Mass Market,Salary
+C02324,18-25,Small Business,Savings
+C02325,26-35,Premium,Current
+C02326,60+,Mass Market,Salary
+C02327,26-35,Small Business,Salary
+C02328,26-35,Mass Market,Salary
+C02329,36-45,Mass Market,Current
+C02330,36-45,Mass Market,Savings
+C02331,36-45,Mass Market,Current
+C02332,26-35,Student,Savings
+C02333,46-60,Mass Market,Savings
+C02334,18-25,Affluent,Savings
+C02335,26-35,Mass Market,Savings
+C02336,36-45,Small Business,Savings
+C02337,46-60,Affluent,Savings
+C02338,26-35,Affluent,Savings
+C02339,36-45,Mass Market,Savings
+C02340,18-25,Small Business,Savings
+C02341,26-35,Affluent,Savings
+C02342,18-25,Mass Market,Salary
+C02343,36-45,Student,Savings
+C02344,26-35,Mass Market,Salary
+C02345,36-45,Mass Market,Savings
+C02346,18-25,Affluent,Salary
+C02347,46-60,Mass Market,Current
+C02348,46-60,Affluent,Salary
+C02349,18-25,Mass Market,Salary
+C02350,18-25,Mass Market,Current
+C02351,18-25,Mass Market,Savings
+C02352,46-60,Mass Market,Savings
+C02353,26-35,Small Business,Savings
+C02354,36-45,Affluent,Salary
+C02355,26-35,Affluent,Salary
+C02356,46-60,Mass Market,Savings
+C02357,36-45,Premium,Current
+C02358,36-45,Mass Market,Savings
+C02359,60+,Mass Market,Current
+C02360,26-35,Affluent,Current
+C02361,46-60,Affluent,Savings
+C02362,18-25,Premium,Salary
+C02363,36-45,Student,Savings
+C02364,46-60,Student,Salary
+C02365,36-45,Mass Market,Current
+C02366,36-45,Mass Market,Savings
+C02367,26-35,Mass Market,Savings
+C02368,26-35,Student,Savings
+C02369,26-35,Small Business,Savings
+C02370,36-45,Small Business,Salary
+C02371,26-35,Mass Market,Savings
+C02372,26-35,Student,Savings
+C02373,26-35,Affluent,Savings
+C02374,26-35,Student,Savings
+C02375,26-35,Affluent,Savings
+C02376,18-25,Mass Market,Current
+C02377,46-60,Mass Market,Savings
+C02378,36-45,Small Business,Salary
+C02379,18-25,Mass Market,Savings
+C02380,36-45,Mass Market,Current
+C02381,46-60,Mass Market,Savings
+C02382,26-35,Mass Market,Savings
+C02383,26-35,Small Business,Savings
+C02384,18-25,Mass Market,Current
+C02385,18-25,Mass Market,Salary
+C02386,46-60,Student,Savings
+C02387,60+,Affluent,Savings
+C02388,18-25,Mass Market,Current
+C02389,46-60,Mass Market,Savings
+C02390,18-25,Mass Market,Salary
+C02391,36-45,Mass Market,Savings
+C02392,46-60,Mass Market,Salary
+C02393,26-35,Mass Market,Savings
+C02394,18-25,Premium,Savings
+C02395,36-45,Student,Current
+C02396,60+,Student,Savings
+C02397,26-35,Mass Market,Current
+C02398,26-35,Mass Market,Salary
+C02399,18-25,Small Business,Savings
+C02400,36-45,Premium,Savings
+C02401,36-45,Affluent,Savings
+C02402,46-60,Mass Market,Savings
+C02403,46-60,Mass Market,Current
+C02404,46-60,Affluent,Current
+C02405,46-60,Affluent,Savings
+C02406,26-35,Mass Market,Salary
+C02407,36-45,Small Business,Salary
+C02408,26-35,Affluent,Current
+C02409,26-35,Affluent,Savings
+C02410,60+,Mass Market,Savings
+C02411,36-45,Premium,Savings
+C02412,60+,Premium,Salary
+C02413,26-35,Mass Market,Salary
+C02414,36-45,Affluent,Salary
+C02415,36-45,Affluent,Savings
+C02416,18-25,Student,Current
+C02417,26-35,Mass Market,Salary
+C02418,36-45,Student,Savings
+C02419,18-25,Affluent,Savings
+C02420,60+,Mass Market,Savings
+C02421,18-25,Mass Market,Current
+C02422,26-35,Mass Market,Savings
+C02423,46-60,Mass Market,Savings
+C02424,18-25,Affluent,Savings
+C02425,46-60,Premium,Salary
+C02426,36-45,Mass Market,Salary
+C02427,18-25,Small Business,Salary
+C02428,36-45,Mass Market,Salary
+C02429,36-45,Affluent,Current
+C02430,46-60,Small Business,Salary
+C02431,46-60,Student,Savings
+C02432,36-45,Affluent,Salary
+C02433,36-45,Premium,Salary
+C02434,26-35,Mass Market,Current
+C02435,36-45,Mass Market,Savings
+C02436,60+,Mass Market,Savings
+C02437,36-45,Mass Market,Savings
+C02438,36-45,Mass Market,Savings
+C02439,26-35,Mass Market,Savings
+C02440,46-60,Small Business,Savings
+C02441,60+,Student,Savings
+C02442,26-35,Student,Salary
+C02443,26-35,Premium,Current
+C02444,36-45,Mass Market,Salary
+C02445,36-45,Mass Market,Savings
+C02446,36-45,Affluent,Savings
+C02447,18-25,Affluent,Savings
+C02448,26-35,Mass Market,Salary
+C02449,36-45,Affluent,Savings
+C02450,36-45,Affluent,Current
+C02451,36-45,Mass Market,Savings
+C02452,36-45,Mass Market,Savings
+C02453,36-45,Mass Market,Savings
+C02454,46-60,Affluent,Savings
+C02455,36-45,Small Business,Savings
+C02456,36-45,Affluent,Salary
+C02457,36-45,Premium,Savings
+C02458,18-25,Student,Savings
+C02459,26-35,Mass Market,Savings
+C02460,36-45,Affluent,Salary
+C02461,46-60,Affluent,Current
+C02462,36-45,Affluent,Current
+C02463,18-25,Mass Market,Savings
+C02464,36-45,Small Business,Salary
+C02465,26-35,Small Business,Savings
+C02466,46-60,Mass Market,Salary
+C02467,46-60,Mass Market,Salary
+C02468,36-45,Mass Market,Savings
+C02469,36-45,Student,Savings
+C02470,26-35,Affluent,Savings
+C02471,26-35,Mass Market,Savings
+C02472,46-60,Student,Savings
+C02473,36-45,Mass Market,Savings
+C02474,36-45,Affluent,Savings
+C02475,26-35,Mass Market,Current
+C02476,18-25,Affluent,Savings
+C02477,18-25,Affluent,Current
+C02478,26-35,Mass Market,Savings
+C02479,26-35,Mass Market,Savings
+C02480,60+,Small Business,Savings
+C02481,36-45,Affluent,Salary
+C02482,26-35,Small Business,Savings
+C02483,18-25,Affluent,Current
+C02484,26-35,Premium,Salary
+C02485,46-60,Mass Market,Current
+C02486,26-35,Student,Savings
+C02487,46-60,Mass Market,Savings
+C02488,46-60,Mass Market,Savings
+C02489,18-25,Mass Market,Current
+C02490,36-45,Mass Market,Salary
+C02491,60+,Small Business,Current
+C02492,26-35,Small Business,Savings
+C02493,18-25,Premium,Salary
+C02494,46-60,Mass Market,Current
+C02495,46-60,Student,Salary
+C02496,36-45,Premium,Salary
+C02497,36-45,Mass Market,Savings
+C02498,26-35,Affluent,Current
+C02499,46-60,Affluent,Current
+C02500,36-45,Mass Market,Savings
+C02501,18-25,Affluent,Savings
+C02502,36-45,Premium,Savings
+C02503,60+,Mass Market,Savings
+C02504,46-60,Mass Market,Current
+C02505,26-35,Affluent,Savings
+C02506,18-25,Premium,Salary
+C02507,60+,Small Business,Savings
+C02508,60+,Student,Salary
+C02509,36-45,Affluent,Current
+C02510,36-45,Affluent,Salary
+C02511,26-35,Affluent,Savings
+C02512,26-35,Affluent,Salary
+C02513,18-25,Mass Market,Savings
+C02514,18-25,Affluent,Salary
+C02515,26-35,Premium,Savings
+C02516,46-60,Affluent,Savings
+C02517,18-25,Student,Current
+C02518,26-35,Affluent,Savings
+C02519,36-45,Mass Market,Savings
+C02520,26-35,Mass Market,Savings
+C02521,26-35,Mass Market,Savings
+C02522,36-45,Mass Market,Salary
+C02523,26-35,Affluent,Current
+C02524,36-45,Mass Market,Savings
+C02525,46-60,Mass Market,Salary
+C02526,26-35,Mass Market,Current
+C02527,46-60,Student,Current
+C02528,46-60,Premium,Savings
+C02529,46-60,Mass Market,Savings
+C02530,36-45,Mass Market,Savings
+C02531,36-45,Mass Market,Salary
+C02532,36-45,Mass Market,Salary
+C02533,36-45,Mass Market,Salary
+C02534,18-25,Mass Market,Savings
+C02535,60+,Mass Market,Salary
+C02536,36-45,Small Business,Savings
+C02537,46-60,Affluent,Current
+C02538,26-35,Student,Savings
+C02539,18-25,Mass Market,Salary
+C02540,36-45,Mass Market,Salary
+C02541,36-45,Small Business,Savings
+C02542,26-35,Mass Market,Salary
+C02543,26-35,Affluent,Current
+C02544,26-35,Small Business,Savings
+C02545,36-45,Affluent,Savings
+C02546,26-35,Mass Market,Current
+C02547,60+,Affluent,Savings
+C02548,26-35,Mass Market,Savings
+C02549,26-35,Mass Market,Salary
+C02550,26-35,Mass Market,Savings
+C02551,36-45,Student,Salary
+C02552,36-45,Affluent,Current
+C02553,36-45,Mass Market,Savings
+C02554,60+,Mass Market,Salary
+C02555,26-35,Affluent,Savings
+C02556,36-45,Small Business,Savings
+C02557,18-25,Mass Market,Current
+C02558,26-35,Mass Market,Salary
+C02559,26-35,Student,Savings
+C02560,18-25,Student,Salary
+C02561,36-45,Small Business,Salary
+C02562,36-45,Mass Market,Savings
+C02563,46-60,Mass Market,Savings
+C02564,36-45,Mass Market,Savings
+C02565,36-45,Mass Market,Current
+C02566,26-35,Student,Savings
+C02567,18-25,Mass Market,Savings
+C02568,18-25,Affluent,Savings
+C02569,36-45,Small Business,Salary
+C02570,60+,Small Business,Savings
+C02571,18-25,Affluent,Savings
+C02572,36-45,Small Business,Savings
+C02573,46-60,Mass Market,Savings
+C02574,46-60,Mass Market,Savings
+C02575,36-45,Mass Market,Salary
+C02576,36-45,Small Business,Current
+C02577,36-45,Small Business,Savings
+C02578,46-60,Mass Market,Salary
+C02579,18-25,Mass Market,Savings
+C02580,46-60,Mass Market,Salary
+C02581,18-25,Mass Market,Savings
+C02582,46-60,Student,Salary
+C02583,18-25,Mass Market,Salary
+C02584,26-35,Student,Salary
+C02585,18-25,Affluent,Savings
+C02586,26-35,Mass Market,Savings
+C02587,26-35,Mass Market,Salary
+C02588,26-35,Small Business,Savings
+C02589,26-35,Affluent,Savings
+C02590,26-35,Mass Market,Savings
+C02591,46-60,Mass Market,Savings
+C02592,46-60,Small Business,Savings
+C02593,36-45,Student,Savings
+C02594,18-25,Student,Current
+C02595,26-35,Affluent,Savings
+C02596,46-60,Student,Savings
+C02597,18-25,Mass Market,Savings
+C02598,26-35,Premium,Salary
+C02599,60+,Mass Market,Savings
+C02600,60+,Affluent,Current
+C02601,26-35,Small Business,Salary
+C02602,36-45,Small Business,Current
+C02603,26-35,Affluent,Savings
+C02604,46-60,Affluent,Current
+C02605,18-25,Student,Savings
+C02606,18-25,Small Business,Savings
+C02607,36-45,Premium,Savings
+C02608,26-35,Mass Market,Salary
+C02609,36-45,Mass Market,Savings
+C02610,26-35,Student,Savings
+C02611,46-60,Premium,Current
+C02612,46-60,Premium,Savings
+C02613,36-45,Affluent,Savings
+C02614,46-60,Mass Market,Salary
+C02615,26-35,Mass Market,Salary
+C02616,36-45,Student,Current
+C02617,26-35,Mass Market,Savings
+C02618,46-60,Affluent,Savings
+C02619,46-60,Premium,Savings
+C02620,46-60,Student,Current
+C02621,46-60,Mass Market,Savings
+C02622,60+,Premium,Savings
+C02623,26-35,Mass Market,Savings
+C02624,60+,Mass Market,Savings
+C02625,36-45,Mass Market,Savings
+C02626,26-35,Mass Market,Savings
+C02627,36-45,Small Business,Savings
+C02628,26-35,Small Business,Savings
+C02629,26-35,Mass Market,Savings
+C02630,26-35,Student,Savings
+C02631,18-25,Affluent,Savings
+C02632,36-45,Premium,Salary
+C02633,46-60,Student,Savings
+C02634,36-45,Affluent,Savings
+C02635,36-45,Mass Market,Savings
+C02636,26-35,Mass Market,Savings
+C02637,26-35,Affluent,Savings
+C02638,26-35,Small Business,Savings
+C02639,46-60,Affluent,Savings
+C02640,26-35,Mass Market,Salary
+C02641,36-45,Mass Market,Salary
+C02642,46-60,Small Business,Savings
+C02643,36-45,Mass Market,Savings
+C02644,46-60,Premium,Salary
+C02645,26-35,Affluent,Savings
+C02646,46-60,Mass Market,Salary
+C02647,36-45,Mass Market,Salary
+C02648,46-60,Mass Market,Savings
+C02649,36-45,Mass Market,Savings
+C02650,46-60,Premium,Savings
+C02651,60+,Student,Salary
+C02652,26-35,Mass Market,Savings
+C02653,46-60,Affluent,Current
+C02654,46-60,Mass Market,Savings
+C02655,26-35,Mass Market,Salary
+C02656,46-60,Premium,Salary
+C02657,26-35,Student,Savings
+C02658,36-45,Premium,Savings
+C02659,18-25,Mass Market,Savings
+C02660,26-35,Affluent,Salary
+C02661,46-60,Mass Market,Current
+C02662,26-35,Small Business,Savings
+C02663,26-35,Affluent,Salary
+C02664,26-35,Small Business,Savings
+C02665,36-45,Mass Market,Savings
+C02666,46-60,Affluent,Salary
+C02667,46-60,Premium,Savings
+C02668,18-25,Mass Market,Salary
+C02669,36-45,Affluent,Savings
+C02670,26-35,Affluent,Savings
+C02671,36-45,Small Business,Savings
+C02672,26-35,Mass Market,Savings
+C02673,26-35,Small Business,Savings
+C02674,36-45,Mass Market,Current
+C02675,36-45,Affluent,Savings
+C02676,36-45,Affluent,Savings
+C02677,36-45,Mass Market,Savings
+C02678,46-60,Small Business,Savings
+C02679,46-60,Small Business,Savings
+C02680,26-35,Small Business,Current
+C02681,46-60,Small Business,Current
+C02682,46-60,Affluent,Savings
+C02683,26-35,Affluent,Savings
+C02684,36-45,Student,Savings
+C02685,26-35,Mass Market,Savings
+C02686,46-60,Student,Salary
+C02687,26-35,Affluent,Savings
+C02688,36-45,Affluent,Salary
+C02689,26-35,Mass Market,Savings
+C02690,36-45,Mass Market,Current
+C02691,60+,Mass Market,Current
+C02692,26-35,Mass Market,Current
+C02693,46-60,Mass Market,Current
+C02694,60+,Mass Market,Savings
+C02695,46-60,Mass Market,Current
+C02696,26-35,Affluent,Savings
+C02697,46-60,Mass Market,Savings
+C02698,18-25,Student,Savings
+C02699,26-35,Mass Market,Savings
+C02700,46-60,Affluent,Salary
+C02701,36-45,Mass Market,Savings
+C02702,36-45,Affluent,Savings
+C02703,26-35,Affluent,Savings
+C02704,46-60,Affluent,Current
+C02705,36-45,Mass Market,Current
+C02706,26-35,Affluent,Salary
+C02707,46-60,Mass Market,Savings
+C02708,26-35,Affluent,Savings
+C02709,26-35,Mass Market,Savings
+C02710,36-45,Affluent,Savings
+C02711,60+,Mass Market,Current
+C02712,26-35,Premium,Salary
+C02713,26-35,Mass Market,Savings
+C02714,18-25,Mass Market,Savings
+C02715,46-60,Mass Market,Current
+C02716,26-35,Mass Market,Savings
+C02717,36-45,Affluent,Current
+C02718,60+,Student,Savings
+C02719,18-25,Premium,Savings
+C02720,36-45,Mass Market,Savings
+C02721,36-45,Mass Market,Savings
+C02722,46-60,Student,Current
+C02723,26-35,Mass Market,Savings
+C02724,26-35,Mass Market,Savings
+C02725,26-35,Student,Salary
+C02726,46-60,Mass Market,Savings
+C02727,46-60,Mass Market,Savings
+C02728,18-25,Mass Market,Salary
+C02729,26-35,Affluent,Savings
+C02730,46-60,Mass Market,Salary
+C02731,18-25,Affluent,Savings
+C02732,26-35,Mass Market,Salary
+C02733,36-45,Mass Market,Savings
+C02734,26-35,Mass Market,Savings
+C02735,26-35,Student,Salary
+C02736,26-35,Mass Market,Savings
+C02737,26-35,Premium,Savings
+C02738,36-45,Mass Market,Savings
+C02739,36-45,Mass Market,Savings
+C02740,36-45,Mass Market,Savings
+C02741,18-25,Affluent,Savings
+C02742,46-60,Affluent,Savings
+C02743,26-35,Student,Salary
+C02744,46-60,Small Business,Salary
+C02745,26-35,Student,Salary
+C02746,46-60,Affluent,Savings
+C02747,26-35,Affluent,Savings
+C02748,26-35,Affluent,Savings
+C02749,36-45,Mass Market,Savings
+C02750,18-25,Student,Savings
+C02751,26-35,Student,Salary
+C02752,36-45,Mass Market,Current
+C02753,46-60,Small Business,Savings
+C02754,18-25,Student,Savings
+C02755,46-60,Mass Market,Savings
+C02756,46-60,Small Business,Savings
+C02757,46-60,Mass Market,Savings
+C02758,36-45,Mass Market,Salary
+C02759,36-45,Mass Market,Savings
+C02760,36-45,Affluent,Savings
+C02761,36-45,Mass Market,Current
+C02762,46-60,Small Business,Salary
+C02763,18-25,Mass Market,Salary
+C02764,26-35,Mass Market,Savings
+C02765,18-25,Affluent,Savings
+C02766,60+,Mass Market,Current
+C02767,26-35,Premium,Salary
+C02768,36-45,Mass Market,Salary
+C02769,46-60,Small Business,Savings
+C02770,60+,Affluent,Current
+C02771,26-35,Mass Market,Savings
+C02772,46-60,Mass Market,Savings
+C02773,46-60,Mass Market,Savings
+C02774,18-25,Small Business,Savings
+C02775,46-60,Affluent,Savings
+C02776,26-35,Mass Market,Savings
+C02777,36-45,Mass Market,Current
+C02778,36-45,Student,Current
+C02779,26-35,Mass Market,Savings
+C02780,18-25,Premium,Current
+C02781,18-25,Premium,Savings
+C02782,18-25,Mass Market,Savings
+C02783,36-45,Affluent,Salary
+C02784,26-35,Mass Market,Savings
+C02785,26-35,Mass Market,Savings
+C02786,36-45,Small Business,Current
+C02787,36-45,Affluent,Savings
+C02788,36-45,Student,Savings
+C02789,60+,Affluent,Current
+C02790,26-35,Mass Market,Current
+C02791,46-60,Premium,Savings
+C02792,18-25,Affluent,Salary
+C02793,46-60,Mass Market,Savings
+C02794,60+,Mass Market,Savings
+C02795,46-60,Affluent,Savings
+C02796,36-45,Premium,Savings
+C02797,36-45,Mass Market,Salary
+C02798,26-35,Student,Current
+C02799,36-45,Mass Market,Savings
+C02800,46-60,Mass Market,Savings
+C02801,60+,Mass Market,Savings
+C02802,36-45,Student,Current
+C02803,18-25,Mass Market,Savings
+C02804,36-45,Affluent,Salary
+C02805,18-25,Mass Market,Savings
+C02806,26-35,Affluent,Savings
+C02807,26-35,Student,Salary
+C02808,46-60,Mass Market,Salary
+C02809,26-35,Small Business,Savings
+C02810,26-35,Mass Market,Savings
+C02811,18-25,Mass Market,Salary
+C02812,46-60,Affluent,Current
+C02813,36-45,Premium,Current
+C02814,18-25,Mass Market,Current
+C02815,18-25,Affluent,Salary
+C02816,36-45,Mass Market,Savings
+C02817,26-35,Affluent,Savings
+C02818,36-45,Affluent,Savings
+C02819,26-35,Small Business,Current
+C02820,46-60,Affluent,Savings
+C02821,26-35,Affluent,Savings
+C02822,36-45,Affluent,Current
+C02823,18-25,Mass Market,Savings
+C02824,60+,Mass Market,Salary
+C02825,60+,Small Business,Savings
+C02826,46-60,Mass Market,Current
+C02827,26-35,Student,Savings
+C02828,26-35,Mass Market,Savings
+C02829,46-60,Student,Savings
+C02830,46-60,Mass Market,Savings
+C02831,26-35,Small Business,Salary
+C02832,26-35,Affluent,Current
+C02833,26-35,Mass Market,Savings
+C02834,46-60,Affluent,Savings
+C02835,36-45,Affluent,Salary
+C02836,36-45,Mass Market,Savings
+C02837,36-45,Mass Market,Salary
+C02838,26-35,Premium,Savings
+C02839,26-35,Premium,Savings
+C02840,18-25,Mass Market,Savings
+C02841,46-60,Student,Savings
+C02842,26-35,Mass Market,Salary
+C02843,26-35,Mass Market,Current
+C02844,26-35,Affluent,Current
+C02845,26-35,Mass Market,Current
+C02846,36-45,Mass Market,Current
+C02847,26-35,Affluent,Current
+C02848,18-25,Mass Market,Current
+C02849,46-60,Mass Market,Salary
+C02850,26-35,Premium,Savings
+C02851,26-35,Affluent,Savings
+C02852,26-35,Student,Savings
+C02853,46-60,Affluent,Savings
+C02854,26-35,Affluent,Savings
+C02855,46-60,Mass Market,Savings
+C02856,60+,Student,Savings
+C02857,36-45,Mass Market,Savings
+C02858,26-35,Mass Market,Salary
+C02859,46-60,Student,Salary
+C02860,26-35,Premium,Savings
+C02861,26-35,Affluent,Salary
+C02862,36-45,Mass Market,Salary
+C02863,26-35,Mass Market,Salary
+C02864,18-25,Affluent,Savings
+C02865,26-35,Premium,Savings
+C02866,18-25,Affluent,Savings
+C02867,26-35,Mass Market,Current
+C02868,36-45,Mass Market,Current
+C02869,60+,Affluent,Current
+C02870,18-25,Affluent,Salary
+C02871,36-45,Mass Market,Salary
+C02872,26-35,Mass Market,Savings
+C02873,18-25,Mass Market,Salary
+C02874,26-35,Mass Market,Salary
+C02875,18-25,Affluent,Savings
+C02876,26-35,Mass Market,Salary
+C02877,26-35,Affluent,Savings
+C02878,26-35,Premium,Savings
+C02879,36-45,Small Business,Salary
+C02880,18-25,Small Business,Savings
+C02881,26-35,Mass Market,Savings
+C02882,18-25,Mass Market,Salary
+C02883,36-45,Mass Market,Savings
+C02884,26-35,Premium,Savings
+C02885,36-45,Mass Market,Savings
+C02886,26-35,Mass Market,Savings
+C02887,18-25,Mass Market,Savings
+C02888,60+,Mass Market,Savings
+C02889,18-25,Premium,Salary
+C02890,18-25,Affluent,Savings
+C02891,18-25,Affluent,Savings
+C02892,60+,Small Business,Savings
+C02893,36-45,Mass Market,Savings
+C02894,36-45,Mass Market,Current
+C02895,60+,Mass Market,Savings
+C02896,18-25,Affluent,Savings
+C02897,60+,Affluent,Savings
+C02898,26-35,Mass Market,Savings
+C02899,36-45,Small Business,Savings
+C02900,26-35,Mass Market,Savings
+C02901,26-35,Mass Market,Savings
+C02902,60+,Affluent,Savings
+C02903,18-25,Small Business,Savings
+C02904,60+,Affluent,Salary
+C02905,26-35,Small Business,Savings
+C02906,36-45,Mass Market,Savings
+C02907,60+,Affluent,Savings
+C02908,18-25,Student,Savings
+C02909,46-60,Affluent,Savings
+C02910,36-45,Mass Market,Savings
+C02911,36-45,Small Business,Savings
+C02912,18-25,Mass Market,Savings
+C02913,36-45,Mass Market,Savings
+C02914,36-45,Student,Salary
+C02915,26-35,Small Business,Current
+C02916,26-35,Small Business,Savings
+C02917,26-35,Student,Salary
+C02918,46-60,Mass Market,Savings
+C02919,18-25,Small Business,Savings
+C02920,36-45,Mass Market,Savings
+C02921,60+,Affluent,Salary
+C02922,18-25,Mass Market,Savings
+C02923,26-35,Student,Salary
+C02924,36-45,Affluent,Current
+C02925,18-25,Student,Savings
+C02926,36-45,Mass Market,Savings
+C02927,36-45,Mass Market,Savings
+C02928,36-45,Mass Market,Current
+C02929,26-35,Mass Market,Savings
+C02930,36-45,Affluent,Savings
+C02931,36-45,Mass Market,Savings
+C02932,26-35,Affluent,Salary
+C02933,36-45,Mass Market,Current
+C02934,46-60,Mass Market,Savings
+C02935,36-45,Affluent,Savings
+C02936,36-45,Mass Market,Savings
+C02937,26-35,Mass Market,Savings
+C02938,18-25,Mass Market,Savings
+C02939,26-35,Mass Market,Current
+C02940,18-25,Affluent,Savings
+C02941,60+,Mass Market,Savings
+C02942,26-35,Mass Market,Savings
+C02943,46-60,Affluent,Savings
+C02944,26-35,Affluent,Savings
+C02945,26-35,Affluent,Current
+C02946,26-35,Mass Market,Savings
+C02947,26-35,Small Business,Savings
+C02948,46-60,Mass Market,Savings
+C02949,60+,Mass Market,Savings
+C02950,46-60,Small Business,Salary
+C02951,26-35,Affluent,Salary
+C02952,46-60,Affluent,Salary
+C02953,18-25,Student,Salary
+C02954,46-60,Mass Market,Salary
+C02955,36-45,Student,Savings
+C02956,26-35,Affluent,Savings
+C02957,26-35,Mass Market,Current
+C02958,18-25,Mass Market,Savings
+C02959,26-35,Mass Market,Savings
+C02960,46-60,Small Business,Salary
+C02961,46-60,Mass Market,Savings
+C02962,60+,Mass Market,Savings
+C02963,18-25,Affluent,Savings
+C02964,36-45,Premium,Savings
+C02965,26-35,Mass Market,Savings
+C02966,36-45,Student,Savings
+C02967,26-35,Affluent,Savings
+C02968,26-35,Student,Savings
+C02969,36-45,Mass Market,Savings
+C02970,26-35,Mass Market,Savings
+C02971,26-35,Affluent,Savings
+C02972,36-45,Mass Market,Savings
+C02973,18-25,Affluent,Current
+C02974,60+,Mass Market,Savings
+C02975,36-45,Premium,Salary
+C02976,46-60,Student,Current
+C02977,36-45,Student,Savings
+C02978,36-45,Small Business,Savings
+C02979,36-45,Small Business,Savings
+C02980,46-60,Mass Market,Savings
+C02981,36-45,Mass Market,Salary
+C02982,26-35,Student,Current
+C02983,18-25,Small Business,Salary
+C02984,36-45,Small Business,Current
+C02985,18-25,Premium,Salary
+C02986,26-35,Mass Market,Salary
+C02987,18-25,Small Business,Savings
+C02988,36-45,Small Business,Savings
+C02989,26-35,Affluent,Savings
+C02990,36-45,Student,Savings
+C02991,46-60,Affluent,Savings
+C02992,46-60,Small Business,Savings
+C02993,26-35,Mass Market,Salary
+C02994,36-45,Student,Savings
+C02995,36-45,Mass Market,Salary
+C02996,36-45,Mass Market,Savings
+C02997,36-45,Mass Market,Savings
+C02998,26-35,Affluent,Salary
+C02999,60+,Mass Market,Savings
+C03000,18-25,Small Business,Current
+C03001,46-60,Affluent,Salary
+C03002,36-45,Student,Savings
+C03003,26-35,Mass Market,Savings
+C03004,46-60,Mass Market,Savings
+C03005,18-25,Premium,Savings
+C03006,46-60,Premium,Salary
+C03007,36-45,Affluent,Salary
+C03008,18-25,Student,Savings
+C03009,18-25,Student,Current
+C03010,46-60,Affluent,Salary
+C03011,26-35,Small Business,Savings
+C03012,46-60,Premium,Savings
+C03013,46-60,Affluent,Salary
+C03014,36-45,Mass Market,Current
+C03015,26-35,Mass Market,Savings
+C03016,36-45,Mass Market,Savings
+C03017,60+,Premium,Savings
+C03018,18-25,Premium,Current
+C03019,26-35,Mass Market,Current
+C03020,26-35,Affluent,Savings
+C03021,26-35,Mass Market,Salary
+C03022,46-60,Mass Market,Savings
+C03023,36-45,Small Business,Current
+C03024,36-45,Mass Market,Current
+C03025,26-35,Mass Market,Savings
+C03026,18-25,Affluent,Savings
+C03027,26-35,Mass Market,Savings
+C03028,46-60,Premium,Current
+C03029,36-45,Small Business,Current
+C03030,26-35,Affluent,Savings
+C03031,46-60,Affluent,Salary
+C03032,18-25,Mass Market,Salary
+C03033,26-35,Affluent,Savings
+C03034,26-35,Mass Market,Savings
+C03035,60+,Mass Market,Savings
+C03036,36-45,Student,Savings
+C03037,36-45,Mass Market,Salary
+C03038,18-25,Affluent,Current
+C03039,26-35,Mass Market,Savings
+C03040,36-45,Student,Savings
+C03041,26-35,Mass Market,Savings
+C03042,46-60,Mass Market,Savings
+C03043,46-60,Student,Savings
+C03044,26-35,Affluent,Salary
+C03045,46-60,Small Business,Current
+C03046,60+,Mass Market,Salary
+C03047,26-35,Premium,Savings
+C03048,36-45,Small Business,Savings
+C03049,46-60,Affluent,Salary
+C03050,26-35,Affluent,Savings
+C03051,46-60,Mass Market,Savings
+C03052,18-25,Premium,Salary
+C03053,36-45,Small Business,Salary
+C03054,46-60,Premium,Salary
+C03055,36-45,Small Business,Savings
+C03056,36-45,Affluent,Savings
+C03057,36-45,Affluent,Savings
+C03058,26-35,Mass Market,Savings
+C03059,26-35,Premium,Savings
+C03060,26-35,Student,Salary
+C03061,36-45,Affluent,Savings
+C03062,26-35,Mass Market,Savings
+C03063,26-35,Affluent,Salary
+C03064,46-60,Premium,Salary
+C03065,26-35,Small Business,Savings
+C03066,26-35,Mass Market,Current
+C03067,26-35,Mass Market,Savings
+C03068,26-35,Mass Market,Savings
+C03069,46-60,Mass Market,Savings
+C03070,26-35,Small Business,Current
+C03071,18-25,Mass Market,Salary
+C03072,60+,Affluent,Salary
+C03073,46-60,Mass Market,Savings
+C03074,36-45,Mass Market,Savings
+C03075,46-60,Small Business,Savings
+C03076,46-60,Affluent,Salary
+C03077,26-35,Mass Market,Salary
+C03078,36-45,Mass Market,Salary
+C03079,36-45,Small Business,Savings
+C03080,26-35,Small Business,Savings
+C03081,26-35,Mass Market,Savings
+C03082,18-25,Affluent,Savings
+C03083,36-45,Mass Market,Savings
+C03084,46-60,Affluent,Savings
+C03085,46-60,Mass Market,Savings
+C03086,26-35,Student,Savings
+C03087,26-35,Small Business,Salary
+C03088,26-35,Mass Market,Current
+C03089,36-45,Affluent,Salary
+C03090,46-60,Mass Market,Savings
+C03091,46-60,Mass Market,Current
+C03092,46-60,Mass Market,Savings
+C03093,46-60,Mass Market,Savings
+C03094,60+,Small Business,Savings
+C03095,26-35,Mass Market,Savings
+C03096,18-25,Student,Salary
+C03097,18-25,Mass Market,Salary
+C03098,26-35,Affluent,Savings
+C03099,26-35,Affluent,Current
+C03100,26-35,Small Business,Savings
+C03101,60+,Mass Market,Savings
+C03102,26-35,Mass Market,Current
+C03103,60+,Premium,Salary
+C03104,46-60,Premium,Salary
+C03105,36-45,Affluent,Savings
+C03106,36-45,Mass Market,Savings
+C03107,26-35,Mass Market,Savings
+C03108,36-45,Student,Savings
+C03109,26-35,Affluent,Savings
+C03110,60+,Affluent,Savings
+C03111,26-35,Mass Market,Savings
+C03112,26-35,Mass Market,Savings
+C03113,36-45,Small Business,Current
+C03114,36-45,Premium,Savings
+C03115,26-35,Mass Market,Savings
+C03116,36-45,Small Business,Salary
+C03117,26-35,Affluent,Salary
+C03118,36-45,Mass Market,Savings
+C03119,26-35,Mass Market,Savings
+C03120,26-35,Premium,Savings
+C03121,26-35,Mass Market,Salary
+C03122,26-35,Affluent,Savings
+C03123,26-35,Premium,Savings
+C03124,26-35,Mass Market,Current
+C03125,26-35,Small Business,Current
+C03126,26-35,Mass Market,Savings
+C03127,36-45,Mass Market,Savings
+C03128,18-25,Affluent,Savings
+C03129,36-45,Affluent,Savings
+C03130,60+,Mass Market,Savings
+C03131,26-35,Affluent,Salary
+C03132,46-60,Small Business,Salary
+C03133,18-25,Student,Current
+C03134,18-25,Student,Current
+C03135,36-45,Mass Market,Savings
+C03136,46-60,Mass Market,Savings
+C03137,46-60,Affluent,Current
+C03138,18-25,Mass Market,Savings
+C03139,46-60,Premium,Savings
+C03140,26-35,Mass Market,Savings
+C03141,26-35,Mass Market,Current
+C03142,26-35,Mass Market,Savings
+C03143,60+,Mass Market,Savings
+C03144,18-25,Mass Market,Savings
+C03145,46-60,Affluent,Salary
+C03146,36-45,Affluent,Savings
+C03147,46-60,Mass Market,Savings
+C03148,36-45,Mass Market,Salary
+C03149,46-60,Student,Current
+C03150,26-35,Mass Market,Savings
+C03151,18-25,Affluent,Savings
+C03152,36-45,Affluent,Salary
+C03153,26-35,Affluent,Savings
+C03154,18-25,Student,Salary
+C03155,26-35,Affluent,Salary
+C03156,26-35,Small Business,Salary
+C03157,18-25,Student,Savings
+C03158,18-25,Mass Market,Savings
+C03159,46-60,Mass Market,Savings
+C03160,26-35,Mass Market,Savings
+C03161,60+,Mass Market,Savings
+C03162,60+,Affluent,Savings
+C03163,18-25,Mass Market,Savings
+C03164,36-45,Mass Market,Current
+C03165,36-45,Mass Market,Savings
+C03166,36-45,Affluent,Savings
+C03167,18-25,Affluent,Savings
+C03168,26-35,Small Business,Current
+C03169,18-25,Mass Market,Savings
+C03170,36-45,Mass Market,Current
+C03171,60+,Small Business,Savings
+C03172,36-45,Affluent,Savings
+C03173,36-45,Affluent,Salary
+C03174,60+,Affluent,Savings
+C03175,36-45,Mass Market,Current
+C03176,18-25,Student,Salary
+C03177,46-60,Affluent,Savings
+C03178,26-35,Affluent,Savings
+C03179,18-25,Affluent,Salary
+C03180,36-45,Mass Market,Salary
+C03181,60+,Mass Market,Current
+C03182,26-35,Premium,Savings
+C03183,36-45,Affluent,Savings
+C03184,26-35,Mass Market,Salary
+C03185,18-25,Mass Market,Current
+C03186,18-25,Small Business,Savings
+C03187,36-45,Mass Market,Savings
+C03188,46-60,Mass Market,Salary
+C03189,18-25,Affluent,Savings
+C03190,26-35,Student,Salary
+C03191,26-35,Affluent,Savings
+C03192,18-25,Student,Savings
+C03193,36-45,Mass Market,Savings
+C03194,36-45,Small Business,Savings
+C03195,36-45,Small Business,Savings
+C03196,26-35,Affluent,Savings
+C03197,36-45,Affluent,Savings
+C03198,18-25,Mass Market,Savings
+C03199,26-35,Mass Market,Salary
+C03200,60+,Mass Market,Savings
+C03201,46-60,Mass Market,Savings
+C03202,46-60,Small Business,Current
+C03203,46-60,Mass Market,Savings
+C03204,36-45,Affluent,Savings
+C03205,46-60,Mass Market,Salary
+C03206,26-35,Mass Market,Savings
+C03207,18-25,Mass Market,Savings
+C03208,18-25,Mass Market,Salary
+C03209,18-25,Affluent,Salary
+C03210,18-25,Small Business,Salary
+C03211,26-35,Mass Market,Savings
+C03212,36-45,Small Business,Current
+C03213,46-60,Affluent,Savings
+C03214,36-45,Affluent,Savings
+C03215,18-25,Mass Market,Savings
+C03216,46-60,Mass Market,Salary
+C03217,26-35,Student,Savings
+C03218,18-25,Affluent,Salary
+C03219,26-35,Mass Market,Salary
+C03220,26-35,Student,Savings
+C03221,26-35,Mass Market,Savings
+C03222,46-60,Student,Salary
+C03223,46-60,Mass Market,Savings
+C03224,36-45,Small Business,Salary
+C03225,18-25,Mass Market,Savings
+C03226,46-60,Mass Market,Savings
+C03227,36-45,Affluent,Savings
+C03228,26-35,Mass Market,Savings
+C03229,36-45,Small Business,Salary
+C03230,36-45,Affluent,Savings
+C03231,26-35,Mass Market,Savings
+C03232,18-25,Mass Market,Current
+C03233,36-45,Small Business,Salary
+C03234,18-25,Affluent,Savings
+C03235,26-35,Student,Salary
+C03236,18-25,Mass Market,Savings
+C03237,60+,Small Business,Salary
+C03238,26-35,Affluent,Current
+C03239,26-35,Affluent,Salary
+C03240,26-35,Mass Market,Current
+C03241,46-60,Mass Market,Salary
+C03242,36-45,Small Business,Savings
+C03243,46-60,Small Business,Current
+C03244,26-35,Mass Market,Current
+C03245,18-25,Small Business,Savings
+C03246,36-45,Mass Market,Salary
+C03247,26-35,Mass Market,Salary
+C03248,46-60,Mass Market,Salary
+C03249,46-60,Mass Market,Savings
+C03250,36-45,Mass Market,Salary
+C03251,60+,Mass Market,Savings
+C03252,36-45,Mass Market,Salary
+C03253,26-35,Premium,Savings
+C03254,36-45,Student,Current
+C03255,18-25,Affluent,Savings
+C03256,46-60,Mass Market,Current
+C03257,18-25,Premium,Savings
+C03258,26-35,Mass Market,Salary
+C03259,36-45,Premium,Salary
+C03260,18-25,Affluent,Savings
+C03261,18-25,Mass Market,Salary
+C03262,36-45,Mass Market,Current
+C03263,18-25,Student,Savings
+C03264,36-45,Small Business,Savings
+C03265,26-35,Affluent,Savings
+C03266,26-35,Small Business,Savings
+C03267,26-35,Small Business,Savings
+C03268,46-60,Mass Market,Savings
+C03269,60+,Premium,Savings
+C03270,18-25,Mass Market,Salary
+C03271,60+,Affluent,Savings
+C03272,36-45,Mass Market,Salary
+C03273,36-45,Small Business,Salary
+C03274,36-45,Premium,Salary
+C03275,36-45,Mass Market,Savings
+C03276,46-60,Mass Market,Savings
+C03277,36-45,Mass Market,Salary
+C03278,36-45,Premium,Current
+C03279,26-35,Small Business,Salary
+C03280,18-25,Mass Market,Savings
+C03281,36-45,Affluent,Savings
+C03282,18-25,Affluent,Savings
+C03283,26-35,Mass Market,Current
+C03284,18-25,Affluent,Salary
+C03285,26-35,Mass Market,Savings
+C03286,36-45,Mass Market,Savings
+C03287,36-45,Mass Market,Savings
+C03288,26-35,Small Business,Savings
+C03289,18-25,Mass Market,Savings
+C03290,26-35,Mass Market,Savings
+C03291,26-35,Premium,Savings
+C03292,36-45,Small Business,Current
+C03293,36-45,Affluent,Salary
+C03294,36-45,Mass Market,Savings
+C03295,36-45,Affluent,Savings
+C03296,60+,Mass Market,Salary
+C03297,46-60,Affluent,Savings
+C03298,36-45,Mass Market,Savings
+C03299,36-45,Mass Market,Savings
+C03300,18-25,Mass Market,Salary
+C03301,60+,Premium,Savings
+C03302,26-35,Mass Market,Salary
+C03303,26-35,Mass Market,Savings
+C03304,60+,Affluent,Savings
+C03305,36-45,Premium,Savings
+C03306,18-25,Mass Market,Salary
+C03307,18-25,Affluent,Savings
+C03308,18-25,Affluent,Savings
+C03309,36-45,Mass Market,Salary
+C03310,18-25,Small Business,Savings
+C03311,60+,Student,Savings
+C03312,60+,Mass Market,Current
+C03313,36-45,Mass Market,Savings
+C03314,36-45,Mass Market,Savings
+C03315,26-35,Mass Market,Salary
+C03316,18-25,Affluent,Savings
+C03317,46-60,Small Business,Savings
+C03318,18-25,Student,Savings
+C03319,18-25,Mass Market,Savings
+C03320,26-35,Mass Market,Savings
+C03321,18-25,Mass Market,Savings
+C03322,26-35,Affluent,Savings
+C03323,36-45,Mass Market,Savings
+C03324,46-60,Small Business,Savings
+C03325,36-45,Student,Savings
+C03326,46-60,Mass Market,Savings
+C03327,26-35,Affluent,Salary
+C03328,46-60,Affluent,Savings
+C03329,36-45,Student,Savings
+C03330,26-35,Affluent,Salary
+C03331,60+,Mass Market,Savings
+C03332,26-35,Affluent,Salary
+C03333,18-25,Mass Market,Current
+C03334,26-35,Affluent,Savings
+C03335,26-35,Mass Market,Savings
+C03336,26-35,Affluent,Savings
+C03337,36-45,Student,Salary
+C03338,46-60,Mass Market,Savings
+C03339,26-35,Mass Market,Salary
+C03340,36-45,Premium,Salary
+C03341,26-35,Mass Market,Current
+C03342,46-60,Affluent,Savings
+C03343,26-35,Affluent,Current
+C03344,18-25,Mass Market,Current
+C03345,36-45,Student,Savings
+C03346,36-45,Affluent,Salary
+C03347,46-60,Affluent,Savings
+C03348,36-45,Mass Market,Salary
+C03349,46-60,Mass Market,Savings
+C03350,26-35,Mass Market,Savings
+C03351,18-25,Small Business,Current
+C03352,18-25,Student,Savings
+C03353,18-25,Student,Savings
+C03354,26-35,Mass Market,Savings
+C03355,36-45,Affluent,Salary
+C03356,26-35,Student,Savings
+C03357,36-45,Affluent,Current
+C03358,36-45,Mass Market,Savings
+C03359,36-45,Student,Savings
+C03360,36-45,Mass Market,Savings
+C03361,26-35,Mass Market,Savings
+C03362,26-35,Small Business,Salary
+C03363,36-45,Affluent,Salary
+C03364,36-45,Mass Market,Salary
+C03365,26-35,Affluent,Current
+C03366,26-35,Small Business,Salary
+C03367,36-45,Mass Market,Salary
+C03368,36-45,Premium,Savings
+C03369,18-25,Mass Market,Salary
+C03370,26-35,Mass Market,Savings
+C03371,46-60,Mass Market,Savings
+C03372,18-25,Affluent,Savings
+C03373,46-60,Mass Market,Savings
+C03374,26-35,Mass Market,Savings
+C03375,36-45,Affluent,Savings
+C03376,26-35,Affluent,Savings
+C03377,18-25,Premium,Salary
+C03378,46-60,Student,Savings
+C03379,26-35,Mass Market,Savings
+C03380,60+,Mass Market,Current
+C03381,26-35,Affluent,Current
+C03382,46-60,Affluent,Salary
+C03383,46-60,Mass Market,Savings
+C03384,36-45,Mass Market,Savings
+C03385,26-35,Mass Market,Salary
+C03386,36-45,Mass Market,Savings
+C03387,36-45,Small Business,Current
+C03388,60+,Affluent,Savings
+C03389,26-35,Mass Market,Savings
+C03390,26-35,Affluent,Salary
+C03391,18-25,Affluent,Savings
+C03392,36-45,Mass Market,Savings
+C03393,60+,Mass Market,Salary
+C03394,18-25,Premium,Savings
+C03395,46-60,Mass Market,Savings
+C03396,46-60,Affluent,Savings
+C03397,18-25,Affluent,Savings
+C03398,18-25,Premium,Current
+C03399,36-45,Small Business,Savings
+C03400,36-45,Student,Savings
+C03401,18-25,Affluent,Savings
+C03402,46-60,Mass Market,Salary
+C03403,36-45,Affluent,Savings
+C03404,46-60,Student,Salary
+C03405,46-60,Small Business,Savings
+C03406,46-60,Student,Savings
+C03407,36-45,Mass Market,Current
+C03408,26-35,Premium,Savings
+C03409,36-45,Student,Current
+C03410,18-25,Affluent,Salary
+C03411,36-45,Affluent,Salary
+C03412,18-25,Affluent,Savings
+C03413,36-45,Affluent,Current
+C03414,18-25,Mass Market,Savings
+C03415,26-35,Mass Market,Salary
+C03416,26-35,Student,Savings
+C03417,36-45,Small Business,Savings
+C03418,46-60,Student,Savings
+C03419,18-25,Mass Market,Savings
+C03420,46-60,Mass Market,Current
+C03421,46-60,Mass Market,Savings
+C03422,26-35,Student,Savings
+C03423,36-45,Affluent,Current
+C03424,26-35,Small Business,Savings
+C03425,26-35,Mass Market,Salary
+C03426,36-45,Affluent,Savings
+C03427,18-25,Student,Savings
+C03428,46-60,Mass Market,Savings
+C03429,46-60,Small Business,Savings
+C03430,46-60,Affluent,Savings
+C03431,36-45,Mass Market,Salary
+C03432,36-45,Mass Market,Savings
+C03433,60+,Student,Salary
+C03434,26-35,Affluent,Savings
+C03435,18-25,Premium,Current
+C03436,36-45,Student,Savings
+C03437,26-35,Mass Market,Savings
+C03438,26-35,Student,Savings
+C03439,18-25,Small Business,Savings
+C03440,36-45,Mass Market,Savings
+C03441,26-35,Premium,Savings
+C03442,26-35,Mass Market,Savings
+C03443,18-25,Mass Market,Salary
+C03444,26-35,Mass Market,Savings
+C03445,46-60,Student,Savings
+C03446,26-35,Mass Market,Savings
+C03447,36-45,Mass Market,Savings
+C03448,46-60,Affluent,Savings
+C03449,26-35,Mass Market,Current
+C03450,46-60,Student,Current
+C03451,36-45,Small Business,Current
+C03452,36-45,Mass Market,Savings
+C03453,18-25,Mass Market,Savings
+C03454,18-25,Small Business,Salary
+C03455,60+,Mass Market,Savings
+C03456,46-60,Mass Market,Savings
+C03457,60+,Small Business,Savings
+C03458,46-60,Student,Current
+C03459,18-25,Affluent,Savings
+C03460,46-60,Affluent,Salary
+C03461,26-35,Small Business,Savings
+C03462,46-60,Affluent,Salary
+C03463,18-25,Affluent,Savings
+C03464,26-35,Student,Current
+C03465,46-60,Affluent,Savings
+C03466,46-60,Affluent,Salary
+C03467,36-45,Mass Market,Savings
+C03468,26-35,Affluent,Salary
+C03469,26-35,Affluent,Salary
+C03470,60+,Mass Market,Savings
+C03471,26-35,Mass Market,Savings
+C03472,26-35,Student,Savings
+C03473,36-45,Mass Market,Salary
+C03474,26-35,Mass Market,Salary
+C03475,36-45,Mass Market,Savings
+C03476,26-35,Mass Market,Savings
+C03477,46-60,Student,Savings
+C03478,46-60,Mass Market,Savings
+C03479,60+,Mass Market,Savings
+C03480,36-45,Student,Salary
+C03481,26-35,Mass Market,Savings
+C03482,36-45,Mass Market,Salary
+C03483,46-60,Student,Salary
+C03484,36-45,Affluent,Savings
+C03485,36-45,Premium,Savings
+C03486,46-60,Student,Savings
+C03487,36-45,Small Business,Savings
+C03488,46-60,Mass Market,Current
+C03489,26-35,Student,Savings
+C03490,36-45,Premium,Savings
+C03491,36-45,Mass Market,Salary
+C03492,18-25,Small Business,Savings
+C03493,46-60,Mass Market,Savings
+C03494,36-45,Student,Salary
+C03495,18-25,Affluent,Savings
+C03496,46-60,Affluent,Savings
+C03497,36-45,Mass Market,Savings
+C03498,46-60,Small Business,Savings
+C03499,26-35,Affluent,Savings
+C03500,46-60,Mass Market,Current
+C03501,26-35,Mass Market,Savings
+C03502,36-45,Premium,Savings
+C03503,18-25,Mass Market,Savings
+C03504,36-45,Affluent,Savings
+C03505,36-45,Affluent,Salary
+C03506,36-45,Mass Market,Salary
+C03507,36-45,Affluent,Current
+C03508,46-60,Mass Market,Savings
+C03509,36-45,Small Business,Savings
+C03510,26-35,Student,Salary
+C03511,60+,Mass Market,Salary
+C03512,36-45,Affluent,Current
+C03513,60+,Affluent,Savings
+C03514,60+,Small Business,Savings
+C03515,46-60,Mass Market,Savings
+C03516,46-60,Affluent,Savings
+C03517,36-45,Small Business,Savings
+C03518,26-35,Mass Market,Savings
+C03519,36-45,Affluent,Savings
+C03520,46-60,Mass Market,Savings
+C03521,36-45,Affluent,Savings
+C03522,46-60,Mass Market,Savings
+C03523,18-25,Small Business,Savings
+C03524,26-35,Mass Market,Savings
+C03525,36-45,Mass Market,Salary
+C03526,26-35,Student,Savings
+C03527,18-25,Student,Salary
+C03528,26-35,Affluent,Savings
+C03529,46-60,Premium,Current
+C03530,36-45,Mass Market,Savings
+C03531,18-25,Affluent,Current
+C03532,18-25,Mass Market,Salary
+C03533,36-45,Mass Market,Savings
+C03534,26-35,Small Business,Salary
+C03535,36-45,Premium,Salary
+C03536,46-60,Mass Market,Salary
+C03537,26-35,Mass Market,Savings
+C03538,36-45,Small Business,Savings
+C03539,26-35,Mass Market,Salary
+C03540,26-35,Mass Market,Current
+C03541,46-60,Mass Market,Salary
+C03542,36-45,Mass Market,Savings
+C03543,46-60,Mass Market,Salary
+C03544,26-35,Small Business,Salary
+C03545,26-35,Mass Market,Salary
+C03546,36-45,Affluent,Current
+C03547,36-45,Premium,Savings
+C03548,60+,Affluent,Current
+C03549,18-25,Premium,Current
+C03550,46-60,Affluent,Savings
+C03551,46-60,Affluent,Savings
+C03552,36-45,Affluent,Salary
+C03553,26-35,Student,Savings
+C03554,36-45,Premium,Savings
+C03555,26-35,Student,Current
+C03556,46-60,Mass Market,Salary
+C03557,36-45,Affluent,Current
+C03558,46-60,Premium,Savings
+C03559,36-45,Mass Market,Savings
+C03560,36-45,Student,Savings
+C03561,36-45,Mass Market,Savings
+C03562,36-45,Mass Market,Salary
+C03563,46-60,Student,Savings
+C03564,26-35,Mass Market,Savings
+C03565,60+,Mass Market,Salary
+C03566,46-60,Mass Market,Savings
+C03567,46-60,Student,Savings
+C03568,36-45,Affluent,Savings
+C03569,46-60,Affluent,Savings
+C03570,26-35,Student,Savings
+C03571,46-60,Affluent,Salary
+C03572,18-25,Small Business,Salary
+C03573,26-35,Student,Salary
+C03574,26-35,Mass Market,Current
+C03575,26-35,Small Business,Savings
+C03576,26-35,Affluent,Salary
+C03577,46-60,Mass Market,Savings
+C03578,26-35,Mass Market,Savings
+C03579,46-60,Affluent,Savings
+C03580,18-25,Mass Market,Savings
+C03581,46-60,Affluent,Savings
+C03582,46-60,Mass Market,Savings
+C03583,26-35,Affluent,Savings
+C03584,36-45,Mass Market,Savings
+C03585,46-60,Student,Savings
+C03586,46-60,Mass Market,Savings
+C03587,26-35,Mass Market,Savings
+C03588,36-45,Mass Market,Savings
+C03589,46-60,Affluent,Savings
+C03590,26-35,Affluent,Savings
+C03591,46-60,Affluent,Current
+C03592,26-35,Mass Market,Current
+C03593,46-60,Student,Savings
+C03594,18-25,Affluent,Savings
+C03595,18-25,Mass Market,Salary
+C03596,60+,Premium,Savings
+C03597,46-60,Affluent,Savings
+C03598,46-60,Affluent,Savings
+C03599,60+,Mass Market,Salary
+C03600,26-35,Mass Market,Savings
+C03601,26-35,Affluent,Salary
+C03602,18-25,Mass Market,Current
+C03603,36-45,Mass Market,Savings
+C03604,26-35,Small Business,Savings
+C03605,60+,Affluent,Savings
+C03606,18-25,Mass Market,Savings
+C03607,18-25,Mass Market,Savings
+C03608,26-35,Premium,Savings
+C03609,26-35,Mass Market,Current
+C03610,26-35,Mass Market,Salary
+C03611,36-45,Mass Market,Salary
+C03612,26-35,Premium,Savings
+C03613,36-45,Affluent,Salary
+C03614,46-60,Mass Market,Salary
+C03615,36-45,Mass Market,Salary
+C03616,36-45,Affluent,Current
+C03617,26-35,Affluent,Savings
+C03618,26-35,Affluent,Salary
+C03619,26-35,Mass Market,Savings
+C03620,60+,Premium,Current
+C03621,36-45,Small Business,Savings
+C03622,26-35,Affluent,Savings
+C03623,26-35,Mass Market,Savings
+C03624,46-60,Affluent,Savings
+C03625,36-45,Mass Market,Savings
+C03626,36-45,Mass Market,Salary
+C03627,46-60,Mass Market,Savings
+C03628,36-45,Small Business,Savings
+C03629,36-45,Mass Market,Savings
+C03630,26-35,Student,Savings
+C03631,18-25,Affluent,Savings
+C03632,60+,Affluent,Current
+C03633,36-45,Mass Market,Salary
+C03634,26-35,Affluent,Savings
+C03635,36-45,Mass Market,Savings
+C03636,18-25,Affluent,Salary
+C03637,46-60,Mass Market,Savings
+C03638,26-35,Mass Market,Current
+C03639,46-60,Affluent,Savings
+C03640,36-45,Mass Market,Salary
+C03641,26-35,Mass Market,Savings
+C03642,18-25,Small Business,Salary
+C03643,46-60,Mass Market,Salary
+C03644,26-35,Mass Market,Savings
+C03645,18-25,Mass Market,Savings
+C03646,46-60,Mass Market,Savings
+C03647,26-35,Affluent,Savings
+C03648,26-35,Mass Market,Salary
+C03649,26-35,Affluent,Savings
+C03650,46-60,Affluent,Savings
+C03651,26-35,Mass Market,Savings
+C03652,26-35,Small Business,Savings
+C03653,26-35,Small Business,Salary
+C03654,26-35,Mass Market,Current
+C03655,26-35,Mass Market,Current
+C03656,18-25,Mass Market,Savings
+C03657,26-35,Mass Market,Current
+C03658,26-35,Affluent,Savings
+C03659,46-60,Affluent,Savings
+C03660,18-25,Mass Market,Savings
+C03661,26-35,Mass Market,Salary
+C03662,46-60,Mass Market,Current
+C03663,46-60,Small Business,Current
+C03664,36-45,Small Business,Savings
+C03665,26-35,Mass Market,Savings
+C03666,26-35,Affluent,Savings
+C03667,26-35,Affluent,Current
+C03668,18-25,Affluent,Current
+C03669,26-35,Affluent,Current
+C03670,36-45,Student,Savings
+C03671,26-35,Mass Market,Savings
+C03672,36-45,Mass Market,Savings
+C03673,26-35,Small Business,Current
+C03674,26-35,Mass Market,Salary
+C03675,46-60,Mass Market,Savings
+C03676,46-60,Premium,Current
+C03677,26-35,Premium,Current
+C03678,36-45,Affluent,Savings
+C03679,26-35,Premium,Savings
+C03680,18-25,Affluent,Savings
+C03681,46-60,Mass Market,Salary
+C03682,26-35,Affluent,Savings
+C03683,26-35,Premium,Savings
+C03684,36-45,Student,Savings
+C03685,26-35,Mass Market,Current
+C03686,18-25,Mass Market,Savings
+C03687,26-35,Student,Salary
+C03688,60+,Mass Market,Savings
+C03689,36-45,Mass Market,Salary
+C03690,26-35,Student,Savings
+C03691,18-25,Affluent,Savings
+C03692,36-45,Mass Market,Current
+C03693,18-25,Mass Market,Savings
+C03694,36-45,Mass Market,Savings
+C03695,46-60,Student,Current
+C03696,26-35,Affluent,Savings
+C03697,26-35,Mass Market,Savings
+C03698,18-25,Mass Market,Current
+C03699,18-25,Mass Market,Current
+C03700,26-35,Mass Market,Savings
+C03701,46-60,Mass Market,Savings
+C03702,26-35,Affluent,Savings
+C03703,36-45,Mass Market,Savings
+C03704,36-45,Mass Market,Savings
+C03705,18-25,Affluent,Savings
+C03706,26-35,Mass Market,Salary
+C03707,26-35,Mass Market,Savings
+C03708,36-45,Mass Market,Savings
+C03709,26-35,Mass Market,Salary
+C03710,46-60,Mass Market,Current
+C03711,46-60,Premium,Salary
+C03712,46-60,Mass Market,Savings
+C03713,60+,Student,Current
+C03714,46-60,Premium,Salary
+C03715,46-60,Mass Market,Savings
+C03716,46-60,Mass Market,Savings
+C03717,46-60,Mass Market,Savings
+C03718,46-60,Mass Market,Salary
+C03719,60+,Affluent,Savings
+C03720,36-45,Mass Market,Savings
+C03721,36-45,Student,Savings
+C03722,36-45,Affluent,Salary
+C03723,46-60,Premium,Savings
+C03724,26-35,Premium,Savings
+C03725,46-60,Affluent,Salary
+C03726,46-60,Small Business,Savings
+C03727,60+,Small Business,Savings
+C03728,26-35,Mass Market,Savings
+C03729,36-45,Mass Market,Savings
+C03730,46-60,Mass Market,Savings
+C03731,60+,Mass Market,Savings
+C03732,46-60,Affluent,Savings
+C03733,36-45,Mass Market,Salary
+C03734,36-45,Affluent,Savings
+C03735,26-35,Premium,Savings
+C03736,60+,Mass Market,Current
+C03737,26-35,Affluent,Salary
+C03738,36-45,Mass Market,Savings
+C03739,46-60,Student,Savings
+C03740,26-35,Affluent,Savings
+C03741,26-35,Mass Market,Salary
+C03742,26-35,Affluent,Salary
+C03743,46-60,Mass Market,Savings
+C03744,36-45,Premium,Savings
+C03745,18-25,Affluent,Savings
+C03746,36-45,Mass Market,Current
+C03747,26-35,Affluent,Savings
+C03748,46-60,Student,Savings
+C03749,26-35,Premium,Savings
+C03750,26-35,Affluent,Current
+C03751,18-25,Premium,Salary
+C03752,36-45,Mass Market,Savings
+C03753,26-35,Student,Salary
+C03754,46-60,Student,Savings
+C03755,26-35,Mass Market,Current
+C03756,26-35,Mass Market,Salary
+C03757,26-35,Mass Market,Savings
+C03758,26-35,Mass Market,Savings
+C03759,46-60,Mass Market,Savings
+C03760,26-35,Mass Market,Salary
+C03761,60+,Affluent,Savings
+C03762,26-35,Mass Market,Savings
+C03763,18-25,Mass Market,Savings
+C03764,26-35,Affluent,Savings
+C03765,18-25,Mass Market,Savings
+C03766,46-60,Mass Market,Salary
+C03767,36-45,Student,Savings
+C03768,26-35,Small Business,Savings
+C03769,36-45,Affluent,Savings
+C03770,36-45,Mass Market,Salary
+C03771,60+,Mass Market,Savings
+C03772,60+,Small Business,Savings
+C03773,36-45,Affluent,Savings
+C03774,46-60,Premium,Savings
+C03775,46-60,Affluent,Savings
+C03776,36-45,Mass Market,Savings
+C03777,36-45,Mass Market,Savings
+C03778,18-25,Student,Current
+C03779,46-60,Student,Savings
+C03780,60+,Mass Market,Savings
+C03781,18-25,Affluent,Current
+C03782,46-60,Mass Market,Savings
+C03783,60+,Small Business,Savings
+C03784,26-35,Mass Market,Salary
+C03785,36-45,Premium,Savings
+C03786,46-60,Mass Market,Current
+C03787,60+,Affluent,Savings
+C03788,18-25,Affluent,Salary
+C03789,26-35,Mass Market,Savings
+C03790,36-45,Student,Savings
+C03791,26-35,Student,Salary
+C03792,26-35,Student,Savings
+C03793,18-25,Mass Market,Savings
+C03794,26-35,Premium,Savings
+C03795,36-45,Affluent,Savings
+C03796,36-45,Affluent,Current
+C03797,36-45,Affluent,Savings
+C03798,46-60,Affluent,Savings
+C03799,26-35,Mass Market,Savings
+C03800,26-35,Mass Market,Savings
+C03801,18-25,Mass Market,Current
+C03802,26-35,Mass Market,Savings
+C03803,26-35,Mass Market,Savings
+C03804,26-35,Mass Market,Savings
+C03805,18-25,Student,Savings
+C03806,26-35,Affluent,Savings
+C03807,36-45,Mass Market,Salary
+C03808,36-45,Student,Savings
+C03809,60+,Small Business,Savings
+C03810,46-60,Student,Salary
+C03811,36-45,Student,Savings
+C03812,18-25,Small Business,Salary
+C03813,36-45,Affluent,Savings
+C03814,18-25,Small Business,Savings
+C03815,26-35,Small Business,Savings
+C03816,26-35,Mass Market,Savings
+C03817,26-35,Student,Current
+C03818,26-35,Student,Savings
+C03819,36-45,Premium,Savings
+C03820,46-60,Student,Salary
+C03821,46-60,Mass Market,Savings
+C03822,36-45,Mass Market,Savings
+C03823,36-45,Affluent,Savings
+C03824,18-25,Premium,Savings
+C03825,36-45,Student,Salary
+C03826,36-45,Student,Savings
+C03827,26-35,Premium,Current
+C03828,26-35,Small Business,Savings
+C03829,60+,Mass Market,Savings
+C03830,36-45,Small Business,Savings
+C03831,36-45,Mass Market,Savings
+C03832,36-45,Affluent,Savings
+C03833,26-35,Mass Market,Savings
+C03834,36-45,Affluent,Savings
+C03835,26-35,Mass Market,Savings
+C03836,26-35,Mass Market,Savings
+C03837,36-45,Affluent,Savings
+C03838,18-25,Premium,Salary
+C03839,46-60,Mass Market,Savings
+C03840,26-35,Affluent,Savings
+C03841,36-45,Mass Market,Salary
+C03842,36-45,Mass Market,Savings
+C03843,36-45,Mass Market,Savings
+C03844,36-45,Affluent,Salary
+C03845,60+,Premium,Savings
+C03846,36-45,Affluent,Savings
+C03847,46-60,Student,Savings
+C03848,36-45,Affluent,Savings
+C03849,26-35,Student,Savings
+C03850,26-35,Small Business,Savings
+C03851,26-35,Mass Market,Savings
+C03852,26-35,Mass Market,Savings
+C03853,26-35,Mass Market,Savings
+C03854,26-35,Affluent,Savings
+C03855,36-45,Affluent,Savings
+C03856,26-35,Mass Market,Savings
+C03857,46-60,Student,Savings
+C03858,26-35,Small Business,Savings
+C03859,36-45,Mass Market,Current
+C03860,18-25,Mass Market,Salary
+C03861,26-35,Mass Market,Savings
+C03862,18-25,Mass Market,Savings
+C03863,36-45,Student,Salary
+C03864,26-35,Affluent,Current
+C03865,60+,Mass Market,Salary
+C03866,26-35,Affluent,Current
+C03867,36-45,Mass Market,Current
+C03868,26-35,Mass Market,Savings
+C03869,36-45,Mass Market,Savings
+C03870,26-35,Affluent,Savings
+C03871,26-35,Affluent,Savings
+C03872,26-35,Student,Salary
+C03873,18-25,Mass Market,Salary
+C03874,18-25,Premium,Savings
+C03875,60+,Mass Market,Savings
+C03876,26-35,Mass Market,Salary
+C03877,18-25,Student,Salary
+C03878,60+,Affluent,Salary
+C03879,18-25,Mass Market,Current
+C03880,26-35,Affluent,Salary
+C03881,36-45,Premium,Savings
+C03882,46-60,Small Business,Savings
+C03883,36-45,Affluent,Savings
+C03884,26-35,Mass Market,Savings
+C03885,60+,Affluent,Salary
+C03886,18-25,Mass Market,Savings
+C03887,60+,Mass Market,Current
+C03888,46-60,Affluent,Savings
+C03889,46-60,Premium,Current
+C03890,26-35,Mass Market,Savings
+C03891,18-25,Student,Savings
+C03892,36-45,Premium,Savings
+C03893,36-45,Premium,Savings
+C03894,36-45,Mass Market,Savings
+C03895,46-60,Mass Market,Current
+C03896,36-45,Mass Market,Savings
+C03897,26-35,Mass Market,Salary
+C03898,26-35,Mass Market,Salary
+C03899,18-25,Mass Market,Savings
+C03900,26-35,Mass Market,Savings
+C03901,18-25,Mass Market,Savings
+C03902,46-60,Small Business,Savings
+C03903,36-45,Student,Savings
+C03904,36-45,Mass Market,Salary
+C03905,26-35,Small Business,Salary
+C03906,36-45,Mass Market,Savings
+C03907,46-60,Mass Market,Salary
+C03908,46-60,Student,Salary
+C03909,36-45,Mass Market,Savings
+C03910,46-60,Mass Market,Salary
+C03911,36-45,Mass Market,Salary
+C03912,36-45,Affluent,Salary
+C03913,46-60,Affluent,Current
+C03914,26-35,Mass Market,Savings
+C03915,26-35,Mass Market,Savings
+C03916,26-35,Mass Market,Salary
+C03917,36-45,Affluent,Savings
+C03918,36-45,Mass Market,Savings
+C03919,36-45,Student,Savings
+C03920,26-35,Premium,Savings
+C03921,26-35,Mass Market,Savings
+C03922,46-60,Premium,Salary
+C03923,26-35,Mass Market,Savings
+C03924,46-60,Mass Market,Savings
+C03925,26-35,Mass Market,Savings
+C03926,36-45,Affluent,Savings
+C03927,36-45,Premium,Salary
+C03928,46-60,Small Business,Salary
+C03929,18-25,Mass Market,Salary
+C03930,46-60,Mass Market,Savings
+C03931,36-45,Affluent,Salary
+C03932,36-45,Mass Market,Savings
+C03933,36-45,Mass Market,Current
+C03934,18-25,Small Business,Current
+C03935,36-45,Student,Savings
+C03936,26-35,Small Business,Savings
+C03937,26-35,Mass Market,Current
+C03938,36-45,Mass Market,Savings
+C03939,36-45,Mass Market,Current
+C03940,18-25,Small Business,Savings
+C03941,18-25,Mass Market,Savings
+C03942,26-35,Mass Market,Salary
+C03943,26-35,Mass Market,Savings
+C03944,36-45,Premium,Savings
+C03945,26-35,Student,Savings
+C03946,46-60,Affluent,Savings
+C03947,26-35,Mass Market,Savings
+C03948,18-25,Premium,Current
+C03949,46-60,Mass Market,Savings
+C03950,26-35,Mass Market,Current
+C03951,26-35,Mass Market,Savings
+C03952,60+,Affluent,Savings
+C03953,60+,Mass Market,Savings
+C03954,36-45,Small Business,Salary
+C03955,18-25,Affluent,Savings
+C03956,36-45,Mass Market,Savings
+C03957,60+,Affluent,Savings
+C03958,60+,Affluent,Savings
+C03959,18-25,Mass Market,Current
+C03960,26-35,Affluent,Savings
+C03961,26-35,Mass Market,Savings
+C03962,18-25,Mass Market,Savings
+C03963,36-45,Premium,Current
+C03964,26-35,Affluent,Salary
+C03965,26-35,Mass Market,Savings
+C03966,18-25,Mass Market,Current
+C03967,36-45,Affluent,Savings
+C03968,26-35,Mass Market,Savings
+C03969,26-35,Small Business,Current
+C03970,18-25,Affluent,Savings
+C03971,60+,Student,Salary
+C03972,18-25,Mass Market,Savings
+C03973,36-45,Student,Current
+C03974,26-35,Mass Market,Savings
+C03975,18-25,Mass Market,Salary
+C03976,26-35,Mass Market,Savings
+C03977,18-25,Mass Market,Salary
+C03978,18-25,Small Business,Savings
+C03979,36-45,Premium,Savings
+C03980,36-45,Affluent,Salary
+C03981,18-25,Affluent,Savings
+C03982,26-35,Affluent,Current
+C03983,36-45,Affluent,Savings
+C03984,26-35,Student,Salary
+C03985,26-35,Affluent,Salary
+C03986,18-25,Premium,Savings
+C03987,26-35,Mass Market,Salary
+C03988,26-35,Small Business,Savings
+C03989,60+,Mass Market,Current
+C03990,60+,Mass Market,Salary
+C03991,60+,Student,Current
+C03992,26-35,Mass Market,Current
+C03993,18-25,Mass Market,Salary
+C03994,26-35,Mass Market,Savings
+C03995,26-35,Mass Market,Salary
+C03996,18-25,Small Business,Savings
+C03997,18-25,Student,Savings
+C03998,26-35,Affluent,Salary
+C03999,26-35,Small Business,Savings
+C04000,26-35,Affluent,Savings
+C04001,36-45,Student,Salary
+C04002,26-35,Mass Market,Savings
+C04003,46-60,Affluent,Savings
+C04004,26-35,Mass Market,Savings
+C04005,36-45,Mass Market,Savings
+C04006,26-35,Premium,Savings
+C04007,36-45,Mass Market,Savings
+C04008,26-35,Affluent,Salary
+C04009,26-35,Affluent,Savings
+C04010,36-45,Mass Market,Salary
+C04011,26-35,Mass Market,Salary
+C04012,26-35,Affluent,Savings
+C04013,46-60,Student,Salary
+C04014,18-25,Mass Market,Savings
+C04015,36-45,Small Business,Current
+C04016,36-45,Student,Salary
+C04017,26-35,Affluent,Salary
+C04018,26-35,Mass Market,Savings
+C04019,18-25,Premium,Savings
+C04020,36-45,Student,Savings
+C04021,26-35,Mass Market,Salary
+C04022,26-35,Small Business,Savings
+C04023,26-35,Small Business,Savings
+C04024,46-60,Affluent,Savings
+C04025,46-60,Premium,Savings
+C04026,60+,Affluent,Savings
+C04027,36-45,Premium,Savings
+C04028,36-45,Student,Savings
+C04029,36-45,Mass Market,Savings
+C04030,46-60,Mass Market,Savings
+C04031,36-45,Mass Market,Savings
+C04032,26-35,Small Business,Savings
+C04033,36-45,Mass Market,Salary
+C04034,36-45,Student,Savings
+C04035,18-25,Affluent,Savings
+C04036,26-35,Mass Market,Savings
+C04037,26-35,Small Business,Savings
+C04038,46-60,Affluent,Salary
+C04039,26-35,Mass Market,Salary
+C04040,46-60,Mass Market,Savings
+C04041,26-35,Mass Market,Savings
+C04042,46-60,Mass Market,Savings
+C04043,18-25,Mass Market,Current
+C04044,46-60,Affluent,Savings
+C04045,36-45,Mass Market,Salary
+C04046,26-35,Mass Market,Savings
+C04047,26-35,Mass Market,Salary
+C04048,26-35,Mass Market,Savings
+C04049,26-35,Small Business,Savings
+C04050,36-45,Mass Market,Savings
+C04051,60+,Mass Market,Savings
+C04052,36-45,Affluent,Salary
+C04053,36-45,Small Business,Savings
+C04054,26-35,Student,Savings
+C04055,46-60,Student,Salary
+C04056,46-60,Small Business,Savings
+C04057,26-35,Affluent,Savings
+C04058,60+,Small Business,Savings
+C04059,26-35,Mass Market,Savings
+C04060,46-60,Student,Salary
+C04061,60+,Student,Savings
+C04062,36-45,Small Business,Current
+C04063,26-35,Affluent,Savings
+C04064,36-45,Student,Savings
+C04065,18-25,Mass Market,Current
+C04066,46-60,Affluent,Current
+C04067,26-35,Mass Market,Savings
+C04068,36-45,Affluent,Savings
+C04069,46-60,Affluent,Savings
+C04070,26-35,Mass Market,Current
+C04071,26-35,Mass Market,Savings
+C04072,36-45,Mass Market,Savings
+C04073,26-35,Affluent,Savings
+C04074,26-35,Affluent,Salary
+C04075,18-25,Premium,Savings
+C04076,26-35,Mass Market,Current
+C04077,36-45,Student,Current
+C04078,36-45,Affluent,Savings
+C04079,26-35,Mass Market,Savings
+C04080,26-35,Mass Market,Savings
+C04081,26-35,Affluent,Savings
+C04082,26-35,Mass Market,Salary
+C04083,36-45,Mass Market,Savings
+C04084,26-35,Mass Market,Savings
+C04085,36-45,Mass Market,Savings
+C04086,46-60,Mass Market,Current
+C04087,36-45,Mass Market,Savings
+C04088,36-45,Student,Salary
+C04089,18-25,Affluent,Savings
+C04090,26-35,Mass Market,Savings
+C04091,18-25,Affluent,Savings
+C04092,46-60,Affluent,Salary
+C04093,46-60,Mass Market,Current
+C04094,26-35,Mass Market,Savings
+C04095,26-35,Mass Market,Savings
+C04096,26-35,Affluent,Salary
+C04097,36-45,Affluent,Salary
+C04098,36-45,Mass Market,Savings
+C04099,36-45,Affluent,Salary
+C04100,46-60,Small Business,Salary
+C04101,26-35,Mass Market,Savings
+C04102,36-45,Affluent,Savings
+C04103,36-45,Affluent,Savings
+C04104,26-35,Premium,Savings
+C04105,46-60,Premium,Salary
+C04106,18-25,Premium,Savings
+C04107,36-45,Mass Market,Savings
+C04108,36-45,Mass Market,Savings
+C04109,46-60,Student,Current
+C04110,36-45,Mass Market,Savings
+C04111,26-35,Small Business,Savings
+C04112,46-60,Mass Market,Savings
+C04113,46-60,Affluent,Salary
+C04114,36-45,Affluent,Savings
+C04115,46-60,Mass Market,Savings
+C04116,26-35,Student,Salary
+C04117,36-45,Mass Market,Savings
+C04118,46-60,Affluent,Current
+C04119,26-35,Affluent,Savings
+C04120,36-45,Student,Salary
+C04121,60+,Affluent,Savings
+C04122,46-60,Small Business,Savings
+C04123,46-60,Student,Savings
+C04124,26-35,Mass Market,Salary
+C04125,60+,Student,Salary
+C04126,26-35,Small Business,Savings
+C04127,36-45,Mass Market,Savings
+C04128,36-45,Affluent,Savings
+C04129,46-60,Mass Market,Savings
+C04130,46-60,Affluent,Savings
+C04131,46-60,Mass Market,Salary
+C04132,36-45,Premium,Savings
+C04133,26-35,Mass Market,Salary
+C04134,36-45,Affluent,Savings
+C04135,36-45,Mass Market,Salary
+C04136,18-25,Affluent,Savings
+C04137,36-45,Affluent,Savings
+C04138,46-60,Affluent,Salary
+C04139,36-45,Mass Market,Savings
+C04140,46-60,Mass Market,Salary
+C04141,26-35,Mass Market,Salary
+C04142,36-45,Small Business,Salary
+C04143,18-25,Mass Market,Salary
+C04144,26-35,Affluent,Savings
+C04145,36-45,Mass Market,Savings
+C04146,26-35,Premium,Current
+C04147,18-25,Mass Market,Savings
+C04148,36-45,Affluent,Savings
+C04149,26-35,Mass Market,Savings
+C04150,26-35,Mass Market,Current
+C04151,26-35,Mass Market,Savings
+C04152,36-45,Mass Market,Savings
+C04153,26-35,Affluent,Salary
+C04154,36-45,Small Business,Salary
+C04155,36-45,Affluent,Savings
+C04156,18-25,Small Business,Savings
+C04157,46-60,Affluent,Current
+C04158,18-25,Mass Market,Savings
+C04159,26-35,Mass Market,Current
+C04160,26-35,Mass Market,Salary
+C04161,36-45,Mass Market,Savings
+C04162,26-35,Student,Savings
+C04163,46-60,Affluent,Savings
+C04164,26-35,Affluent,Savings
+C04165,36-45,Affluent,Savings
+C04166,26-35,Mass Market,Savings
+C04167,18-25,Affluent,Salary
+C04168,26-35,Mass Market,Current
+C04169,36-45,Mass Market,Savings
+C04170,26-35,Mass Market,Savings
+C04171,60+,Mass Market,Savings
+C04172,36-45,Affluent,Savings
+C04173,60+,Mass Market,Savings
+C04174,26-35,Mass Market,Savings
+C04175,46-60,Small Business,Savings
+C04176,36-45,Small Business,Savings
+C04177,36-45,Affluent,Savings
+C04178,60+,Affluent,Current
+C04179,36-45,Premium,Salary
+C04180,46-60,Mass Market,Current
+C04181,36-45,Mass Market,Salary
+C04182,18-25,Mass Market,Savings
+C04183,36-45,Mass Market,Savings
+C04184,36-45,Small Business,Salary
+C04185,46-60,Premium,Savings
+C04186,46-60,Small Business,Savings
+C04187,18-25,Premium,Salary
+C04188,18-25,Affluent,Current
+C04189,18-25,Premium,Salary
+C04190,36-45,Affluent,Savings
+C04191,18-25,Affluent,Salary
+C04192,36-45,Mass Market,Savings
+C04193,36-45,Affluent,Savings
+C04194,46-60,Mass Market,Salary
+C04195,26-35,Affluent,Savings
+C04196,36-45,Mass Market,Current
+C04197,18-25,Affluent,Salary
+C04198,46-60,Mass Market,Salary
+C04199,26-35,Mass Market,Savings
+C04200,18-25,Affluent,Savings
+C04201,26-35,Mass Market,Salary
+C04202,46-60,Small Business,Savings
+C04203,18-25,Mass Market,Savings
+C04204,36-45,Mass Market,Savings
+C04205,46-60,Mass Market,Savings
+C04206,46-60,Student,Salary
+C04207,26-35,Affluent,Savings
+C04208,18-25,Mass Market,Salary
+C04209,26-35,Mass Market,Savings
+C04210,26-35,Premium,Savings
+C04211,36-45,Small Business,Savings
+C04212,26-35,Mass Market,Salary
+C04213,26-35,Mass Market,Savings
+C04214,18-25,Mass Market,Savings
+C04215,36-45,Mass Market,Savings
+C04216,26-35,Premium,Savings
+C04217,36-45,Small Business,Savings
+C04218,18-25,Small Business,Savings
+C04219,60+,Student,Savings
+C04220,36-45,Mass Market,Current
+C04221,26-35,Small Business,Savings
+C04222,18-25,Mass Market,Current
+C04223,26-35,Mass Market,Salary
+C04224,26-35,Affluent,Salary
+C04225,26-35,Mass Market,Current
+C04226,46-60,Student,Savings
+C04227,36-45,Small Business,Savings
+C04228,26-35,Premium,Savings
+C04229,36-45,Student,Savings
+C04230,26-35,Mass Market,Current
+C04231,60+,Mass Market,Savings
+C04232,18-25,Student,Savings
+C04233,46-60,Affluent,Savings
+C04234,46-60,Small Business,Current
+C04235,18-25,Mass Market,Savings
+C04236,26-35,Mass Market,Savings
+C04237,26-35,Mass Market,Savings
+C04238,46-60,Affluent,Salary
+C04239,36-45,Student,Current
+C04240,36-45,Small Business,Savings
+C04241,46-60,Mass Market,Salary
+C04242,46-60,Affluent,Savings
+C04243,36-45,Mass Market,Savings
+C04244,36-45,Mass Market,Savings
+C04245,36-45,Mass Market,Savings
+C04246,26-35,Affluent,Current
+C04247,46-60,Affluent,Savings
+C04248,18-25,Mass Market,Salary
+C04249,26-35,Affluent,Savings
+C04250,46-60,Student,Savings
+C04251,26-35,Mass Market,Savings
+C04252,18-25,Mass Market,Current
+C04253,26-35,Premium,Savings
+C04254,36-45,Premium,Savings
+C04255,46-60,Student,Savings
+C04256,18-25,Mass Market,Savings
+C04257,18-25,Affluent,Savings
+C04258,26-35,Small Business,Salary
+C04259,60+,Mass Market,Savings
+C04260,26-35,Mass Market,Savings
+C04261,60+,Small Business,Current
+C04262,46-60,Mass Market,Salary
+C04263,26-35,Premium,Current
+C04264,46-60,Student,Savings
+C04265,36-45,Mass Market,Salary
+C04266,36-45,Premium,Savings
+C04267,26-35,Affluent,Savings
+C04268,46-60,Student,Savings
+C04269,46-60,Small Business,Savings
+C04270,46-60,Student,Savings
+C04271,60+,Mass Market,Salary
+C04272,36-45,Premium,Savings
+C04273,46-60,Small Business,Savings
+C04274,46-60,Affluent,Savings
+C04275,26-35,Affluent,Savings
+C04276,18-25,Mass Market,Current
+C04277,26-35,Student,Salary
+C04278,46-60,Mass Market,Current
+C04279,26-35,Mass Market,Salary
+C04280,36-45,Small Business,Savings
+C04281,18-25,Small Business,Savings
+C04282,26-35,Small Business,Savings
+C04283,36-45,Affluent,Salary
+C04284,18-25,Mass Market,Savings
+C04285,46-60,Affluent,Savings
+C04286,26-35,Mass Market,Savings
+C04287,46-60,Student,Savings
+C04288,26-35,Affluent,Current
+C04289,60+,Mass Market,Salary
+C04290,36-45,Mass Market,Savings
+C04291,18-25,Mass Market,Savings
+C04292,18-25,Student,Savings
+C04293,18-25,Premium,Savings
+C04294,36-45,Mass Market,Savings
+C04295,46-60,Mass Market,Savings
+C04296,26-35,Mass Market,Savings
+C04297,26-35,Mass Market,Current
+C04298,36-45,Small Business,Salary
+C04299,36-45,Affluent,Savings
+C04300,36-45,Mass Market,Current
+C04301,36-45,Student,Current
+C04302,36-45,Mass Market,Savings
+C04303,60+,Mass Market,Savings
+C04304,26-35,Affluent,Savings
+C04305,18-25,Mass Market,Savings
+C04306,18-25,Affluent,Savings
+C04307,36-45,Student,Savings
+C04308,26-35,Small Business,Salary
+C04309,60+,Mass Market,Salary
+C04310,36-45,Affluent,Savings
+C04311,36-45,Mass Market,Current
+C04312,46-60,Affluent,Salary
+C04313,26-35,Mass Market,Savings
+C04314,46-60,Affluent,Savings
+C04315,18-25,Mass Market,Current
+C04316,36-45,Small Business,Salary
+C04317,60+,Student,Salary
+C04318,46-60,Mass Market,Savings
+C04319,46-60,Premium,Current
+C04320,26-35,Mass Market,Savings
+C04321,46-60,Premium,Savings
+C04322,36-45,Mass Market,Savings
+C04323,36-45,Mass Market,Current
+C04324,18-25,Affluent,Savings
+C04325,26-35,Affluent,Savings
+C04326,36-45,Affluent,Current
+C04327,18-25,Affluent,Savings
+C04328,46-60,Mass Market,Salary
+C04329,46-60,Mass Market,Savings
+C04330,46-60,Affluent,Savings
+C04331,18-25,Affluent,Savings
+C04332,60+,Mass Market,Salary
+C04333,18-25,Mass Market,Salary
+C04334,36-45,Affluent,Savings
+C04335,46-60,Affluent,Current
+C04336,18-25,Student,Salary
+C04337,18-25,Mass Market,Savings
+C04338,18-25,Affluent,Savings
+C04339,36-45,Affluent,Salary
+C04340,46-60,Mass Market,Savings
+C04341,18-25,Mass Market,Salary
+C04342,18-25,Mass Market,Savings
+C04343,36-45,Student,Salary
+C04344,26-35,Mass Market,Salary
+C04345,46-60,Affluent,Savings
+C04346,60+,Affluent,Savings
+C04347,46-60,Mass Market,Current
+C04348,46-60,Student,Salary
+C04349,36-45,Affluent,Savings
+C04350,46-60,Mass Market,Savings
+C04351,26-35,Premium,Salary
+C04352,18-25,Affluent,Savings
+C04353,36-45,Mass Market,Current
+C04354,18-25,Premium,Savings
+C04355,46-60,Affluent,Salary
+C04356,36-45,Mass Market,Savings
+C04357,60+,Small Business,Salary
+C04358,26-35,Affluent,Savings
+C04359,36-45,Affluent,Salary
+C04360,46-60,Mass Market,Savings
+C04361,26-35,Mass Market,Current
+C04362,36-45,Mass Market,Salary
+C04363,36-45,Affluent,Salary
+C04364,60+,Affluent,Savings
+C04365,46-60,Premium,Savings
+C04366,18-25,Mass Market,Savings
+C04367,36-45,Premium,Savings
+C04368,36-45,Student,Current
+C04369,18-25,Premium,Salary
+C04370,26-35,Premium,Current
+C04371,26-35,Student,Savings
+C04372,18-25,Mass Market,Savings
+C04373,36-45,Affluent,Savings
+C04374,26-35,Small Business,Savings
+C04375,36-45,Affluent,Salary
+C04376,26-35,Mass Market,Savings
+C04377,36-45,Small Business,Savings
+C04378,26-35,Mass Market,Current
+C04379,46-60,Mass Market,Savings
+C04380,18-25,Mass Market,Savings
+C04381,36-45,Affluent,Savings
+C04382,26-35,Mass Market,Savings
+C04383,26-35,Affluent,Savings
+C04384,36-45,Small Business,Savings
+C04385,46-60,Affluent,Current
+C04386,46-60,Affluent,Savings
+C04387,26-35,Student,Savings
+C04388,26-35,Student,Current
+C04389,36-45,Mass Market,Savings
+C04390,36-45,Mass Market,Savings
+C04391,26-35,Affluent,Savings
+C04392,46-60,Student,Savings
+C04393,36-45,Affluent,Savings
+C04394,36-45,Mass Market,Salary
+C04395,26-35,Premium,Savings
+C04396,26-35,Affluent,Savings
+C04397,26-35,Affluent,Savings
+C04398,46-60,Student,Savings
+C04399,26-35,Student,Salary
+C04400,46-60,Affluent,Current
+C04401,46-60,Affluent,Salary
+C04402,46-60,Affluent,Savings
+C04403,18-25,Affluent,Savings
+C04404,26-35,Affluent,Current
+C04405,26-35,Premium,Savings
+C04406,36-45,Affluent,Savings
+C04407,46-60,Affluent,Savings
+C04408,26-35,Mass Market,Savings
+C04409,46-60,Premium,Salary
+C04410,26-35,Affluent,Salary
+C04411,26-35,Mass Market,Current
+C04412,18-25,Mass Market,Savings
+C04413,46-60,Mass Market,Salary
+C04414,26-35,Small Business,Current
+C04415,26-35,Student,Salary
+C04416,46-60,Affluent,Savings
+C04417,36-45,Mass Market,Salary
+C04418,18-25,Premium,Savings
+C04419,18-25,Affluent,Current
+C04420,36-45,Small Business,Salary
+C04421,26-35,Mass Market,Salary
+C04422,26-35,Mass Market,Salary
+C04423,36-45,Affluent,Savings
+C04424,26-35,Mass Market,Current
+C04425,36-45,Affluent,Savings
+C04426,26-35,Student,Current
+C04427,26-35,Mass Market,Savings
+C04428,18-25,Mass Market,Savings
+C04429,26-35,Affluent,Salary
+C04430,18-25,Student,Salary
+C04431,26-35,Affluent,Savings
+C04432,46-60,Mass Market,Savings
+C04433,46-60,Affluent,Savings
+C04434,26-35,Affluent,Savings
+C04435,36-45,Premium,Savings
+C04436,36-45,Affluent,Salary
+C04437,46-60,Mass Market,Savings
+C04438,26-35,Premium,Savings
+C04439,26-35,Affluent,Current
+C04440,26-35,Mass Market,Savings
+C04441,18-25,Affluent,Savings
+C04442,26-35,Small Business,Savings
+C04443,46-60,Premium,Savings
+C04444,46-60,Mass Market,Savings
+C04445,18-25,Premium,Current
+C04446,26-35,Mass Market,Savings
+C04447,26-35,Affluent,Salary
+C04448,36-45,Affluent,Salary
+C04449,36-45,Mass Market,Salary
+C04450,18-25,Mass Market,Salary
+C04451,46-60,Small Business,Salary
+C04452,60+,Mass Market,Salary
+C04453,36-45,Student,Savings
+C04454,36-45,Affluent,Savings
+C04455,36-45,Affluent,Current
+C04456,26-35,Mass Market,Salary
+C04457,18-25,Mass Market,Salary
+C04458,36-45,Mass Market,Current
+C04459,18-25,Affluent,Salary
+C04460,46-60,Small Business,Current
+C04461,26-35,Student,Current
+C04462,26-35,Mass Market,Savings
+C04463,26-35,Mass Market,Savings
+C04464,60+,Mass Market,Savings
+C04465,26-35,Small Business,Savings
+C04466,26-35,Mass Market,Savings
+C04467,26-35,Mass Market,Savings
+C04468,36-45,Affluent,Salary
+C04469,60+,Affluent,Savings
+C04470,26-35,Mass Market,Current
+C04471,46-60,Affluent,Savings
+C04472,26-35,Mass Market,Salary
+C04473,36-45,Mass Market,Savings
+C04474,18-25,Mass Market,Savings
+C04475,36-45,Mass Market,Current
+C04476,36-45,Small Business,Savings
+C04477,36-45,Affluent,Savings
+C04478,26-35,Premium,Current
+C04479,46-60,Mass Market,Salary
+C04480,60+,Premium,Savings
+C04481,26-35,Small Business,Salary
+C04482,36-45,Mass Market,Savings
+C04483,46-60,Small Business,Savings
+C04484,26-35,Affluent,Savings
+C04485,46-60,Premium,Savings
+C04486,26-35,Mass Market,Savings
+C04487,46-60,Affluent,Salary
+C04488,18-25,Affluent,Savings
+C04489,26-35,Small Business,Salary
+C04490,36-45,Small Business,Savings
+C04491,36-45,Mass Market,Current
+C04492,46-60,Small Business,Savings
+C04493,60+,Student,Savings
+C04494,18-25,Affluent,Savings
+C04495,26-35,Mass Market,Current
+C04496,26-35,Mass Market,Current
+C04497,36-45,Mass Market,Savings
+C04498,36-45,Mass Market,Savings
+C04499,46-60,Small Business,Savings
+C04500,46-60,Mass Market,Savings
+C04501,18-25,Affluent,Current
+C04502,26-35,Affluent,Savings
+C04503,36-45,Affluent,Salary
+C04504,26-35,Mass Market,Salary
+C04505,18-25,Affluent,Savings
+C04506,26-35,Affluent,Salary
+C04507,26-35,Affluent,Salary
+C04508,26-35,Mass Market,Savings
+C04509,46-60,Premium,Salary
+C04510,26-35,Mass Market,Savings
+C04511,36-45,Affluent,Current
+C04512,36-45,Mass Market,Current
+C04513,46-60,Mass Market,Salary
+C04514,18-25,Student,Salary
+C04515,18-25,Mass Market,Salary
+C04516,26-35,Small Business,Savings
+C04517,26-35,Student,Salary
+C04518,26-35,Mass Market,Current
+C04519,46-60,Mass Market,Salary
+C04520,26-35,Mass Market,Salary
+C04521,18-25,Small Business,Savings
+C04522,26-35,Affluent,Savings
+C04523,46-60,Mass Market,Salary
+C04524,46-60,Affluent,Salary
+C04525,46-60,Mass Market,Salary
+C04526,36-45,Affluent,Savings
+C04527,36-45,Affluent,Savings
+C04528,36-45,Mass Market,Savings
+C04529,26-35,Student,Savings
+C04530,36-45,Mass Market,Salary
+C04531,46-60,Affluent,Savings
+C04532,26-35,Affluent,Savings
+C04533,36-45,Small Business,Savings
+C04534,36-45,Affluent,Salary
+C04535,36-45,Small Business,Current
+C04536,18-25,Mass Market,Savings
+C04537,36-45,Student,Savings
+C04538,46-60,Mass Market,Savings
+C04539,18-25,Premium,Savings
+C04540,26-35,Mass Market,Current
+C04541,18-25,Small Business,Savings
+C04542,18-25,Small Business,Savings
+C04543,60+,Mass Market,Savings
+C04544,36-45,Affluent,Savings
+C04545,26-35,Affluent,Savings
+C04546,26-35,Mass Market,Current
+C04547,60+,Affluent,Savings
+C04548,26-35,Affluent,Savings
+C04549,36-45,Affluent,Salary
+C04550,26-35,Mass Market,Salary
+C04551,18-25,Small Business,Savings
+C04552,36-45,Mass Market,Savings
+C04553,18-25,Affluent,Salary
+C04554,36-45,Mass Market,Savings
+C04555,26-35,Mass Market,Salary
+C04556,46-60,Mass Market,Salary
+C04557,46-60,Mass Market,Savings
+C04558,36-45,Affluent,Savings
+C04559,18-25,Affluent,Salary
+C04560,36-45,Affluent,Savings
+C04561,60+,Affluent,Savings
+C04562,26-35,Mass Market,Savings
+C04563,26-35,Mass Market,Current
+C04564,46-60,Affluent,Salary
+C04565,26-35,Affluent,Current
+C04566,36-45,Affluent,Savings
+C04567,46-60,Mass Market,Savings
+C04568,18-25,Student,Current
+C04569,36-45,Mass Market,Savings
+C04570,36-45,Affluent,Salary
+C04571,26-35,Mass Market,Current
+C04572,46-60,Affluent,Savings
+C04573,26-35,Mass Market,Salary
+C04574,26-35,Premium,Savings
+C04575,46-60,Mass Market,Savings
+C04576,26-35,Affluent,Savings
+C04577,46-60,Mass Market,Savings
+C04578,18-25,Affluent,Savings
+C04579,36-45,Mass Market,Savings
+C04580,18-25,Mass Market,Salary
+C04581,36-45,Premium,Current
+C04582,46-60,Mass Market,Savings
+C04583,46-60,Mass Market,Current
+C04584,60+,Student,Current
+C04585,36-45,Student,Savings
+C04586,46-60,Student,Salary
+C04587,36-45,Mass Market,Savings
+C04588,46-60,Affluent,Savings
+C04589,36-45,Premium,Savings
+C04590,46-60,Mass Market,Savings
+C04591,26-35,Premium,Savings
+C04592,36-45,Mass Market,Savings
+C04593,36-45,Small Business,Savings
+C04594,26-35,Affluent,Salary
+C04595,26-35,Affluent,Salary
+C04596,60+,Affluent,Current
+C04597,26-35,Mass Market,Current
+C04598,26-35,Mass Market,Current
+C04599,26-35,Premium,Savings
+C04600,26-35,Affluent,Savings
+C04601,36-45,Affluent,Savings
+C04602,46-60,Mass Market,Savings
+C04603,60+,Affluent,Savings
+C04604,36-45,Mass Market,Savings
+C04605,36-45,Mass Market,Savings
+C04606,26-35,Small Business,Savings
+C04607,46-60,Affluent,Salary
+C04608,26-35,Affluent,Savings
+C04609,18-25,Small Business,Savings
+C04610,60+,Mass Market,Savings
+C04611,46-60,Small Business,Savings
+C04612,26-35,Affluent,Salary
+C04613,36-45,Affluent,Savings
+C04614,26-35,Mass Market,Savings
+C04615,26-35,Mass Market,Salary
+C04616,26-35,Mass Market,Savings
+C04617,18-25,Mass Market,Current
+C04618,36-45,Mass Market,Current
+C04619,26-35,Affluent,Savings
+C04620,36-45,Premium,Savings
+C04621,26-35,Mass Market,Savings
+C04622,60+,Premium,Savings
+C04623,36-45,Small Business,Savings
+C04624,46-60,Premium,Current
+C04625,18-25,Student,Savings
+C04626,36-45,Premium,Savings
+C04627,46-60,Mass Market,Savings
+C04628,26-35,Mass Market,Savings
+C04629,26-35,Small Business,Current
+C04630,26-35,Affluent,Savings
+C04631,26-35,Student,Current
+C04632,26-35,Small Business,Salary
+C04633,26-35,Mass Market,Savings
+C04634,26-35,Mass Market,Salary
+C04635,36-45,Affluent,Savings
+C04636,18-25,Mass Market,Savings
+C04637,26-35,Affluent,Savings
+C04638,36-45,Student,Savings
+C04639,26-35,Affluent,Salary
+C04640,26-35,Mass Market,Savings
+C04641,26-35,Premium,Savings
+C04642,18-25,Mass Market,Salary
+C04643,36-45,Student,Savings
+C04644,18-25,Mass Market,Current
+C04645,26-35,Student,Savings
+C04646,60+,Affluent,Salary
+C04647,46-60,Mass Market,Savings
+C04648,26-35,Affluent,Current
+C04649,26-35,Mass Market,Savings
+C04650,26-35,Affluent,Salary
+C04651,46-60,Student,Salary
+C04652,46-60,Student,Salary
+C04653,18-25,Mass Market,Savings
+C04654,18-25,Affluent,Savings
+C04655,26-35,Student,Salary
+C04656,46-60,Student,Current
+C04657,46-60,Mass Market,Salary
+C04658,18-25,Mass Market,Salary
+C04659,36-45,Small Business,Savings
+C04660,26-35,Mass Market,Savings
+C04661,36-45,Mass Market,Savings
+C04662,46-60,Premium,Current
+C04663,26-35,Mass Market,Savings
+C04664,18-25,Student,Savings
+C04665,36-45,Mass Market,Current
+C04666,26-35,Premium,Savings
+C04667,46-60,Small Business,Savings
+C04668,26-35,Small Business,Savings
+C04669,46-60,Small Business,Savings
+C04670,26-35,Student,Savings
+C04671,26-35,Mass Market,Current
+C04672,26-35,Small Business,Salary
+C04673,18-25,Small Business,Current
+C04674,26-35,Affluent,Salary
+C04675,36-45,Mass Market,Savings
+C04676,18-25,Mass Market,Savings
+C04677,18-25,Affluent,Savings
+C04678,18-25,Premium,Current
+C04679,18-25,Mass Market,Savings
+C04680,46-60,Mass Market,Salary
+C04681,60+,Affluent,Savings
+C04682,18-25,Mass Market,Salary
+C04683,46-60,Small Business,Savings
+C04684,46-60,Mass Market,Current
+C04685,60+,Mass Market,Savings
+C04686,26-35,Mass Market,Savings
+C04687,26-35,Student,Salary
+C04688,26-35,Student,Savings
+C04689,46-60,Mass Market,Salary
+C04690,36-45,Mass Market,Current
+C04691,36-45,Mass Market,Current
+C04692,26-35,Mass Market,Savings
+C04693,36-45,Premium,Savings
+C04694,46-60,Mass Market,Savings
+C04695,26-35,Affluent,Current
+C04696,36-45,Mass Market,Savings
+C04697,26-35,Affluent,Salary
+C04698,36-45,Mass Market,Salary
+C04699,36-45,Mass Market,Savings
+C04700,46-60,Mass Market,Current
+C04701,60+,Mass Market,Savings
+C04702,26-35,Mass Market,Savings
+C04703,26-35,Small Business,Savings
+C04704,26-35,Mass Market,Salary
+C04705,18-25,Mass Market,Salary
+C04706,26-35,Mass Market,Savings
+C04707,18-25,Premium,Savings
+C04708,26-35,Small Business,Savings
+C04709,26-35,Student,Savings
+C04710,26-35,Affluent,Savings
+C04711,46-60,Student,Salary
+C04712,26-35,Mass Market,Salary
+C04713,36-45,Student,Savings
+C04714,46-60,Student,Salary
+C04715,36-45,Mass Market,Current
+C04716,26-35,Affluent,Savings
+C04717,26-35,Mass Market,Salary
+C04718,36-45,Mass Market,Savings
+C04719,36-45,Student,Savings
+C04720,18-25,Mass Market,Savings
+C04721,26-35,Premium,Current
+C04722,36-45,Small Business,Savings
+C04723,26-35,Affluent,Savings
+C04724,36-45,Mass Market,Savings
+C04725,18-25,Affluent,Savings
+C04726,26-35,Student,Savings
+C04727,46-60,Mass Market,Savings
+C04728,26-35,Mass Market,Salary
+C04729,36-45,Affluent,Savings
+C04730,26-35,Small Business,Savings
+C04731,26-35,Mass Market,Salary
+C04732,46-60,Mass Market,Salary
+C04733,26-35,Small Business,Savings
+C04734,26-35,Mass Market,Savings
+C04735,46-60,Mass Market,Savings
+C04736,46-60,Affluent,Savings
+C04737,36-45,Mass Market,Current
+C04738,18-25,Mass Market,Savings
+C04739,18-25,Affluent,Savings
+C04740,36-45,Affluent,Savings
+C04741,26-35,Affluent,Savings
+C04742,26-35,Mass Market,Savings
+C04743,46-60,Affluent,Salary
+C04744,26-35,Affluent,Savings
+C04745,18-25,Student,Savings
+C04746,18-25,Student,Salary
+C04747,26-35,Affluent,Savings
+C04748,36-45,Student,Savings
+C04749,46-60,Student,Savings
+C04750,18-25,Mass Market,Savings
+C04751,26-35,Small Business,Savings
+C04752,36-45,Student,Savings
+C04753,26-35,Mass Market,Current
+C04754,36-45,Mass Market,Current
+C04755,46-60,Affluent,Savings
+C04756,36-45,Mass Market,Savings
+C04757,26-35,Premium,Salary
+C04758,60+,Affluent,Savings
+C04759,18-25,Mass Market,Savings
+C04760,60+,Mass Market,Current
+C04761,36-45,Student,Savings
+C04762,36-45,Mass Market,Salary
+C04763,46-60,Premium,Savings
+C04764,36-45,Mass Market,Salary
+C04765,26-35,Affluent,Savings
+C04766,26-35,Affluent,Savings
+C04767,36-45,Mass Market,Savings
+C04768,36-45,Affluent,Salary
+C04769,26-35,Affluent,Savings
+C04770,36-45,Mass Market,Savings
+C04771,36-45,Mass Market,Salary
+C04772,26-35,Premium,Savings
+C04773,18-25,Premium,Savings
+C04774,26-35,Affluent,Savings
+C04775,18-25,Premium,Salary
+C04776,18-25,Mass Market,Savings
+C04777,26-35,Mass Market,Savings
+C04778,18-25,Affluent,Salary
+C04779,26-35,Affluent,Current
+C04780,36-45,Student,Savings
+C04781,26-35,Mass Market,Savings
+C04782,60+,Affluent,Savings
+C04783,46-60,Affluent,Savings
+C04784,36-45,Mass Market,Savings
+C04785,60+,Affluent,Current
+C04786,46-60,Affluent,Salary
+C04787,26-35,Mass Market,Savings
+C04788,46-60,Mass Market,Savings
+C04789,18-25,Mass Market,Savings
+C04790,36-45,Small Business,Salary
+C04791,36-45,Mass Market,Salary
+C04792,18-25,Mass Market,Salary
+C04793,26-35,Mass Market,Salary
+C04794,60+,Mass Market,Salary
+C04795,26-35,Mass Market,Salary
+C04796,26-35,Affluent,Current
+C04797,26-35,Mass Market,Savings
+C04798,36-45,Mass Market,Current
+C04799,46-60,Mass Market,Savings
+C04800,46-60,Mass Market,Savings
+C04801,26-35,Mass Market,Savings
+C04802,26-35,Affluent,Savings
+C04803,18-25,Affluent,Current
+C04804,26-35,Premium,Savings
+C04805,46-60,Mass Market,Savings
+C04806,36-45,Student,Salary
+C04807,26-35,Affluent,Savings
+C04808,36-45,Mass Market,Savings
+C04809,26-35,Mass Market,Savings
+C04810,36-45,Premium,Savings
+C04811,36-45,Mass Market,Salary
+C04812,36-45,Mass Market,Savings
+C04813,36-45,Affluent,Salary
+C04814,60+,Mass Market,Savings
+C04815,26-35,Small Business,Salary
+C04816,18-25,Mass Market,Savings
+C04817,26-35,Mass Market,Savings
+C04818,36-45,Mass Market,Savings
+C04819,36-45,Mass Market,Savings
+C04820,36-45,Student,Salary
+C04821,36-45,Student,Current
+C04822,26-35,Small Business,Savings
+C04823,36-45,Affluent,Salary
+C04824,36-45,Mass Market,Savings
+C04825,26-35,Mass Market,Salary
+C04826,26-35,Mass Market,Savings
+C04827,26-35,Small Business,Savings
+C04828,26-35,Affluent,Savings
+C04829,46-60,Affluent,Savings
+C04830,46-60,Affluent,Salary
+C04831,36-45,Student,Savings
+C04832,26-35,Mass Market,Savings
+C04833,36-45,Premium,Salary
+C04834,46-60,Premium,Savings
+C04835,26-35,Student,Savings
+C04836,46-60,Mass Market,Current
+C04837,18-25,Mass Market,Savings
+C04838,18-25,Affluent,Salary
+C04839,18-25,Student,Savings
+C04840,26-35,Small Business,Savings
+C04841,46-60,Affluent,Savings
+C04842,26-35,Mass Market,Savings
+C04843,26-35,Mass Market,Savings
+C04844,26-35,Affluent,Savings
+C04845,26-35,Mass Market,Salary
+C04846,26-35,Affluent,Savings
+C04847,18-25,Student,Salary
+C04848,36-45,Mass Market,Savings
+C04849,18-25,Mass Market,Salary
+C04850,46-60,Mass Market,Savings
+C04851,26-35,Mass Market,Salary
+C04852,46-60,Affluent,Savings
+C04853,46-60,Mass Market,Savings
+C04854,18-25,Mass Market,Savings
+C04855,18-25,Mass Market,Salary
+C04856,60+,Mass Market,Salary
+C04857,26-35,Affluent,Current
+C04858,36-45,Affluent,Savings
+C04859,18-25,Affluent,Savings
+C04860,26-35,Affluent,Savings
+C04861,36-45,Mass Market,Current
+C04862,46-60,Affluent,Savings
+C04863,26-35,Mass Market,Salary
+C04864,46-60,Small Business,Current
+C04865,36-45,Mass Market,Savings
+C04866,18-25,Mass Market,Current
+C04867,26-35,Mass Market,Savings
+C04868,26-35,Student,Savings
+C04869,26-35,Mass Market,Savings
+C04870,36-45,Small Business,Savings
+C04871,26-35,Mass Market,Savings
+C04872,26-35,Student,Current
+C04873,36-45,Affluent,Current
+C04874,36-45,Mass Market,Savings
+C04875,36-45,Mass Market,Salary
+C04876,36-45,Mass Market,Salary
+C04877,26-35,Student,Savings
+C04878,36-45,Student,Savings
+C04879,26-35,Mass Market,Salary
+C04880,26-35,Mass Market,Savings
+C04881,18-25,Mass Market,Savings
+C04882,36-45,Mass Market,Salary
+C04883,36-45,Affluent,Salary
+C04884,26-35,Mass Market,Salary
+C04885,46-60,Mass Market,Salary
+C04886,46-60,Student,Savings
+C04887,18-25,Premium,Current
+C04888,36-45,Premium,Salary
+C04889,26-35,Mass Market,Savings
+C04890,60+,Small Business,Savings
+C04891,26-35,Affluent,Savings
+C04892,26-35,Affluent,Current
+C04893,26-35,Mass Market,Current
+C04894,26-35,Student,Salary
+C04895,36-45,Affluent,Savings
+C04896,36-45,Student,Current
+C04897,26-35,Affluent,Savings
+C04898,36-45,Student,Salary
+C04899,46-60,Affluent,Savings
+C04900,46-60,Small Business,Current
+C04901,36-45,Mass Market,Savings
+C04902,26-35,Mass Market,Savings
+C04903,26-35,Premium,Savings
+C04904,46-60,Affluent,Salary
+C04905,36-45,Affluent,Savings
+C04906,36-45,Premium,Salary
+C04907,46-60,Affluent,Savings
+C04908,18-25,Student,Savings
+C04909,36-45,Mass Market,Savings
+C04910,26-35,Student,Savings
+C04911,18-25,Mass Market,Savings
+C04912,26-35,Affluent,Savings
+C04913,26-35,Student,Savings
+C04914,60+,Mass Market,Current
+C04915,26-35,Mass Market,Savings
+C04916,46-60,Mass Market,Savings
+C04917,46-60,Affluent,Current
+C04918,36-45,Mass Market,Savings
+C04919,46-60,Mass Market,Savings
+C04920,26-35,Student,Savings
+C04921,26-35,Mass Market,Savings
+C04922,26-35,Affluent,Savings
+C04923,26-35,Affluent,Savings
+C04924,46-60,Mass Market,Savings
+C04925,36-45,Mass Market,Salary
+C04926,26-35,Small Business,Salary
+C04927,26-35,Affluent,Savings
+C04928,36-45,Mass Market,Savings
+C04929,36-45,Student,Savings
+C04930,26-35,Affluent,Savings
+C04931,46-60,Mass Market,Salary
+C04932,36-45,Affluent,Savings
+C04933,46-60,Affluent,Savings
+C04934,26-35,Mass Market,Salary
+C04935,36-45,Student,Salary
+C04936,26-35,Mass Market,Savings
+C04937,26-35,Mass Market,Current
+C04938,36-45,Mass Market,Salary
+C04939,36-45,Premium,Current
+C04940,26-35,Premium,Savings
+C04941,46-60,Small Business,Salary
+C04942,18-25,Mass Market,Savings
+C04943,36-45,Student,Savings
+C04944,60+,Affluent,Savings
+C04945,36-45,Mass Market,Savings
+C04946,46-60,Mass Market,Savings
+C04947,36-45,Student,Savings
+C04948,46-60,Mass Market,Savings
+C04949,36-45,Affluent,Salary
+C04950,36-45,Affluent,Savings
+C04951,26-35,Mass Market,Savings
+C04952,46-60,Small Business,Salary
+C04953,26-35,Student,Savings
+C04954,60+,Affluent,Salary
+C04955,26-35,Affluent,Savings
+C04956,26-35,Affluent,Current
+C04957,46-60,Premium,Savings
+C04958,26-35,Mass Market,Savings
+C04959,26-35,Mass Market,Current
+C04960,36-45,Mass Market,Savings
+C04961,26-35,Affluent,Savings
+C04962,26-35,Affluent,Savings
+C04963,36-45,Mass Market,Current
+C04964,26-35,Small Business,Savings
+C04965,26-35,Mass Market,Current
+C04966,18-25,Mass Market,Current
+C04967,26-35,Mass Market,Savings
+C04968,26-35,Affluent,Salary
+C04969,18-25,Mass Market,Salary
+C04970,36-45,Affluent,Savings
+C04971,36-45,Premium,Savings
+C04972,18-25,Mass Market,Savings
+C04973,26-35,Small Business,Salary
+C04974,46-60,Mass Market,Savings
+C04975,36-45,Affluent,Savings
+C04976,26-35,Mass Market,Salary
+C04977,26-35,Premium,Current
+C04978,26-35,Student,Savings
+C04979,46-60,Mass Market,Current
+C04980,46-60,Mass Market,Salary
+C04981,46-60,Mass Market,Savings
+C04982,26-35,Mass Market,Savings
+C04983,26-35,Small Business,Current
+C04984,26-35,Affluent,Savings
+C04985,26-35,Affluent,Salary
+C04986,26-35,Small Business,Savings
+C04987,36-45,Student,Current
+C04988,26-35,Student,Salary
+C04989,46-60,Mass Market,Savings
+C04990,18-25,Mass Market,Savings
+C04991,18-25,Mass Market,Salary
+C04992,46-60,Mass Market,Current
+C04993,36-45,Mass Market,Savings
+C04994,26-35,Mass Market,Savings
+C04995,36-45,Mass Market,Savings
+C04996,26-35,Mass Market,Savings
+C04997,26-35,Mass Market,Savings
+C04998,36-45,Mass Market,Savings
+C04999,26-35,Mass Market,Savings
+C05000,36-45,Affluent,Current

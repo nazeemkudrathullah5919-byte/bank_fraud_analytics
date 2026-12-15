@@ -1,0 +1,851 @@
+merchant_id,merchant_category,location
+M0001,Grocery,Hyderabad
+M0002,Grocery,Ahmedabad
+M0003,Grocery,Delhi
+M0004,Grocery,Mumbai
+M0005,Grocery,Jaipur
+M0006,Grocery,Delhi
+M0007,Grocery,Mangaluru
+M0008,Grocery,Bengaluru
+M0009,Grocery,Bengaluru
+M0010,Grocery,Bengaluru
+M0011,Grocery,Chennai
+M0012,Grocery,Lucknow
+M0013,Grocery,Delhi
+M0014,Grocery,Kolkata
+M0015,Grocery,Delhi
+M0016,Grocery,Mumbai
+M0017,Grocery,Delhi
+M0018,Grocery,Kolkata
+M0019,Grocery,Kolkata
+M0020,Grocery,Delhi
+M0021,Grocery,Lucknow
+M0022,Grocery,Bengaluru
+M0023,Grocery,Ahmedabad
+M0024,Grocery,Mumbai
+M0025,Grocery,Hyderabad
+M0026,Grocery,Delhi
+M0027,Grocery,Chennai
+M0028,Grocery,Ahmedabad
+M0029,Grocery,Pune
+M0030,Grocery,Bengaluru
+M0031,Grocery,Pune
+M0032,Grocery,Bengaluru
+M0033,Grocery,Mumbai
+M0034,Grocery,Hyderabad
+M0035,Grocery,Mangaluru
+M0036,Grocery,Mumbai
+M0037,Grocery,Hyderabad
+M0038,Grocery,Ahmedabad
+M0039,Grocery,Kolkata
+M0040,Grocery,Chennai
+M0041,Grocery,Delhi
+M0042,Grocery,Delhi
+M0043,Grocery,Bengaluru
+M0044,Grocery,Hyderabad
+M0045,Grocery,Bengaluru
+M0046,Grocery,Chennai
+M0047,Grocery,Kolkata
+M0048,Grocery,Delhi
+M0049,Grocery,Pune
+M0050,Grocery,Hyderabad
+M0051,Grocery,Kolkata
+M0052,Grocery,Chennai
+M0053,Grocery,Bengaluru
+M0054,Grocery,Kolkata
+M0055,Grocery,Pune
+M0056,Grocery,Hyderabad
+M0057,Grocery,Pune
+M0058,Grocery,Delhi
+M0059,Grocery,Pune
+M0060,Grocery,Bengaluru
+M0061,Grocery,Delhi
+M0062,Grocery,Mumbai
+M0063,Grocery,Ahmedabad
+M0064,Grocery,Hyderabad
+M0065,Grocery,Jaipur
+M0066,Grocery,Kolkata
+M0067,Grocery,Jaipur
+M0068,Grocery,Kolkata
+M0069,Grocery,Hyderabad
+M0070,Grocery,Mumbai
+M0071,Grocery,Hyderabad
+M0072,Grocery,Kolkata
+M0073,Grocery,Delhi
+M0074,Grocery,Mumbai
+M0075,Grocery,Bengaluru
+M0076,Grocery,Mumbai
+M0077,Grocery,Kolkata
+M0078,Grocery,Kolkata
+M0079,Grocery,Kochi
+M0080,Grocery,Chennai
+M0081,Grocery,Pune
+M0082,Grocery,Hyderabad
+M0083,Grocery,Hyderabad
+M0084,Grocery,Bengaluru
+M0085,Grocery,Bengaluru
+M0086,Grocery,Mumbai
+M0087,Grocery,Hyderabad
+M0088,Grocery,Delhi
+M0089,Grocery,Kolkata
+M0090,Grocery,Kochi
+M0091,Restaurants,Hyderabad
+M0092,Restaurants,Delhi
+M0093,Restaurants,Chennai
+M0094,Restaurants,Kolkata
+M0095,Restaurants,Jaipur
+M0096,Restaurants,Ahmedabad
+M0097,Restaurants,Bengaluru
+M0098,Restaurants,Kochi
+M0099,Restaurants,Mumbai
+M0100,Restaurants,Delhi
+M0101,Restaurants,Mumbai
+M0102,Restaurants,Bengaluru
+M0103,Restaurants,Bengaluru
+M0104,Restaurants,Delhi
+M0105,Restaurants,Mumbai
+M0106,Restaurants,Mumbai
+M0107,Restaurants,Kochi
+M0108,Restaurants,Pune
+M0109,Restaurants,Hyderabad
+M0110,Restaurants,Ahmedabad
+M0111,Restaurants,Hyderabad
+M0112,Restaurants,Mumbai
+M0113,Restaurants,Kochi
+M0114,Restaurants,Bengaluru
+M0115,Restaurants,Chennai
+M0116,Restaurants,Jaipur
+M0117,Restaurants,Delhi
+M0118,Restaurants,Bengaluru
+M0119,Restaurants,Jaipur
+M0120,Restaurants,Chennai
+M0121,Restaurants,Bengaluru
+M0122,Restaurants,Mangaluru
+M0123,Restaurants,Jaipur
+M0124,Restaurants,Jaipur
+M0125,Restaurants,Delhi
+M0126,Restaurants,Jaipur
+M0127,Restaurants,Hyderabad
+M0128,Restaurants,Hyderabad
+M0129,Restaurants,Mumbai
+M0130,Restaurants,Kolkata
+M0131,Restaurants,Delhi
+M0132,Restaurants,Kochi
+M0133,Restaurants,Kolkata
+M0134,Restaurants,Kolkata
+M0135,Restaurants,Delhi
+M0136,Restaurants,Bengaluru
+M0137,Restaurants,Chennai
+M0138,Restaurants,Ahmedabad
+M0139,Restaurants,Kolkata
+M0140,Restaurants,Mumbai
+M0141,Restaurants,Chennai
+M0142,Restaurants,Delhi
+M0143,Restaurants,Chennai
+M0144,Restaurants,Chennai
+M0145,Restaurants,Mumbai
+M0146,Restaurants,Delhi
+M0147,Restaurants,Hyderabad
+M0148,Restaurants,Kolkata
+M0149,Restaurants,Mumbai
+M0150,Restaurants,Kolkata
+M0151,Restaurants,Chennai
+M0152,Restaurants,Mumbai
+M0153,Restaurants,Mumbai
+M0154,Restaurants,Bengaluru
+M0155,Restaurants,Pune
+M0156,Restaurants,Mumbai
+M0157,Restaurants,Mangaluru
+M0158,Restaurants,Kolkata
+M0159,Restaurants,Pune
+M0160,Restaurants,Lucknow
+M0161,Restaurants,Delhi
+M0162,Restaurants,Kolkata
+M0163,Restaurants,Bengaluru
+M0164,Restaurants,Mumbai
+M0165,Restaurants,Ahmedabad
+M0166,Restaurants,Mumbai
+M0167,Restaurants,Jaipur
+M0168,Restaurants,Ahmedabad
+M0169,Restaurants,Hyderabad
+M0170,Restaurants,Kolkata
+M0171,Restaurants,Jaipur
+M0172,Restaurants,Mumbai
+M0173,Restaurants,Pune
+M0174,Restaurants,Delhi
+M0175,Restaurants,Mumbai
+M0176,Restaurants,Bengaluru
+M0177,Restaurants,Bengaluru
+M0178,Restaurants,Delhi
+M0179,Restaurants,Pune
+M0180,Restaurants,Kolkata
+M0181,Restaurants,Kochi
+M0182,Restaurants,Pune
+M0183,Restaurants,Ahmedabad
+M0184,Restaurants,Kochi
+M0185,Restaurants,Ahmedabad
+M0186,Restaurants,Mumbai
+M0187,Restaurants,Delhi
+M0188,Restaurants,Bengaluru
+M0189,Restaurants,Bengaluru
+M0190,Restaurants,Jaipur
+M0191,Fuel,Chennai
+M0192,Fuel,Jaipur
+M0193,Fuel,Bengaluru
+M0194,Fuel,Kochi
+M0195,Fuel,Mumbai
+M0196,Fuel,Bengaluru
+M0197,Fuel,Kochi
+M0198,Fuel,Bengaluru
+M0199,Fuel,Pune
+M0200,Fuel,Bengaluru
+M0201,Fuel,Ahmedabad
+M0202,Fuel,Hyderabad
+M0203,Fuel,Ahmedabad
+M0204,Fuel,Chennai
+M0205,Fuel,Hyderabad
+M0206,Fuel,Chennai
+M0207,Fuel,Kolkata
+M0208,Fuel,Hyderabad
+M0209,Fuel,Mumbai
+M0210,Fuel,Pune
+M0211,Fuel,Bengaluru
+M0212,Fuel,Mumbai
+M0213,Fuel,Hyderabad
+M0214,Fuel,Kolkata
+M0215,Fuel,Pune
+M0216,Fuel,Lucknow
+M0217,Fuel,Chennai
+M0218,Fuel,Lucknow
+M0219,Fuel,Kolkata
+M0220,Fuel,Bengaluru
+M0221,Fuel,Hyderabad
+M0222,Fuel,Delhi
+M0223,Fuel,Lucknow
+M0224,Fuel,Bengaluru
+M0225,Fuel,Mumbai
+M0226,Fuel,Hyderabad
+M0227,Fuel,Mumbai
+M0228,Fuel,Mumbai
+M0229,Fuel,Mumbai
+M0230,Fuel,Jaipur
+M0231,Fuel,Mumbai
+M0232,Fuel,Chennai
+M0233,Fuel,Chennai
+M0234,Fuel,Kochi
+M0235,Fuel,Kochi
+M0236,Fuel,Kochi
+M0237,Fuel,Bengaluru
+M0238,Fuel,Chennai
+M0239,Fuel,Ahmedabad
+M0240,Fuel,Mumbai
+M0241,Electronics,Mumbai
+M0242,Electronics,Kochi
+M0243,Electronics,Mumbai
+M0244,Electronics,Bengaluru
+M0245,Electronics,Delhi
+M0246,Electronics,Mumbai
+M0247,Electronics,Lucknow
+M0248,Electronics,Delhi
+M0249,Electronics,Bengaluru
+M0250,Electronics,Delhi
+M0251,Electronics,Chennai
+M0252,Electronics,Pune
+M0253,Electronics,Hyderabad
+M0254,Electronics,Kolkata
+M0255,Electronics,Chennai
+M0256,Electronics,Mumbai
+M0257,Electronics,Bengaluru
+M0258,Electronics,Kochi
+M0259,Electronics,Ahmedabad
+M0260,Electronics,Mumbai
+M0261,Electronics,Jaipur
+M0262,Electronics,Ahmedabad
+M0263,Electronics,Ahmedabad
+M0264,Electronics,Ahmedabad
+M0265,Electronics,Lucknow
+M0266,Electronics,Mumbai
+M0267,Electronics,Bengaluru
+M0268,Electronics,Lucknow
+M0269,Electronics,Kolkata
+M0270,Electronics,Hyderabad
+M0271,Electronics,Bengaluru
+M0272,Electronics,Delhi
+M0273,Electronics,Lucknow
+M0274,Electronics,Bengaluru
+M0275,Electronics,Kolkata
+M0276,Electronics,Delhi
+M0277,Electronics,Lucknow
+M0278,Electronics,Delhi
+M0279,Electronics,Kochi
+M0280,Electronics,Delhi
+M0281,Electronics,Mangaluru
+M0282,Electronics,Bengaluru
+M0283,Electronics,Jaipur
+M0284,Electronics,Kolkata
+M0285,Electronics,Mumbai
+M0286,Electronics,Delhi
+M0287,Electronics,Pune
+M0288,Electronics,Hyderabad
+M0289,Electronics,Bengaluru
+M0290,Electronics,Delhi
+M0291,Travel,Ahmedabad
+M0292,Travel,Hyderabad
+M0293,Travel,Hyderabad
+M0294,Travel,Chennai
+M0295,Travel,Bengaluru
+M0296,Travel,Bengaluru
+M0297,Travel,Mumbai
+M0298,Travel,Mangaluru
+M0299,Travel,Bengaluru
+M0300,Travel,Chennai
+M0301,Travel,Bengaluru
+M0302,Travel,Bengaluru
+M0303,Travel,Hyderabad
+M0304,Travel,Hyderabad
+M0305,Travel,Ahmedabad
+M0306,Travel,Mumbai
+M0307,Travel,Jaipur
+M0308,Travel,Mangaluru
+M0309,Travel,Lucknow
+M0310,Travel,Mumbai
+M0311,Travel,Chennai
+M0312,Travel,Mangaluru
+M0313,Travel,Pune
+M0314,Travel,Mumbai
+M0315,Travel,Jaipur
+M0316,Travel,Ahmedabad
+M0317,Travel,Ahmedabad
+M0318,Travel,Bengaluru
+M0319,Travel,Hyderabad
+M0320,Travel,Pune
+M0321,Travel,Bengaluru
+M0322,Travel,Ahmedabad
+M0323,Travel,Delhi
+M0324,Travel,Delhi
+M0325,Travel,Jaipur
+M0326,Travel,Bengaluru
+M0327,Travel,Mumbai
+M0328,Travel,Ahmedabad
+M0329,Travel,Ahmedabad
+M0330,Travel,Ahmedabad
+M0331,Travel,Bengaluru
+M0332,Travel,Kolkata
+M0333,Travel,Mumbai
+M0334,Travel,Mumbai
+M0335,Travel,Delhi
+M0336,Travel,Chennai
+M0337,Travel,Kolkata
+M0338,Travel,Mumbai
+M0339,Travel,Jaipur
+M0340,Travel,Mangaluru
+M0341,Travel,Mumbai
+M0342,Travel,Ahmedabad
+M0343,Travel,Kolkata
+M0344,Travel,Chennai
+M0345,Travel,Chennai
+M0346,Travel,Pune
+M0347,Travel,Delhi
+M0348,Travel,Kolkata
+M0349,Travel,Delhi
+M0350,Travel,Mumbai
+M0351,Online Shopping,Kolkata
+M0352,Online Shopping,Delhi
+M0353,Online Shopping,Pune
+M0354,Online Shopping,Hyderabad
+M0355,Online Shopping,Delhi
+M0356,Online Shopping,Jaipur
+M0357,Online Shopping,Bengaluru
+M0358,Online Shopping,Hyderabad
+M0359,Online Shopping,Delhi
+M0360,Online Shopping,Delhi
+M0361,Online Shopping,Jaipur
+M0362,Online Shopping,Kochi
+M0363,Online Shopping,Bengaluru
+M0364,Online Shopping,Bengaluru
+M0365,Online Shopping,Hyderabad
+M0366,Online Shopping,Delhi
+M0367,Online Shopping,Jaipur
+M0368,Online Shopping,Mumbai
+M0369,Online Shopping,Mumbai
+M0370,Online Shopping,Mumbai
+M0371,Online Shopping,Bengaluru
+M0372,Online Shopping,Jaipur
+M0373,Online Shopping,Hyderabad
+M0374,Online Shopping,Mumbai
+M0375,Online Shopping,Mumbai
+M0376,Online Shopping,Delhi
+M0377,Online Shopping,Kolkata
+M0378,Online Shopping,Kolkata
+M0379,Online Shopping,Mumbai
+M0380,Online Shopping,Pune
+M0381,Online Shopping,Hyderabad
+M0382,Online Shopping,Lucknow
+M0383,Online Shopping,Kolkata
+M0384,Online Shopping,Bengaluru
+M0385,Online Shopping,Mumbai
+M0386,Online Shopping,Kochi
+M0387,Online Shopping,Mumbai
+M0388,Online Shopping,Bengaluru
+M0389,Online Shopping,Chennai
+M0390,Online Shopping,Kolkata
+M0391,Online Shopping,Kolkata
+M0392,Online Shopping,Pune
+M0393,Online Shopping,Mumbai
+M0394,Online Shopping,Pune
+M0395,Online Shopping,Jaipur
+M0396,Online Shopping,Mumbai
+M0397,Online Shopping,Mumbai
+M0398,Online Shopping,Lucknow
+M0399,Online Shopping,Bengaluru
+M0400,Online Shopping,Chennai
+M0401,Online Shopping,Bengaluru
+M0402,Online Shopping,Kolkata
+M0403,Online Shopping,Pune
+M0404,Online Shopping,Pune
+M0405,Online Shopping,Bengaluru
+M0406,Online Shopping,Delhi
+M0407,Online Shopping,Kolkata
+M0408,Online Shopping,Bengaluru
+M0409,Online Shopping,Hyderabad
+M0410,Online Shopping,Kolkata
+M0411,Online Shopping,Kochi
+M0412,Online Shopping,Mumbai
+M0413,Online Shopping,Mumbai
+M0414,Online Shopping,Ahmedabad
+M0415,Online Shopping,Kolkata
+M0416,Online Shopping,Mumbai
+M0417,Online Shopping,Mangaluru
+M0418,Online Shopping,Hyderabad
+M0419,Online Shopping,Chennai
+M0420,Online Shopping,Pune
+M0421,Online Shopping,Kolkata
+M0422,Online Shopping,Bengaluru
+M0423,Online Shopping,Delhi
+M0424,Online Shopping,Chennai
+M0425,Online Shopping,Chennai
+M0426,Online Shopping,Pune
+M0427,Online Shopping,Chennai
+M0428,Online Shopping,Mumbai
+M0429,Online Shopping,Hyderabad
+M0430,Online Shopping,Mumbai
+M0431,Online Shopping,Jaipur
+M0432,Online Shopping,Hyderabad
+M0433,Online Shopping,Kolkata
+M0434,Online Shopping,Chennai
+M0435,Online Shopping,Delhi
+M0436,Online Shopping,Hyderabad
+M0437,Online Shopping,Mumbai
+M0438,Online Shopping,Kolkata
+M0439,Online Shopping,Delhi
+M0440,Online Shopping,Kolkata
+M0441,Healthcare,Mumbai
+M0442,Healthcare,Mumbai
+M0443,Healthcare,Chennai
+M0444,Healthcare,Hyderabad
+M0445,Healthcare,Delhi
+M0446,Healthcare,Chennai
+M0447,Healthcare,Ahmedabad
+M0448,Healthcare,Kolkata
+M0449,Healthcare,Kolkata
+M0450,Healthcare,Delhi
+M0451,Healthcare,Mumbai
+M0452,Healthcare,Mumbai
+M0453,Healthcare,Lucknow
+M0454,Healthcare,Mumbai
+M0455,Healthcare,Mumbai
+M0456,Healthcare,Delhi
+M0457,Healthcare,Ahmedabad
+M0458,Healthcare,Bengaluru
+M0459,Healthcare,Ahmedabad
+M0460,Healthcare,Bengaluru
+M0461,Healthcare,Ahmedabad
+M0462,Healthcare,Kochi
+M0463,Healthcare,Bengaluru
+M0464,Healthcare,Lucknow
+M0465,Healthcare,Mangaluru
+M0466,Healthcare,Mumbai
+M0467,Healthcare,Kolkata
+M0468,Healthcare,Hyderabad
+M0469,Healthcare,Jaipur
+M0470,Healthcare,Hyderabad
+M0471,Healthcare,Hyderabad
+M0472,Healthcare,Delhi
+M0473,Healthcare,Ahmedabad
+M0474,Healthcare,Mumbai
+M0475,Healthcare,Hyderabad
+M0476,Healthcare,Delhi
+M0477,Healthcare,Pune
+M0478,Healthcare,Ahmedabad
+M0479,Healthcare,Delhi
+M0480,Healthcare,Ahmedabad
+M0481,Entertainment,Ahmedabad
+M0482,Entertainment,Mumbai
+M0483,Entertainment,Bengaluru
+M0484,Entertainment,Delhi
+M0485,Entertainment,Mumbai
+M0486,Entertainment,Ahmedabad
+M0487,Entertainment,Delhi
+M0488,Entertainment,Hyderabad
+M0489,Entertainment,Mumbai
+M0490,Entertainment,Mumbai
+M0491,Entertainment,Kolkata
+M0492,Entertainment,Bengaluru
+M0493,Entertainment,Jaipur
+M0494,Entertainment,Mumbai
+M0495,Entertainment,Hyderabad
+M0496,Entertainment,Hyderabad
+M0497,Entertainment,Kolkata
+M0498,Entertainment,Hyderabad
+M0499,Entertainment,Delhi
+M0500,Entertainment,Pune
+M0501,Entertainment,Kolkata
+M0502,Entertainment,Ahmedabad
+M0503,Entertainment,Mumbai
+M0504,Entertainment,Mumbai
+M0505,Entertainment,Bengaluru
+M0506,Entertainment,Bengaluru
+M0507,Entertainment,Mumbai
+M0508,Entertainment,Mumbai
+M0509,Entertainment,Mumbai
+M0510,Entertainment,Mumbai
+M0511,Entertainment,Mumbai
+M0512,Entertainment,Ahmedabad
+M0513,Entertainment,Mangaluru
+M0514,Entertainment,Bengaluru
+M0515,Entertainment,Delhi
+M0516,Entertainment,Bengaluru
+M0517,Entertainment,Ahmedabad
+M0518,Entertainment,Kochi
+M0519,Entertainment,Delhi
+M0520,Entertainment,Mumbai
+M0521,Jewellery,Delhi
+M0522,Jewellery,Bengaluru
+M0523,Jewellery,Mumbai
+M0524,Jewellery,Hyderabad
+M0525,Jewellery,Mumbai
+M0526,Jewellery,Mumbai
+M0527,Jewellery,Pune
+M0528,Jewellery,Pune
+M0529,Jewellery,Delhi
+M0530,Jewellery,Pune
+M0531,Jewellery,Delhi
+M0532,Jewellery,Delhi
+M0533,Jewellery,Mumbai
+M0534,Jewellery,Delhi
+M0535,Jewellery,Mumbai
+M0536,Jewellery,Hyderabad
+M0537,Jewellery,Jaipur
+M0538,Jewellery,Mumbai
+M0539,Jewellery,Delhi
+M0540,Jewellery,Bengaluru
+M0541,Jewellery,Bengaluru
+M0542,Jewellery,Ahmedabad
+M0543,Jewellery,Mumbai
+M0544,Jewellery,Kolkata
+M0545,Jewellery,Chennai
+M0546,Jewellery,Ahmedabad
+M0547,Jewellery,Delhi
+M0548,Jewellery,Mumbai
+M0549,Jewellery,Mumbai
+M0550,Jewellery,Hyderabad
+M0551,Gaming & Betting,Kolkata
+M0552,Gaming & Betting,Kolkata
+M0553,Gaming & Betting,Mumbai
+M0554,Gaming & Betting,Mumbai
+M0555,Gaming & Betting,Kolkata
+M0556,Gaming & Betting,Mumbai
+M0557,Gaming & Betting,Kochi
+M0558,Gaming & Betting,Ahmedabad
+M0559,Gaming & Betting,Delhi
+M0560,Gaming & Betting,Kolkata
+M0561,Gaming & Betting,Mumbai
+M0562,Gaming & Betting,Mangaluru
+M0563,Gaming & Betting,Kolkata
+M0564,Gaming & Betting,Bengaluru
+M0565,Gaming & Betting,Hyderabad
+M0566,Gaming & Betting,Mumbai
+M0567,Gaming & Betting,Delhi
+M0568,Gaming & Betting,Delhi
+M0569,Gaming & Betting,Bengaluru
+M0570,Gaming & Betting,Mumbai
+M0571,Gaming & Betting,Lucknow
+M0572,Gaming & Betting,Chennai
+M0573,Gaming & Betting,Jaipur
+M0574,Gaming & Betting,Mumbai
+M0575,Gaming & Betting,Jaipur
+M0576,Gaming & Betting,Hyderabad
+M0577,Gaming & Betting,Hyderabad
+M0578,Gaming & Betting,Ahmedabad
+M0579,Gaming & Betting,Chennai
+M0580,Gaming & Betting,Hyderabad
+M0581,Crypto & Forex,Kochi
+M0582,Crypto & Forex,Mumbai
+M0583,Crypto & Forex,Mumbai
+M0584,Crypto & Forex,Lucknow
+M0585,Crypto & Forex,Jaipur
+M0586,Crypto & Forex,Chennai
+M0587,Crypto & Forex,Ahmedabad
+M0588,Crypto & Forex,Jaipur
+M0589,Crypto & Forex,Chennai
+M0590,Crypto & Forex,Mumbai
+M0591,Crypto & Forex,Chennai
+M0592,Crypto & Forex,Bengaluru
+M0593,Crypto & Forex,Mumbai
+M0594,Crypto & Forex,Mangaluru
+M0595,Crypto & Forex,Pune
+M0596,Crypto & Forex,Ahmedabad
+M0597,Crypto & Forex,Kolkata
+M0598,Crypto & Forex,Delhi
+M0599,Crypto & Forex,Kolkata
+M0600,Crypto & Forex,Hyderabad
+M0601,Education,Kolkata
+M0602,Education,Mumbai
+M0603,Education,Ahmedabad
+M0604,Education,Delhi
+M0605,Education,Bengaluru
+M0606,Education,Kolkata
+M0607,Education,Lucknow
+M0608,Education,Bengaluru
+M0609,Education,Mumbai
+M0610,Education,Lucknow
+M0611,Education,Mangaluru
+M0612,Education,Delhi
+M0613,Education,Ahmedabad
+M0614,Education,Kochi
+M0615,Education,Mumbai
+M0616,Education,Pune
+M0617,Education,Delhi
+M0618,Education,Ahmedabad
+M0619,Education,Mumbai
+M0620,Education,Hyderabad
+M0621,Education,Ahmedabad
+M0622,Education,Mumbai
+M0623,Education,Pune
+M0624,Education,Mumbai
+M0625,Education,Mumbai
+M0626,Education,Kochi
+M0627,Education,Kochi
+M0628,Education,Pune
+M0629,Education,Kochi
+M0630,Education,Mumbai
+M0631,Utilities,Chennai
+M0632,Utilities,Jaipur
+M0633,Utilities,Kochi
+M0634,Utilities,Bengaluru
+M0635,Utilities,Bengaluru
+M0636,Utilities,Hyderabad
+M0637,Utilities,Mumbai
+M0638,Utilities,Ahmedabad
+M0639,Utilities,Delhi
+M0640,Utilities,Chennai
+M0641,Utilities,Delhi
+M0642,Utilities,Pune
+M0643,Utilities,Mangaluru
+M0644,Utilities,Kolkata
+M0645,Utilities,Mangaluru
+M0646,Utilities,Bengaluru
+M0647,Utilities,Delhi
+M0648,Utilities,Ahmedabad
+M0649,Utilities,Mumbai
+M0650,Utilities,Delhi
+M0651,Utilities,Hyderabad
+M0652,Utilities,Delhi
+M0653,Utilities,Kochi
+M0654,Utilities,Chennai
+M0655,Utilities,Delhi
+M0656,Utilities,Bengaluru
+M0657,Utilities,Delhi
+M0658,Utilities,Hyderabad
+M0659,Utilities,Mumbai
+M0660,Utilities,Jaipur
+M0661,Utilities,Mumbai
+M0662,Utilities,Delhi
+M0663,Utilities,Hyderabad
+M0664,Utilities,Bengaluru
+M0665,Utilities,Chennai
+M0666,Utilities,Kolkata
+M0667,Utilities,Delhi
+M0668,Utilities,Chennai
+M0669,Utilities,Mangaluru
+M0670,Utilities,Mumbai
+M0671,Utilities,Kolkata
+M0672,Utilities,Bengaluru
+M0673,Utilities,Jaipur
+M0674,Utilities,Mumbai
+M0675,Utilities,Mumbai
+M0676,Utilities,Bengaluru
+M0677,Utilities,Hyderabad
+M0678,Utilities,Mumbai
+M0679,Utilities,Ahmedabad
+M0680,Utilities,Bengaluru
+M0681,Peer Transfer,Kochi
+M0682,Peer Transfer,Kochi
+M0683,Peer Transfer,Pune
+M0684,Peer Transfer,Pune
+M0685,Peer Transfer,Kolkata
+M0686,Peer Transfer,Ahmedabad
+M0687,Peer Transfer,Delhi
+M0688,Peer Transfer,Ahmedabad
+M0689,Peer Transfer,Kolkata
+M0690,Peer Transfer,Ahmedabad
+M0691,Peer Transfer,Chennai
+M0692,Peer Transfer,Hyderabad
+M0693,Peer Transfer,Bengaluru
+M0694,Peer Transfer,Bengaluru
+M0695,Peer Transfer,Bengaluru
+M0696,Peer Transfer,Pune
+M0697,Peer Transfer,Delhi
+M0698,Peer Transfer,Mangaluru
+M0699,Peer Transfer,Ahmedabad
+M0700,Peer Transfer,Jaipur
+M0701,Peer Transfer,Kochi
+M0702,Peer Transfer,Bengaluru
+M0703,Peer Transfer,Kochi
+M0704,Peer Transfer,Bengaluru
+M0705,Peer Transfer,Mumbai
+M0706,Peer Transfer,Mumbai
+M0707,Peer Transfer,Mumbai
+M0708,Peer Transfer,Delhi
+M0709,Peer Transfer,Bengaluru
+M0710,Peer Transfer,Lucknow
+M0711,Peer Transfer,Delhi
+M0712,Peer Transfer,Kochi
+M0713,Peer Transfer,Ahmedabad
+M0714,Peer Transfer,Jaipur
+M0715,Peer Transfer,Ahmedabad
+M0716,Peer Transfer,Lucknow
+M0717,Peer Transfer,Mumbai
+M0718,Peer Transfer,Chennai
+M0719,Peer Transfer,Bengaluru
+M0720,Peer Transfer,Delhi
+M0721,Peer Transfer,Bengaluru
+M0722,Peer Transfer,Chennai
+M0723,Peer Transfer,Lucknow
+M0724,Peer Transfer,Delhi
+M0725,Peer Transfer,Kochi
+M0726,Peer Transfer,Delhi
+M0727,Peer Transfer,Hyderabad
+M0728,Peer Transfer,Delhi
+M0729,Peer Transfer,Lucknow
+M0730,Peer Transfer,Hyderabad
+M0731,Peer Transfer,Mumbai
+M0732,Peer Transfer,Kochi
+M0733,Peer Transfer,Delhi
+M0734,Peer Transfer,Kochi
+M0735,Peer Transfer,Mumbai
+M0736,Peer Transfer,Delhi
+M0737,Peer Transfer,Delhi
+M0738,Peer Transfer,Hyderabad
+M0739,Peer Transfer,Ahmedabad
+M0740,Peer Transfer,Hyderabad
+M0741,ATM Cash,Mumbai
+M0742,ATM Cash,Bengaluru
+M0743,ATM Cash,Chennai
+M0744,ATM Cash,Bengaluru
+M0745,ATM Cash,Bengaluru
+M0746,ATM Cash,Chennai
+M0747,ATM Cash,Kolkata
+M0748,ATM Cash,Hyderabad
+M0749,ATM Cash,Delhi
+M0750,ATM Cash,Kochi
+M0751,ATM Cash,Ahmedabad
+M0752,ATM Cash,Ahmedabad
+M0753,ATM Cash,Ahmedabad
+M0754,ATM Cash,Chennai
+M0755,ATM Cash,Mangaluru
+M0756,ATM Cash,Bengaluru
+M0757,ATM Cash,Bengaluru
+M0758,ATM Cash,Ahmedabad
+M0759,ATM Cash,Jaipur
+M0760,ATM Cash,Bengaluru
+M0761,ATM Cash,Jaipur
+M0762,ATM Cash,Hyderabad
+M0763,ATM Cash,Bengaluru
+M0764,ATM Cash,Kochi
+M0765,ATM Cash,Chennai
+M0766,ATM Cash,Jaipur
+M0767,ATM Cash,Ahmedabad
+M0768,ATM Cash,Mumbai
+M0769,ATM Cash,Jaipur
+M0770,ATM Cash,Delhi
+M0771,ATM Cash,Ahmedabad
+M0772,ATM Cash,Pune
+M0773,ATM Cash,Pune
+M0774,ATM Cash,Kochi
+M0775,ATM Cash,Kolkata
+M0776,ATM Cash,Bengaluru
+M0777,ATM Cash,Kolkata
+M0778,ATM Cash,Hyderabad
+M0779,ATM Cash,Bengaluru
+M0780,ATM Cash,Delhi
+M0781,ATM Cash,Chennai
+M0782,ATM Cash,Kochi
+M0783,ATM Cash,Hyderabad
+M0784,ATM Cash,Kochi
+M0785,ATM Cash,Chennai
+M0786,ATM Cash,Mangaluru
+M0787,ATM Cash,Ahmedabad
+M0788,ATM Cash,Bengaluru
+M0789,ATM Cash,Bengaluru
+M0790,ATM Cash,Lucknow
+M0791,ATM Cash,Mangaluru
+M0792,ATM Cash,Bengaluru
+M0793,ATM Cash,Ahmedabad
+M0794,ATM Cash,Kochi
+M0795,ATM Cash,Delhi
+M0796,ATM Cash,Chennai
+M0797,ATM Cash,Pune
+M0798,ATM Cash,Mumbai
+M0799,ATM Cash,Ahmedabad
+M0800,ATM Cash,Delhi
+M0801,ATM Cash,Chennai
+M0802,ATM Cash,Bengaluru
+M0803,ATM Cash,Pune
+M0804,ATM Cash,Delhi
+M0805,ATM Cash,Chennai
+M0806,ATM Cash,Delhi
+M0807,ATM Cash,Mumbai
+M0808,ATM Cash,Jaipur
+M0809,ATM Cash,Delhi
+M0810,ATM Cash,Delhi
+M0811,Cash Deposit,Mumbai
+M0812,Cash Deposit,Chennai
+M0813,Cash Deposit,Delhi
+M0814,Cash Deposit,Kolkata
+M0815,Cash Deposit,Pune
+M0816,Cash Deposit,Mumbai
+M0817,Cash Deposit,Delhi
+M0818,Cash Deposit,Bengaluru
+M0819,Cash Deposit,Jaipur
+M0820,Cash Deposit,Mumbai
+M0821,Cash Deposit,Pune
+M0822,Cash Deposit,Mangaluru
+M0823,Cash Deposit,Mumbai
+M0824,Cash Deposit,Bengaluru
+M0825,Cash Deposit,Pune
+M0826,Cash Deposit,Mangaluru
+M0827,Cash Deposit,Delhi
+M0828,Cash Deposit,Hyderabad
+M0829,Cash Deposit,Pune
+M0830,Cash Deposit,Bengaluru
+M0831,Cash Deposit,Hyderabad
+M0832,Cash Deposit,Kolkata
+M0833,Cash Deposit,Mangaluru
+M0834,Cash Deposit,Chennai
+M0835,Cash Deposit,Chennai
+M0836,Cash Deposit,Hyderabad
+M0837,Cash Deposit,Mumbai
+M0838,Cash Deposit,Chennai
+M0839,Cash Deposit,Mumbai
+M0840,Cash Deposit,Hyderabad
+M0841,Cash Deposit,Chennai
+M0842,Cash Deposit,Ahmedabad
+M0843,Cash Deposit,Ahmedabad
+M0844,Cash Deposit,Bengaluru
+M0845,Cash Deposit,Hyderabad
+M0846,Cash Deposit,Delhi
+M0847,Cash Deposit,Bengaluru
+M0848,Cash Deposit,Mumbai
+M0849,Cash Deposit,Mumbai
+M0850,Cash Deposit,Ahmedabad
