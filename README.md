@@ -113,12 +113,12 @@ and a custom green theme.
 | Page | Contents | Screenshot |
 |---|---|---|
 | 1. Executive Risk Overview | 7 KPI cards, monthly transaction volume, monthly fraud trend, fraud by channel and by transaction type, alert status donut, 6 slicers | ![Page 1](images/dashboard_page1.png) |
-| 2. Transaction Behavior Analysis | 6 KPI cards, volume by hour, day of week, percentile amount bands, value by transaction type and channel, alerts by hour | ![Page 2](images/dashboard_page2.png) |
+| 2. Transaction Behavior Analysis | 6 KPI cards (total transactions, average and highest amount, alert rate, high-value share, fraud amount), transaction value by type and channel, volume by hour, transactions by day of week, alerts by hour, 3 slicers | ![Page 2](images/dashboard_page2.png) |
 | 3. Fraud Risk Analysis | Alerts, alert rate and confirmed share cards, alerts by alert type and merchant category, alert-rate matrix (transaction type by channel), monthly alerts vs fraud, alert status donut | ![Page 3](images/dashboard_page3.png) |
 | 4. Customer & Geographic Risk | 5 KPI cards, customer risk distribution, fraud by city, top 10 customers by fraud amount, fraud rate by customer segment, customer risk profile table | ![Page 4](images/dashboard_page4.png) |
 
 ### Definitions used in the dashboard
-- **Amount bands (percentile-based):** Low = up to the median (₹2,671); Medium = up to the 90th percentile (₹14,889); High = up to the 99th percentile (₹59,555); Very High = above that. High-value share = High + Very High, about 10% of transactions.
+- **High-value share (percentile-based):** the share of transactions above the 90th percentile of amounts (₹14,889), which is about 10% of transactions. The thresholds come from the data (median ₹2,671, 90th percentile ₹14,889, 99th percentile ₹59,555) rather than arbitrary values.
 - **Customer risk level (rule-based):** one point each for any confirmed fraud, 3 or more alerts, and 3 or more location switches within 60 minutes. 0 = Low, 1 = Medium, 2 = High, 3 = Critical. High-risk customers = High or Critical.
 
 ### Key DAX measures
@@ -134,7 +134,7 @@ Customers with Fraud = CALCULATE(DISTINCTCOUNT(v_fact_transactions[customer_id])
 ## Key insights
 **Volume and value**
 1. **UPI carries the most transaction value (28.4%)**, driven by volume (41,628 transactions). Branch transactions are few but large: about 3% of transactions but 11% of value.
-2. Activity is steady: about 5,000 transactions a month and about 17,000 on each day of the week, with no weekly pattern. About two-thirds of transactions fall in the ₹1K to ₹10K band.
+2. Activity is steady: about 5,000 transactions a month and about 17,000 on each day of the week, with no weekly pattern.
 
 **Fraud and alerts**
 3. About 1 in 80 transactions (1.25%) generates an alert, and **63.8% of alerts are rejected**, so most review effort goes on false positives (29.0% confirmed, 7.2% pending).
